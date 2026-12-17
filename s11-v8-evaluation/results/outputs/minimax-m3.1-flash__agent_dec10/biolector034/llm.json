@@ -1,0 +1,1879 @@
+{
+  "caseId": "biolector034",
+  "label": "#73918 BioLector-034",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "agent_dec10",
+  "llmData": {
+    "assayMetadata": {
+      "title": "BioLector 034 Pima1/Malt/Glc: analysis of glucose repression of Pima1 & Pcrg and induction of Potef by nitrogen limitation",
+      "assayTechnology": {
+        "name": "BioLector growth experiment (microplate shake-flask, OD600 monitoring)",
+        "type": "growth assay"
+      }
+    },
+    "type": "optical density",
+    "measurementType": "OD600",
+    "unit": "</unit>",
+    "/description": "Yeast strains were grown in Verduyn nitrogen-limiting medium in a 48-well BioLector plate with glucose, maltose or arabinose, followed by nitrogen addition.",
+    "name": "institute (removed)",
+    "description": "Analysis of glucose repression of Pima1 & Pcrg using the BioLector. Moreover, induction of Potef by nitrogen-limitation is analyzed.",
+    "/email": "</email>",
+    "title": {
+      "doi": "</doi>"
+    },
+    "protocols": [
+      {
+        "name": "Media preparation: Verduyn medium with N-limitation (200 ml)",
+        "inputs": [],
+        "outputs": [
+          "2026-03-06_Verduyn_N-limitation_medium"
+        ],
+        "parameters": [
+          {
+            "name": "Total medium volume",
+            "value": "200",
+            "unit": "ml"
+          },
+          {
+            "name": "Glucose volume",
+            "value": "20",
+            "unit": "ml"
+          },
+          {
+            "name": "Glucose stock solution concentration",
+            "value": "50",
+            "unit": "%"
+          },
+          {
+            "name": "Glucose final concentration",
+            "value": "5",
+            "unit": "%"
+          },
+          {
+            "name": "MES Puffer pH 7 volume",
+            "value": "40",
+            "unit": "ml"
+          },
+          {
+            "name": "MES Puffer pH 7 stock solution concentration",
+            "value": "1",
+            "unit": "M"
+          },
+          {
+            "name": "MES Puffer pH 7 final concentration",
+            "value": "0.2",
+            "unit": "M"
+          },
+          {
+            "name": "KH2PO4 volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "KH2PO4 stock solution concentration",
+            "value": "50",
+            "unit": "g/l"
+          },
+          {
+            "name": "KH2PO4 final concentration",
+            "value": "0.5",
+            "unit": "g/l"
+          },
+          {
+            "name": "(NH4)2SO4 volume",
+            "value": "1",
+            "unit": "ml"
+          },
+          {
+            "name": "(NH4)2SO4 stock solution concentration",
+            "value": "100",
+            "unit": "g/l"
+          },
+          {
+            "name": "(NH4)2SO4 final concentration",
+            "value": "0.5",
+            "unit": "g/l"
+          },
+          {
+            "name": "MgSO4 x 7 H2O volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "MgSO4 x 7 H2O stock solution concentration",
+            "value": "20",
+            "unit": "g/l"
+          },
+          {
+            "name": "MgSO4 x 7 H2O final concentration",
+            "value": "0.2",
+            "unit": "g/l"
+          },
+          {
+            "name": "FeCl3 x 6 H2O volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "FeCl3 x 6 H2O stock solution concentration",
+            "value": "1",
+            "unit": "g/l"
+          },
+          {
+            "name": "FeCl3 x 6 H2O final concentration",
+            "value": "0.01",
+            "unit": "g/l"
+          },
+          {
+            "name": "Trace element solution volume",
+            "value": "0.2",
+            "unit": "ml"
+          },
+          {
+            "name": "Trace element solution stock solution concentration",
+            "value": "1000",
+            "unit": "X"
+          },
+          {
+            "name": "Trace element solution final concentration",
+            "value": "1",
+            "unit": "X"
+          },
+          {
+            "name": "MilliQ H2O volume",
+            "value": "132.8",
+            "unit": "ml"
+          },
+          {
+            "name": "Sterilization",
+            "value": "sterile-filtered",
+            "unit": ""
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-06",
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "Precultures (2026-03-09)",
+        "inputs": [
+          "2026-03-09_UMa133",
+          "2026-03-09_UX264",
+          "2026-03-09_UX266",
+          "2026-03-09_UX268",
+          "2026-03-09_UX271",
+          "2026-03-09_UX275",
+          "2026-03-09_UX318",
+          "2026-03-09_UX350",
+          "2026-03-09_UX351",
+          "2026-03-09_UX352",
+          "2026-03-09_UX373",
+          "2026-03-09_UX446",
+          "2026-03-10_UMa133_main",
+          "2026-03-10_UX264_main",
+          "2026-03-10_UX266_main",
+          "2026-03-10_UX268_main",
+          "2026-03-10_UX271_main",
+          "2026-03-10_UX275_main",
+          "2026-03-10_UX318_main",
+          "2026-03-10_UX350_main",
+          "2026-03-10_UX351_main",
+          "2026-03-10_UX352_main",
+          "2026-03-10_UX373_main",
+          "2026-03-10_UX446_main",
+          "2026-03-11_UMa133_sugar",
+          "2026-03-11_UX264_sugar",
+          "2026-03-11_UX266_sugar",
+          "2026-03-11_UX268_sugar",
+          "2026-03-11_UX271_sugar",
+          "2026-03-11_UX275_sugar",
+          "2026-03-11_UX318_sugar",
+          "2026-03-11_UX350_sugar",
+          "2026-03-11_UX351_sugar",
+          "2026-03-11_UX352_sugar",
+          "2026-03-11_UX373_sugar",
+          "2026-03-11_UX446_sugar",
+          "2026-03-12_UMa133_N",
+          "2026-03-12_UX264_N",
+          "2026-03-12_UX266_N",
+          "2026-03-12_UX268_N",
+          "2026-03-12_UX271_N",
+          "2026-03-12_UX275_N",
+          "2026-03-12_UX318_N",
+          "2026-03-12_UX350_N",
+          "2026-03-12_UX351_N",
+          "2026-03-12_UX352_N",
+          "2026-03-12_UX373_N",
+          "2026-03-12_UX446_N"
+        ],
+        "outputs": [
+          "2026-03-09_UMa133_precultures_",
+          "2026-03-09_UX264_precultures_",
+          "2026-03-09_UX266_precultures_",
+          "2026-03-09_UX268_precultures_",
+          "2026-03-09_UX271_precultures_",
+          "2026-03-09_UX275_precultures_",
+          "2026-03-09_UX318_precultures_",
+          "2026-03-09_UX350_precultures_",
+          "2026-03-09_UX351_precultures_",
+          "2026-03-09_UX352_precultures_",
+          "2026-03-09_UX373_precultures_",
+          "2026-03-09_UX446_precultures_",
+          "2026-03-10_UMa133_main_precultures_",
+          "2026-03-10_UX264_main_precultures_",
+          "2026-03-10_UX266_main_precultures_",
+          "2026-03-10_UX268_main_precultures_",
+          "2026-03-10_UX271_main_precultures_",
+          "2026-03-10_UX275_main_precultures_",
+          "2026-03-10_UX318_main_precultures_",
+          "2026-03-10_UX350_main_precultures_",
+          "2026-03-10_UX351_main_precultures_",
+          "2026-03-10_UX352_main_precultures_",
+          "2026-03-10_UX373_main_precultures_",
+          "2026-03-10_UX446_main_precultures_",
+          "2026-03-11_UMa133_sugar_precultures_",
+          "2026-03-11_UX264_sugar_precultures_",
+          "2026-03-11_UX266_sugar_precultures_",
+          "2026-03-11_UX268_sugar_precultures_",
+          "2026-03-11_UX271_sugar_precultures_",
+          "2026-03-11_UX275_sugar_precultures_",
+          "2026-03-11_UX318_sugar_precultures_",
+          "2026-03-11_UX350_sugar_precultures_",
+          "2026-03-11_UX351_sugar_precultures_",
+          "2026-03-11_UX352_sugar_precultures_",
+          "2026-03-11_UX373_sugar_precultures_",
+          "2026-03-11_UX446_sugar_precultures_",
+          "2026-03-12_UMa133_N_precultures_",
+          "2026-03-12_UX264_N_precultures_",
+          "2026-03-12_UX266_N_precultures_",
+          "2026-03-12_UX268_N_precultures_",
+          "2026-03-12_UX271_N_precultures_",
+          "2026-03-12_UX275_N_precultures_",
+          "2026-03-12_UX318_N_precultures_",
+          "2026-03-12_UX350_N_precultures_",
+          "2026-03-12_UX351_N_precultures_",
+          "2026-03-12_UX352_N_precultures_",
+          "2026-03-12_UX373_N_precultures_",
+          "2026-03-12_UX446_N_precultures_"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "CM+Glc",
+            "unit": ""
+          },
+          {
+            "name": "Medium volume",
+            "value": "3",
+            "unit": "ml"
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Duration",
+            "value": "overnight",
+            "unit": ""
+          },
+          {
+            "name": "Shaking condition",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Main cultures (2026-03-10)",
+        "inputs": [],
+        "outputs": [],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "Verduyn + 1% Glucose",
+            "unit": ""
+          },
+          {
+            "name": "Medium volume",
+            "value": "4",
+            "unit": "ml"
+          },
+          {
+            "name": "Culture vessel",
+            "value": "culture tubes",
+            "unit": ""
+          },
+          {
+            "name": "Start OD600",
+            "value": "0.2",
+            "unit": ""
+          },
+          {
+            "name": "OD600 of the precultures",
+            "value": [
+              "10.53",
+              "10.40",
+              "12.00",
+              "11.69",
+              "11.60",
+              "11.47",
+              "11.79",
+              "10.58",
+              "11.58",
+              "11.27",
+              "10.02",
+              "10.78"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Inoculation volume",
+            "value": [
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80"
+            ],
+            "unit": "µl"
+          },
+          {
+            "name": "OD measurement dilution",
+            "value": "1:5",
+            "unit": ""
+          },
+          {
+            "name": "PBS volume for OD measurement",
+            "value": "160",
+            "unit": "µl"
+          },
+          {
+            "name": "Culture volume for OD measurement",
+            "value": "40",
+            "unit": "µl"
+          },
+          {
+            "name": "Plate type for OD measurement",
+            "value": "transparent 96 well plate (Sarstedt Ref. 82.1581)",
+            "unit": ""
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Duration",
+            "value": "8",
+            "unit": "h"
+          },
+          {
+            "name": "Shaking condition",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "BioLector growth experiment (2026-03-10)",
+        "inputs": [],
+        "outputs": [],
+        "parameters": [
+          {
+            "name": "Plate type",
+            "value": "fresh 48 round well plate",
+            "unit": ""
+          },
+          {
+            "name": "Medium volume per well",
+            "value": "1.2",
+            "unit": "ml"
+          },
+          {
+            "name": "Growth media",
+            "value": "Verduyn with N-limitation; Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+            "unit": ""
+          },
+          {
+            "name": "OD600 of the main cultures",
+            "value": [
+              "0.75",
+              "0.70",
+              "0.74",
+              "0.75",
+              "0.83",
+              "0.69",
+              "0.72",
+              "0.73",
+              "0.73",
+              "0.74",
+              "0.69",
+              "0.76"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Volume for 1.5 ml with OD600 = 0.1",
+            "value": [
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250"
+            ],
+            "unit": "µl"
+          },
+          {
+            "name": "Culture volume per well for OD measurement",
+            "value": "200",
+            "unit": "µl"
+          },
+          {
+            "name": "Plate type for OD measurement",
+            "value": "transparent 96 well plate (Sarstedt Ref. 82.1581)",
+            "unit": ""
+          },
+          {
+            "name": "Blank 1",
+            "value": "Verduyn + 1% Malt + 250 µl Verduyn + 1% Glc",
+            "unit": ""
+          },
+          {
+            "name": "Blank 2",
+            "value": "Verduyn + 1% Ara + 250 µl Verduyn + 1% Glc",
+            "unit": ""
+          },
+          {
+            "name": "Plate position mix-up note",
+            "value": "wells B01 & C01 and B02 & C02 mixed up; B01 & B02 = UX271 instead of UX351; C01 & C02 = UX351 instead of UX271",
+            "unit": ""
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "Addition of Glucose/Maltose/Arabinose (2026-03-11)",
+        "inputs": [],
+        "outputs": [],
+        "parameters": [
+          {
+            "name": "Time after inoculation",
+            "value": "24",
+            "unit": "h"
+          },
+          {
+            "name": "Sugar solution volume per well",
+            "value": "60",
+            "unit": "µl"
+          },
+          {
+            "name": "Sugar solution concentration",
+            "value": "25",
+            "unit": "%"
+          },
+          {
+            "name": "Final sugar concentration",
+            "value": "1",
+            "unit": "%"
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-11",
+            "unit": ""
+          }
+        ],
+        "rowDesign": {
+          "factors": [
+            {
+              "name": "Carbohydrate added",
+              "values": [
+                "Glucose",
+                "Maltose",
+                "Arabinose"
+              ],
+              "unit": "",
+              "asParameter": false
+            }
+          ],
+          "outputSuffix": "_sugar"
+        },
+        "factors": [
+          {
+            "name": "Carbohydrate added",
+            "value": [
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose",
+              "Glucose",
+              "Maltose",
+              "Arabinose"
+            ],
+            "unit": ""
+          }
+        ],
+        "_designMaterialized": true
+      },
+      {
+        "name": "Addition of Nitrogen (2026-03-12)",
+        "inputs": [],
+        "outputs": [],
+        "parameters": [
+          {
+            "name": "Time after inoculation",
+            "value": "45",
+            "unit": "h"
+          },
+          {
+            "name": "(NH4)2SO4 stock volume per well",
+            "value": "60",
+            "unit": "µl"
+          },
+          {
+            "name": "(NH4)2SO4 stock concentration",
+            "value": "25",
+            "unit": "g/l"
+          },
+          {
+            "name": "Final (NH4)2SO4 concentration",
+            "value": "1",
+            "unit": "g/l"
+          },
+          {
+            "name": "Stock dilution from 100 g/L stock",
+            "value": "1:4",
+            "unit": ""
+          },
+          {
+            "name": "Control addition: sterile H2O per well",
+            "value": "60",
+            "unit": "µl"
+          },
+          {
+            "name": "Run date",
+            "value": "2026-03-12",
+            "unit": ""
+          }
+        ],
+        "_designMaterialized": true,
+        "factors": []
+      }
+    ],
+    "samples": [
+      {
+        "name": "2026-03-09_UMa133",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX264",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX266",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX268",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX271",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX275",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX318",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX350",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX351",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX352",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX373",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX446",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "preculture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UMa133_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX264_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX266_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX268_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX271_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX275_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX318_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX350_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX351_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX352_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX373_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX446_main",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "main culture",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UMa133_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX264_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX266_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX268_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX271_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX275_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX318_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX350_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX351_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX352_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX373_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-11_UX446_sugar",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after carbohydrate addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UMa133_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX264_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX266_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX268_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX271_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX275_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX318_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX350_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX351_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX352_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX373_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-12_UX446_N",
+        "organism": "Kluyveromyces lactis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Kluyveromyces lactis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:28985",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Material type",
+            "value": "BioLector well after nitrogen addition",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          }
+        ]
+      }
+    ]
+  }
+}

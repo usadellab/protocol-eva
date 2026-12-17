@@ -1,0 +1,1051 @@
+{
+  "caseId": "ux511",
+  "label": "#72729 UX511-523",
+  "model": "Inkling-2-Mini-4bit",
+  "mode": "omlx_automatic",
+  "llmData": {
+    "assayMetadata": {
+      "title": "Generation of UX511-523",
+      "assayType": "Ustilago maydis transformation"
+    },
+    "protocols": [
+      {
+        "name": "Plasmid digest for U. maydis trafo (pUX782-787)",
+        "inputs": [
+          "pUX782",
+          "pUX783",
+          "pUX784",
+          "pUX785",
+          "pUX786",
+          "pUX787"
+        ],
+        "outputs": [
+          "pUX782_digest",
+          "pUX783_digest",
+          "pUX784_digest",
+          "pUX785_digest",
+          "pUX786_digest",
+          "pUX787_digest"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "15",
+              "15",
+              "15",
+              "21",
+              "15",
+              "17"
+            ],
+            "unit": "µl",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "name": "rCutSmart buffer",
+            "value": "3",
+            "unit": "µl"
+          },
+          {
+            "name": "SspI-HF",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O",
+            "value": [
+              "11",
+              "11",
+              "11",
+              "5",
+              "11",
+              "9"
+            ],
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "pUX782 #1 (410 ng/µl)": "input",
+            "pUX783 #1 (400 ng/µl)": "input",
+            "pUX784 #1 (400 ng/µl)": "input",
+            "pUX785 #1 (290 ng/µl)": "input",
+            "pUX786 #1 (410 ng/µl)": "input",
+            "pUX787 #1 (360 ng/µl)": "input"
+          }
+        },
+        "_materializedFrom": "T1",
+        "factors": []
+      },
+      {
+        "name": "Agarose gel of test digests (1)",
+        "inputs": [
+          "pUX782_digest",
+          "pUX783_digest",
+          "pUX784_digest",
+          "pUX785_digest",
+          "pUX786_digest",
+          "pUX787_digest"
+        ],
+        "outputs": [
+          "pUX782_digest_agarose_gel_",
+          "pUX783_digest_agarose_gel_",
+          "pUX784_digest_agarose_gel_",
+          "pUX785_digest_agarose_gel_",
+          "pUX786_digest_agarose_gel_",
+          "pUX787_digest_agarose_gel_"
+        ],
+        "parameters": [
+          {
+            "name": "Agarose",
+            "value": "0.8",
+            "unit": "%",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:2511"
+          },
+          {
+            "name": "Loading dye",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "Ladder",
+            "value": "5",
+            "unit": "µl",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:52520009"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "U. maydis transformation (UX511-516)",
+        "inputs": [
+          "protoplasts",
+          "plasmid",
+          "linearization",
+          "antibiotic"
+        ],
+        "outputs": [
+          "protoplasts_U_maydis_transform_1",
+          "plasmid_U_maydis_transform_2",
+          "linearization_U_maydis_transform_3",
+          "antibiotic_U_maydis_transform_4"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid digest",
+            "value": "27",
+            "unit": "µl"
+          },
+          {
+            "name": "NatR stock",
+            "value": "18",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T2",
+          "columnMap": {
+            "UX511": "output",
+            "UX512": "output",
+            "UX513": "output",
+            "UX514": "output",
+            "UX515": "output",
+            "UX516": "output"
+          }
+        },
+        "_materializedFrom": "T2"
+      },
+      {
+        "name": "Single streak-outs (UX511-516)",
+        "inputs": [
+          "UX511",
+          "UX512",
+          "UX513",
+          "UX514",
+          "UX515",
+          "UX516"
+        ],
+        "outputs": [
+          "UX511_single_strea",
+          "UX512_single_strea",
+          "UX513_single_strea",
+          "UX514_single_strea",
+          "UX515_single_strea",
+          "UX516_single_strea"
+        ],
+        "parameters": [
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Duration",
+            "value": "2",
+            "unit": "day",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Plasmid digest for U. maydis trafo (pUX797-803)",
+        "inputs": [
+          "pUX797",
+          "pUX798",
+          "pUX799",
+          "pUX800",
+          "pUX801",
+          "pUX802",
+          "pUX803"
+        ],
+        "outputs": [
+          "pUX797_digest",
+          "pUX798_digest",
+          "pUX799_digest",
+          "pUX800_digest",
+          "pUX801_digest",
+          "pUX802_digest",
+          "pUX803_digest"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "34",
+              "8",
+              "10",
+              "8",
+              "9",
+              "10",
+              "12"
+            ],
+            "unit": "µl",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "name": "rCutSmart buffer",
+            "value": "3",
+            "unit": "µl"
+          },
+          {
+            "name": "SspI-HF",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O",
+            "value": [
+              "11",
+              "18",
+              "16",
+              "18",
+              "17",
+              "16",
+              "14"
+            ],
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T3",
+          "columnMap": {
+            "pUX797 #1 (175 ng/µl)": "input",
+            "pUX798 #1 (795 ng/µl)": "input",
+            "pUX799 #1 (615 ng/µl)": "input",
+            "pUX800 #1 (760 ng/µl)": "input",
+            "pUX801 #1 (705 ng/µl)": "input",
+            "pUX802 #1 (610 ng/µl)": "input",
+            "pUX803 #1 (520 ng/µl)": "input"
+          }
+        },
+        "_materializedFrom": "T3",
+        "factors": []
+      },
+      {
+        "name": "Agarose gel of test digests (2)",
+        "inputs": [
+          "pUX797_digest",
+          "pUX798_digest",
+          "pUX799_digest",
+          "pUX800_digest",
+          "pUX801_digest",
+          "pUX802_digest",
+          "pUX803_digest"
+        ],
+        "outputs": [
+          "pUX797_digest_agarose_gel_",
+          "pUX798_digest_agarose_gel_",
+          "pUX799_digest_agarose_gel_",
+          "pUX800_digest_agarose_gel_",
+          "pUX801_digest_agarose_gel_",
+          "pUX802_digest_agarose_gel_",
+          "pUX803_digest_agarose_gel_"
+        ],
+        "parameters": [
+          {
+            "name": "Agarose",
+            "value": "0.8",
+            "unit": "%",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:2511"
+          },
+          {
+            "name": "Loading dye",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "Ladder",
+            "value": "5",
+            "unit": "µl",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:52520009"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "U. maydis transformation (UX517-523)",
+        "inputs": [
+          "protoplasts",
+          "plasmid",
+          "linearization",
+          "antibiotic"
+        ],
+        "outputs": [
+          "protoplasts_U_maydis_transform_1",
+          "plasmid_U_maydis_transform_2",
+          "linearization_U_maydis_transform_3",
+          "antibiotic_U_maydis_transform_4"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid digest",
+            "value": "27",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T4",
+          "columnMap": {
+            "UX517": "output",
+            "UX518": "output",
+            "UX519": "output",
+            "UX520": "output",
+            "UX521": "output",
+            "UX522": "output",
+            "UX523": "output"
+          }
+        },
+        "_materializedFrom": "T4"
+      },
+      {
+        "name": "Cultures for gDNA extraction (UX511-516)",
+        "inputs": [
+          "UX511",
+          "UX512",
+          "UX513",
+          "UX514",
+          "UX515",
+          "UX516"
+        ],
+        "outputs": [
+          "UX511_cultures_for",
+          "UX512_cultures_for",
+          "UX513_cultures_for",
+          "UX514_cultures_for",
+          "UX515_cultures_for",
+          "UX516_cultures_for"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "3",
+            "unit": "ml",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "Duration",
+            "value": "3",
+            "unit": "day",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "gDNA digest (UX511-516)",
+        "inputs": [
+          "CutSmart",
+          "Enzyme",
+          "H 2 O ( ad 20 µl)"
+        ],
+        "outputs": [
+          "CutSmart_gDNA_digest_UX511__1",
+          "Enzyme_gDNA_digest_UX511__2",
+          "H 2 O ( ad 20 µl)_gDNA_digest_UX511__3"
+        ],
+        "parameters": [
+          {
+            "name": "gDNA",
+            "value": "15",
+            "unit": "µl"
+          },
+          {
+            "name": "CutSmart",
+            "value": "2",
+            "unit": "µl"
+          },
+          {
+            "name": "Enzyme",
+            "value": "1",
+            "unit": "µl",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000427"
+          },
+          {
+            "name": "H2O",
+            "value": "2",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T5",
+          "columnMap": {
+            "gDNA": "input"
+          }
+        },
+        "_materializedFrom": "T5"
+      },
+      {
+        "name": "Single streak-outs (UX517-523)",
+        "inputs": [
+          "UX517",
+          "UX518",
+          "UX519",
+          "UX520",
+          "UX521",
+          "UX522",
+          "UX523"
+        ],
+        "outputs": [
+          "UX517_single_strea",
+          "UX518_single_strea",
+          "UX519_single_strea",
+          "UX520_single_strea",
+          "UX521_single_strea",
+          "UX522_single_strea",
+          "UX523_single_strea"
+        ],
+        "parameters": [
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Duration",
+            "value": "2",
+            "unit": "day",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Cultures for gDNA extraction (UX517-523)",
+        "inputs": [
+          "UX517",
+          "UX518",
+          "UX519",
+          "UX520",
+          "UX521",
+          "UX522",
+          "UX523"
+        ],
+        "outputs": [
+          "UX517_cultures_for",
+          "UX518_cultures_for",
+          "UX519_cultures_for",
+          "UX520_cultures_for",
+          "UX521_cultures_for",
+          "UX522_cultures_for",
+          "UX523_cultures_for"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "3",
+            "unit": "ml",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "Duration",
+            "value": "3",
+            "unit": "day",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "gDNA digest (UX517-523)",
+        "inputs": [
+          "CutSmart",
+          "Enzyme",
+          "H 2 O ( ad 20 µl)"
+        ],
+        "outputs": [
+          "CutSmart_gDNA_digest_UX517__1",
+          "Enzyme_gDNA_digest_UX517__2",
+          "H 2 O ( ad 20 µl)_gDNA_digest_UX517__3"
+        ],
+        "parameters": [
+          {
+            "name": "gDNA",
+            "value": "15",
+            "unit": "µl"
+          },
+          {
+            "name": "CutSmart",
+            "value": "2",
+            "unit": "µl"
+          },
+          {
+            "name": "Enzyme",
+            "value": "1",
+            "unit": "µl",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000427"
+          },
+          {
+            "name": "H2O",
+            "value": "2",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T6",
+          "columnMap": {
+            "gDNA": "input"
+          }
+        },
+        "_materializedFrom": "T6"
+      },
+      {
+        "name": "Precultures (UX511-516)",
+        "inputs": [
+          "UX511",
+          "UX512",
+          "UX513",
+          "UX514",
+          "UX515",
+          "UX516"
+        ],
+        "outputs": [
+          "UX511_precultures_",
+          "UX512_precultures_",
+          "UX513_precultures_",
+          "UX514_precultures_",
+          "UX515_precultures_",
+          "UX516_precultures_"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "5",
+            "unit": "ml",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Precultures (UX517-523)",
+        "inputs": [
+          "UX517",
+          "UX518",
+          "UX519",
+          "UX520",
+          "UX521",
+          "UX522",
+          "UX523"
+        ],
+        "outputs": [
+          "UX517_precultures_",
+          "UX518_precultures_",
+          "UX519_precultures_",
+          "UX520_precultures_",
+          "UX521_precultures_",
+          "UX522_precultures_",
+          "UX523_precultures_"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "5",
+            "unit": "ml",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          }
+        ],
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "gDNA digest (UX523)",
+        "inputs": [
+          "CutSmart",
+          "Enzyme",
+          "H 2 O ( ad 20 µl)"
+        ],
+        "outputs": [
+          "CutSmart_gDNA_digest_UX523__1",
+          "Enzyme_gDNA_digest_UX523__2",
+          "H 2 O ( ad 20 µl)_gDNA_digest_UX523__3"
+        ],
+        "parameters": [
+          {
+            "name": "gDNA",
+            "value": "15",
+            "unit": "µl"
+          },
+          {
+            "name": "CutSmart",
+            "value": "2",
+            "unit": "µl"
+          },
+          {
+            "name": "Enzyme",
+            "value": "1",
+            "unit": "µl",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000427"
+          },
+          {
+            "name": "H2O",
+            "value": "2",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T7",
+          "columnMap": {
+            "gDNA": "input"
+          }
+        },
+        "_materializedFrom": "T7"
+      }
+    ],
+    "samples": [
+      {
+        "name": "UMa133",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "pUX782",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX783",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX784",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX785",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX786",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX787",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX797",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX797",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX798",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX798",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX799",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX799",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX800",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX800",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX801",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX801",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX802",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX802",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX803",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX803",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "UX511",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX512",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX513",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX514",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX515",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX516",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX517",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX518",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX519",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX520",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX521",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX522",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX523",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      }
+    ]
+  }
+}

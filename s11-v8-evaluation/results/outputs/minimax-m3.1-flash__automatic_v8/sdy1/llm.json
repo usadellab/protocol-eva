@@ -1,0 +1,386 @@
+{
+  "caseId": "sdy1",
+  "label": "#51585 SDY1 Pheno.",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "automatic_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "AB33",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "AB33",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UMa2700",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa2700",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pssd1-SSD1-GFP",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "UMa2950",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa2950",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pcrg1-SSD1-GFP",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Overnight growth",
+        "inputs": [
+          "AB33",
+          "AB33",
+          "UMa2700",
+          "UMa2700",
+          "UMa2950",
+          "UMa2950"
+        ],
+        "outputs": [
+          "AB33_CM-glucose_overnight",
+          "UMa2700_CM-glucose_overnight",
+          "UMa2950_CM-glucose_overnight",
+          "AB33_CM-arabinose_overnight",
+          "UMa2700_CM-arabinose_overnight",
+          "UMa2950_CM-arabinose_overnight"
+        ],
+        "parameters": [],
+        "factors": [
+          {
+            "name": "Growth medium",
+            "values": [
+              "CM-glucose",
+              "CM-arabinose"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "OD600 normalization and serial dilution",
+        "inputs": [
+          "AB33_CM-glucose_overnight",
+          "UMa2700_CM-glucose_overnight",
+          "UMa2950_CM-glucose_overnight",
+          "AB33_CM-arabinose_overnight",
+          "UMa2700_CM-arabinose_overnight",
+          "UMa2950_CM-arabinose_overnight"
+        ],
+        "outputs": [
+          "AB33_CM-glucose_normalized",
+          "UMa2700_CM-glucose_normalized",
+          "UMa2950_CM-glucose_normalized",
+          "AB33_CM-arabinose_normalized",
+          "UMa2700_CM-arabinose_normalized",
+          "UMa2950_CM-arabinose_normalized"
+        ],
+        "parameters": [
+          {
+            "name": "OD600",
+            "value": "1",
+            "unit": "",
+            "headerTermSource": "MCO",
+            "headerTermAccession": "MCO:0000059"
+          },
+          {
+            "name": "Serial dilution",
+            "value": "1:10",
+            "unit": "",
+            "headerTermSource": "VALUESETS",
+            "headerTermAccession": "VALUESETS:SERIAL_DILUTION"
+          },
+          {
+            "name": "Dilution medium",
+            "value": "water",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:15377"
+          },
+          {
+            "name": "Plate format",
+            "value": "96",
+            "unit": "well"
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "Inhibitor spot assay",
+        "inputs": [
+          "congo red",
+          "micafungin",
+          "micafungin",
+          "SDS",
+          "SDS",
+          "Nikkomycin Z",
+          "CFW"
+        ],
+        "outputs": [
+          "congo red_Inhibitor_spot_ass_1",
+          "micafungin_Inhibitor_spot_ass_2",
+          "micafungin_Inhibitor_spot_ass_3",
+          "SDS_Inhibitor_spot_ass_4",
+          "SDS_Inhibitor_spot_ass_5",
+          "Nikkomycin Z_Inhibitor_spot_ass_6",
+          "CFW_Inhibitor_spot_ass_7"
+        ],
+        "parameters": [
+          {
+            "name": "Spot volume",
+            "value": "5",
+            "unit": "µL"
+          },
+          {
+            "name": "Growth duration",
+            "value": "48",
+            "unit": "h"
+          },
+          {
+            "name": "Assay medium",
+            "value": "CM-glucose",
+            "unit": "",
+            "headerTermSource": "BAO",
+            "headerTermAccession": "BAO:0000596"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Inhibitor",
+            "value": [
+              "congo red",
+              "micafungin",
+              "micafungin",
+              "SDS",
+              "SDS",
+              "Nikkomycin Z",
+              "CFW"
+            ],
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35222"
+          },
+          {
+            "name": "Stock concentration",
+            "value": [
+              "15 mg/mL",
+              "5 mg/mL",
+              "5 mg/mL",
+              "10%",
+              "10%",
+              "0.5 mg/mL",
+              "2 mg/mL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Final concentration",
+            "value": [
+              "150 ug",
+              "200 nM",
+              "500 nM",
+              "0.1%",
+              "0.05%",
+              "5 uM",
+              "20 uM"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Target",
+            "value": [
+              "glucan",
+              "glucan",
+              "glucan",
+              "membrane",
+              "membrane",
+              "chitin",
+              "chitin"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25702"
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "inhibitor": "factor:Inhibitor",
+            "stock conc": "factor:Stock concentration",
+            "final conc": "factor:Final concentration",
+            "target": "factor:Target"
+          }
+        },
+        "_materializedFrom": "T1"
+      },
+      {
+        "name": "Macrograph acquisition",
+        "inputs": [
+          "plate_macrograph_1",
+          "plate_macrograph_repeat"
+        ],
+        "outputs": [
+          "plate_macrograph_1_acquired",
+          "plate_macrograph_repeat_acquired"
+        ],
+        "parameters": [],
+        "factors": [],
+        "dataFiles": [
+          "../dataset/51585-SDY1_phenotyping_SSD/grafik_4355ff27.elab2arc.png",
+          "../dataset/51585-SDY1_phenotyping_SSD/grafik_3bc807ec.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Repeat inhibitor spot assay on 29.01.25",
+        "inputs": [
+          "congo red",
+          "micafungin",
+          "micafungin",
+          "SDS",
+          "SDS",
+          "Nikkomycin Z",
+          "CFW"
+        ],
+        "outputs": [
+          "congo red_Repeat_inhibitor_s_1",
+          "micafungin_Repeat_inhibitor_s_2",
+          "micafungin_Repeat_inhibitor_s_3",
+          "SDS_Repeat_inhibitor_s_4",
+          "SDS_Repeat_inhibitor_s_5",
+          "Nikkomycin Z_Repeat_inhibitor_s_6",
+          "CFW_Repeat_inhibitor_s_7"
+        ],
+        "parameters": [
+          {
+            "name": "Spot volume",
+            "value": "5",
+            "unit": "µL"
+          },
+          {
+            "name": "Growth duration",
+            "value": "48",
+            "unit": "h"
+          },
+          {
+            "name": "Repeat date",
+            "value": "29.01.25",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Inhibitor",
+            "value": [
+              "congo red",
+              "micafungin",
+              "micafungin",
+              "SDS",
+              "SDS",
+              "Nikkomycin Z",
+              "CFW"
+            ],
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35222"
+          },
+          {
+            "name": "Stock concentration",
+            "value": [
+              "15 mg/mL",
+              "5 mg/mL",
+              "5 mg/mL",
+              "10%",
+              "10%",
+              "0.5 mg/mL",
+              "2 mg/mL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Final concentration",
+            "value": [
+              "150 ug",
+              "200 nM",
+              "500 nM",
+              "0.1%",
+              "0.05%",
+              "5 uM",
+              "20 uM"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Target",
+            "value": [
+              "glucan",
+              "glucan",
+              "glucan",
+              "membrane",
+              "membrane",
+              "chitin",
+              "chitin"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25702"
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "inhibitor": "factor:Inhibitor",
+            "stock conc": "factor:Stock concentration",
+            "final conc": "factor:Final concentration",
+            "target": "factor:Target"
+          }
+        },
+        "_materializedFrom": "T1"
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "Growth phenotype",
+        "termSource": "OMP",
+        "termAccession": "OMP:0000174"
+      },
+      "technologyType": {
+        "name": "Macrograph imaging"
+      }
+    }
+  }
+}

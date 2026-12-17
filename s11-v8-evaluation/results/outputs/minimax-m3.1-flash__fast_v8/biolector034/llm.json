@@ -1,0 +1,1273 @@
+{
+  "caseId": "biolector034",
+  "label": "#73918 BioLector-034",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "2026-03-09_UMa133_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX264_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX266_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX268_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX271_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX275_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX318_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX350_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX351_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX352_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX373_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX446_preculture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-09",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UMa133_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX264_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX266_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX268_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX271_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX275_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX318_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX350_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX351_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX352_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX373_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX446_main_culture",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Culture date",
+            "value": "2026-03-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Verduyn Medium Preparation With Nitrogen Limitation",
+        "description": "Preparation of 200 mL sterile-filtered Verduyn medium with nitrogen limitation. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "Verduyn medium components"
+        ],
+        "parameters": [
+          {
+            "name": "Total medium volume",
+            "value": "200",
+            "unit": "mL"
+          },
+          {
+            "name": "Glucose volume",
+            "value": "20",
+            "unit": "mL"
+          },
+          {
+            "name": "Glucose stock concentration",
+            "value": "50",
+            "unit": "%"
+          },
+          {
+            "name": "Final glucose concentration",
+            "value": "5",
+            "unit": "%"
+          },
+          {
+            "name": "MES buffer volume",
+            "value": "40",
+            "unit": "mL"
+          },
+          {
+            "name": "MES buffer stock concentration",
+            "value": "1",
+            "unit": "M"
+          },
+          {
+            "name": "Final MES buffer concentration",
+            "value": "0.2",
+            "unit": "M"
+          },
+          {
+            "name": "MES buffer pH",
+            "value": "7",
+            "unit": ""
+          },
+          {
+            "name": "KH2PO4 volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "KH2PO4 stock concentration",
+            "value": "50",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final KH2PO4 concentration",
+            "value": "0.5",
+            "unit": "g/L"
+          },
+          {
+            "name": "(NH4)2SO4 volume",
+            "value": "1",
+            "unit": "mL"
+          },
+          {
+            "name": "(NH4)2SO4 stock concentration",
+            "value": "100",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final (NH4)2SO4 concentration",
+            "value": "0.5",
+            "unit": "g/L"
+          },
+          {
+            "name": "MgSO4 x 7 H2O volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "MgSO4 x 7 H2O stock concentration",
+            "value": "20",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final MgSO4 x 7 H2O concentration",
+            "value": "0.2",
+            "unit": "g/L"
+          },
+          {
+            "name": "FeCl3 x 6 H2O volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "FeCl3 x 6 H2O stock concentration",
+            "value": "1",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final FeCl3 x 6 H2O concentration",
+            "value": "0.01",
+            "unit": "g/L"
+          },
+          {
+            "name": "Trace element solution volume",
+            "value": "0.2",
+            "unit": "mL"
+          },
+          {
+            "name": "Trace element solution stock concentration",
+            "value": "1000",
+            "unit": "×"
+          },
+          {
+            "name": "Final trace element solution concentration",
+            "value": "1",
+            "unit": "×"
+          },
+          {
+            "name": "MilliQ H2O volume",
+            "value": "132.8",
+            "unit": "mL"
+          },
+          {
+            "name": "Sterilization",
+            "value": "sterile-filtered",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Nitrogen concentration",
+            "value": "0.5",
+            "unit": "g/L (NH4)2SO4"
+          }
+        ],
+        "outputs": [
+          "Verduyn medium with N-limitation"
+        ]
+      },
+      {
+        "name": "Preculture Preparation",
+        "description": "Twelve strains were grown overnight as precultures in CM+Glc medium. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "UMa133",
+          "UX264",
+          "UX266",
+          "UX268",
+          "UX271",
+          "UX275",
+          "UX318",
+          "UX350",
+          "UX351",
+          "UX352",
+          "UX373",
+          "UX446"
+        ],
+        "parameters": [
+          {
+            "name": "Preculture date",
+            "value": "2026-03-09",
+            "unit": ""
+          },
+          {
+            "name": "Medium",
+            "value": "CM+Glc medium",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume",
+            "value": "3",
+            "unit": "mL"
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation duration",
+            "value": "overnight",
+            "unit": ""
+          },
+          {
+            "name": "Incubation mode",
+            "value": "rotating wheel",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-03-09_UMa133_preculture",
+          "2026-03-09_UX264_preculture",
+          "2026-03-09_UX266_preculture",
+          "2026-03-09_UX268_preculture",
+          "2026-03-09_UX271_preculture",
+          "2026-03-09_UX275_preculture",
+          "2026-03-09_UX318_preculture",
+          "2026-03-09_UX350_preculture",
+          "2026-03-09_UX351_preculture",
+          "2026-03-09_UX352_preculture",
+          "2026-03-09_UX373_preculture",
+          "2026-03-09_UX446_preculture"
+        ]
+      },
+      {
+        "name": "Main Culture Preparation and OD600 Measurement",
+        "description": "Precultures were inoculated into 4 mL Verduyn medium containing 1% glucose, incubated for 8 h, and measured by OD600. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "2026-03-09_UMa133_preculture",
+          "2026-03-09_UX264_preculture",
+          "2026-03-09_UX266_preculture",
+          "2026-03-09_UX268_preculture",
+          "2026-03-09_UX271_preculture",
+          "2026-03-09_UX275_preculture",
+          "2026-03-09_UX318_preculture",
+          "2026-03-09_UX350_preculture",
+          "2026-03-09_UX351_preculture",
+          "2026-03-09_UX352_preculture",
+          "2026-03-09_UX373_preculture",
+          "2026-03-09_UX446_preculture"
+        ],
+        "parameters": [
+          {
+            "name": "Main culture date",
+            "value": "2026-03-10",
+            "unit": ""
+          },
+          {
+            "name": "Culture vessel",
+            "value": "culture tubes",
+            "unit": ""
+          },
+          {
+            "name": "Medium",
+            "value": "Verduyn + 1% Glucose",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume",
+            "value": "4",
+            "unit": "mL"
+          },
+          {
+            "name": "Start OD600",
+            "value": "0.2",
+            "unit": ""
+          },
+          {
+            "name": "Preculture OD600",
+            "value": [
+              "10.53",
+              "10.40",
+              "12.00",
+              "11.69",
+              "11.60",
+              "11.47",
+              "11.79",
+              "10.58",
+              "11.58",
+              "11.27",
+              "10.02",
+              "10.78"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Inoculation volume",
+            "value": [
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80",
+              "80"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "OD600 measurement dilution",
+            "value": "160 µl PBS + 40 µl culture (1:5 dilution)",
+            "unit": ""
+          },
+          {
+            "name": "OD600 measurement plate",
+            "value": "transparent 96 well plate (Sarstedt Ref. 82.1581)",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation duration",
+            "value": "8",
+            "unit": "h"
+          },
+          {
+            "name": "Incubation mode",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "Main culture OD600",
+            "value": [
+              "0.75",
+              "0.70",
+              "0.74",
+              "0.75",
+              "0.83",
+              "0.69",
+              "0.72",
+              "0.73",
+              "0.73",
+              "0.74",
+              "0.69",
+              "0.76"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Main culture OD600 measurement volume",
+            "value": "200",
+            "unit": "µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Glucose concentration",
+            "value": "1",
+            "unit": "%"
+          }
+        ],
+        "outputs": [
+          "2026-03-10_UMa133_main_culture",
+          "2026-03-10_UX264_main_culture",
+          "2026-03-10_UX266_main_culture",
+          "2026-03-10_UX268_main_culture",
+          "2026-03-10_UX271_main_culture",
+          "2026-03-10_UX275_main_culture",
+          "2026-03-10_UX318_main_culture",
+          "2026-03-10_UX350_main_culture",
+          "2026-03-10_UX351_main_culture",
+          "2026-03-10_UX352_main_culture",
+          "2026-03-10_UX373_main_culture",
+          "2026-03-10_UX446_main_culture"
+        ]
+      },
+      {
+        "name": "BioLector Growth Experiment",
+        "description": "Main cultures were inoculated into fresh 48-well plates containing Verduyn medium under nitrogen limitation or with glucose, arabinose, or maltose for BioLector growth measurements. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "2026-03-10_UMa133_main_culture",
+          "2026-03-10_UX264_main_culture",
+          "2026-03-10_UX266_main_culture",
+          "2026-03-10_UX268_main_culture",
+          "2026-03-10_UX271_main_culture",
+          "2026-03-10_UX275_main_culture",
+          "2026-03-10_UX318_main_culture",
+          "2026-03-10_UX350_main_culture",
+          "2026-03-10_UX351_main_culture",
+          "2026-03-10_UX352_main_culture",
+          "2026-03-10_UX373_main_culture",
+          "2026-03-10_UX446_main_culture"
+        ],
+        "parameters": [
+          {
+            "name": "Plate type",
+            "value": "fresh 48 round well plate",
+            "unit": ""
+          },
+          {
+            "name": "Medium volume per well",
+            "value": "1.2",
+            "unit": "mL"
+          },
+          {
+            "name": "Target OD600",
+            "value": "0.1",
+            "unit": ""
+          },
+          {
+            "name": "Target culture volume",
+            "value": "1.5",
+            "unit": "mL"
+          },
+          {
+            "name": "Main culture volume",
+            "value": [
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250",
+              "250"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Well swap note 1",
+            "value": "B01 & B02 received UX271 instead of UX351",
+            "unit": ""
+          },
+          {
+            "name": "Well swap note 2",
+            "value": "C01 & C02 received UX351 instead of UX271",
+            "unit": ""
+          },
+          {
+            "name": "Blank 1",
+            "value": "Verduyn + 1% Malt + 250 µl Verduyn + 1% Glc",
+            "unit": ""
+          },
+          {
+            "name": "Blank 2",
+            "value": "Verduyn + 1% Ara + 250 µl Verduyn + 1% Glc",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Medium condition",
+            "value": [
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose",
+              "Verduyn with N-limitation (- N); Verduyn + 1% Glucose; Verduyn + 1% Arabinose; Verduyn + 1% Maltose"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "2026-03-10_UMa133_BioLector_growth",
+          "2026-03-10_UX264_BioLector_growth",
+          "2026-03-10_UX266_BioLector_growth",
+          "2026-03-10_UX268_BioLector_growth",
+          "2026-03-10_UX271_BioLector_growth",
+          "2026-03-10_UX275_BioLector_growth",
+          "2026-03-10_UX318_BioLector_growth",
+          "2026-03-10_UX350_BioLector_growth",
+          "2026-03-10_UX351_BioLector_growth",
+          "2026-03-10_UX352_BioLector_growth",
+          "2026-03-10_UX373_BioLector_growth",
+          "2026-03-10_UX446_BioLector_growth"
+        ]
+      },
+      {
+        "name": "Sugar Addition",
+        "description": "After 24 h, glucose, maltose, or arabinose solution was added to the corresponding BioLector wells. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "2026-03-10_UMa133_BioLector_growth",
+          "2026-03-10_UX264_BioLector_growth",
+          "2026-03-10_UX266_BioLector_growth",
+          "2026-03-10_UX268_BioLector_growth",
+          "2026-03-10_UX271_BioLector_growth",
+          "2026-03-10_UX275_BioLector_growth",
+          "2026-03-10_UX318_BioLector_growth",
+          "2026-03-10_UX350_BioLector_growth",
+          "2026-03-10_UX351_BioLector_growth",
+          "2026-03-10_UX352_BioLector_growth",
+          "2026-03-10_UX373_BioLector_growth",
+          "2026-03-10_UX446_BioLector_growth"
+        ],
+        "parameters": [
+          {
+            "name": "Addition date",
+            "value": "2026-03-11",
+            "unit": ""
+          },
+          {
+            "name": "Time after assay start",
+            "value": "24",
+            "unit": "h"
+          },
+          {
+            "name": "Sugar solution volume",
+            "value": "60",
+            "unit": "µL"
+          },
+          {
+            "name": "Sugar solution concentration",
+            "value": "25",
+            "unit": "%"
+          },
+          {
+            "name": "Final sugar concentration",
+            "value": "1",
+            "unit": "%"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Added sugar",
+            "value": [
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose",
+              "Glucose/Maltose/Arabinose"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "2026-03-10_UMa133_sugar_treated",
+          "2026-03-10_UX264_sugar_treated",
+          "2026-03-10_UX266_sugar_treated",
+          "2026-03-10_UX268_sugar_treated",
+          "2026-03-10_UX271_sugar_treated",
+          "2026-03-10_UX275_sugar_treated",
+          "2026-03-10_UX318_sugar_treated",
+          "2026-03-10_UX350_sugar_treated",
+          "2026-03-10_UX351_sugar_treated",
+          "2026-03-10_UX352_sugar_treated",
+          "2026-03-10_UX373_sugar_treated",
+          "2026-03-10_UX446_sugar_treated"
+        ]
+      },
+      {
+        "name": "Nitrogen Addition",
+        "description": "After 45 h, ammonium sulfate or sterile water was added to the corresponding wells. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "2026-03-10_UMa133_sugar_treated",
+          "2026-03-10_UX264_sugar_treated",
+          "2026-03-10_UX266_sugar_treated",
+          "2026-03-10_UX268_sugar_treated",
+          "2026-03-10_UX271_sugar_treated",
+          "2026-03-10_UX275_sugar_treated",
+          "2026-03-10_UX318_sugar_treated",
+          "2026-03-10_UX350_sugar_treated",
+          "2026-03-10_UX351_sugar_treated",
+          "2026-03-10_UX352_sugar_treated",
+          "2026-03-10_UX373_sugar_treated",
+          "2026-03-10_UX446_sugar_treated"
+        ],
+        "parameters": [
+          {
+            "name": "Addition date",
+            "value": "2026-03-12",
+            "unit": ""
+          },
+          {
+            "name": "Time after assay start",
+            "value": "45",
+            "unit": "h"
+          },
+          {
+            "name": "(NH4)2SO4 solution volume",
+            "value": "60",
+            "unit": "µL"
+          },
+          {
+            "name": "(NH4)2SO4 solution concentration",
+            "value": "25",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final (NH4)2SO4 concentration",
+            "value": "1",
+            "unit": "g/L"
+          },
+          {
+            "name": "Sterile H2O volume",
+            "value": "60",
+            "unit": "µL"
+          },
+          {
+            "name": "Stock dilution",
+            "value": "1:4 dilution of 100 g/L stock with sterile H2O = 25 g/L",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Nitrogen addition",
+            "value": [
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O",
+              "(NH4)2SO4 or sterile H2O"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "2026-03-10_UMa133_nitrogen_treated",
+          "2026-03-10_UX264_nitrogen_treated",
+          "2026-03-10_UX266_nitrogen_treated",
+          "2026-03-10_UX268_nitrogen_treated",
+          "2026-03-10_UX271_nitrogen_treated",
+          "2026-03-10_UX275_nitrogen_treated",
+          "2026-03-10_UX318_nitrogen_treated",
+          "2026-03-10_UX350_nitrogen_treated",
+          "2026-03-10_UX351_nitrogen_treated",
+          "2026-03-10_UX352_nitrogen_treated",
+          "2026-03-10_UX373_nitrogen_treated",
+          "2026-03-10_UX446_nitrogen_treated"
+        ]
+      },
+      {
+        "name": "BioLector Results Analysis",
+        "description": "Pcrg/Pima1 and Potef BioLector results were recorded and compared with BioLector 032_Pima1_Malt_+Glc. See detailed protocol in: protocols/eLabFTW_protocol_73918_BioLector_034_Pima1_Malt_Glc.elab2arc.md",
+        "inputs": [
+          "2026-03-10_UMa133_nitrogen_treated",
+          "2026-03-10_UX264_nitrogen_treated",
+          "2026-03-10_UX266_nitrogen_treated",
+          "2026-03-10_UX268_nitrogen_treated",
+          "2026-03-10_UX271_nitrogen_treated",
+          "2026-03-10_UX275_nitrogen_treated",
+          "2026-03-10_UX318_nitrogen_treated",
+          "2026-03-10_UX350_nitrogen_treated",
+          "2026-03-10_UX351_nitrogen_treated",
+          "2026-03-10_UX352_nitrogen_treated",
+          "2026-03-10_UX373_nitrogen_treated",
+          "2026-03-10_UX446_nitrogen_treated"
+        ],
+        "parameters": [
+          {
+            "name": "Results date",
+            "value": "2026-04-09",
+            "unit": ""
+          },
+          {
+            "name": "BioLector run",
+            "value": "JP034",
+            "unit": ""
+          },
+          {
+            "name": "Duplicate",
+            "value": "JP032 & JP034",
+            "unit": ""
+          },
+          {
+            "name": "Measured responses",
+            "value": "Pcrg/Pima1 and Potef",
+            "unit": ""
+          },
+          {
+            "name": "Reference experiment",
+            "value": "BioLector 032_Pima1_Malt_+Glc",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-03-10_UMa133_results",
+          "2026-03-10_UX264_results",
+          "2026-03-10_UX266_results",
+          "2026-03-10_UX268_results",
+          "2026-03-10_UX271_results",
+          "2026-03-10_UX275_results",
+          "2026-03-10_UX318_results",
+          "2026-03-10_UX350_results",
+          "2026-03-10_UX351_results",
+          "2026-03-10_UX352_results",
+          "2026-03-10_UX373_results",
+          "2026-03-10_UX446_results"
+        ],
+        "dataFiles": [
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png",
+          "grafik_38a110c5.elab2arc.png",
+          "grafik_5c18fdef.elab2arc.png"
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "optical density and reporter expression during microbial growth"
+      },
+      "technologyType": {
+        "name": "BioLector growth monitoring"
+      }
+    }
+  }
+}

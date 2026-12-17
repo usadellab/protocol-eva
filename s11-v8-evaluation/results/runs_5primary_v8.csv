@@ -1,0 +1,36 @@
+model_mode,model,mode,case_id,case_label,cell_p,cell_r,cell_f1,tp,pred_cells,gold_cells,col_f1,rec_p,rec_r,rec_f1,tables,rows,factor_cols,has_assay_metadata,ont_total_acc,ont_leaks,duration_sec,turns,validation_ok,prompt_tokens,completion_tokens,uncached_cost_usd,commit
+claude-opus-5-5__fast_v8,Claude-Opus-5-5,Fast (v8†),phage,#85318 Phage Seq.,0.883,0.9765,0.9274,83,94,85,0.625,0.4594,0.7444,0.5681,8,63,4,True,153,0,117.76,1,,25103,11450,0.32941,eab1193
+claude-opus-5-5__fast_v8,Claude-Opus-5-5,Fast (v8†),biolector034,#73918 BioLector-034,0.9167,1.0,0.9565,55,60,55,0.5882,0.467,0.5363,0.4993,8,92,3,True,328,0,71.61,1,,24563,8962,0.27749,eab1193
+claude-opus-5-5__fast_v8,Claude-Opus-5-5,Fast (v8†),sdy1,#51585 SDY1 Pheno.,1.0,1.0,1.0,15,15,15,0.5263,0.6472,0.7837,0.709,6,211,6,True,549,0,189.61,1,,23009,22580,0.54364,eab1193
+claude-opus-5-5__fast_v8,Claude-Opus-5-5,Fast (v8†),pux782,#71968 pUX782-787,0.9286,0.9512,0.9398,39,42,41,0.7234,0.6678,0.5429,0.5989,9,83,3,True,448,0,84.83,1,,20079,11291,0.30614,eab1193
+claude-opus-5-5__fast_v8,Claude-Opus-5-5,Fast (v8†),ux511,#72729 UX511-523,0.7818,1.0,0.8776,43,55,43,0.7778,0.7592,0.3774,0.5042,11,203,2,True,521,0,178.2,1,,22075,24820,0.5847,eab1193
+gemini-4-neon__fast_v8,Gemini-4-Neon,Fast (v8†),phage,#85318 Phage Seq.,0.883,0.9765,0.9274,83,94,85,0.575,0.4515,0.6992,0.5487,7,51,4,True,141,0,105.98,1,,23061,18497,0.34664,eab1193
+gemini-4-neon__fast_v8,Gemini-4-Neon,Fast (v8†),biolector034,#73918 BioLector-034,0.9322,1.0,0.9649,55,59,55,0.45,0.3627,0.4416,0.3983,10,126,3,True,338,0,175.74,1,,22745,26324,0.46309,eab1193
+gemini-4-neon__fast_v8,Gemini-4-Neon,Fast (v8†),sdy1,#51585 SDY1 Pheno.,0.9375,1.0,0.9677,15,16,15,0.5263,0.6694,0.6938,0.6814,6,216,3,True,444,0,199.7,1,,21366,34678,0.58427,eab1193
+gemini-4-neon__fast_v8,Gemini-4-Neon,Fast (v8†),pux782,#71968 pUX782-787,0.8367,1.0,0.9111,41,49,41,0.589,0.5923,0.565,0.5783,9,83,3,True,572,0,190.19,1,,23152,29783,0.5162,eab1193
+gemini-4-neon__fast_v8,Gemini-4-Neon,Fast (v8†),ux511,#72729 UX511-523,0.7778,0.9767,0.866,42,54,43,0.6602,0.7545,0.3854,0.5102,12,210,2,True,522,0,263.31,1,,25041,46245,0.7688,eab1193
+minimax-m4__fast_v8,MiniMax-M4,Fast (v8†),phage,#85318 Phage Seq.,0.8557,0.9765,0.9121,83,97,85,0.5055,0.2521,0.6654,0.3657,8,78,1,True,216,0,187.55,1,,6917,17879,0.06096,eab1193
+minimax-m4__fast_v8,MiniMax-M4,Fast (v8†),biolector034,#73918 BioLector-034,0.9016,1.0,0.9483,55,61,55,0.4107,0.1018,0.5268,0.1706,13,520,3,True,1178,0,229.09,1,,6579,50982,0.16331,eab1193
+minimax-m4__fast_v8,MiniMax-M4,Fast (v8†),sdy1,#51585 SDY1 Pheno.,0.9375,1.0,0.9677,15,16,15,0.5714,0.5986,0.5589,0.5781,5,204,3,True,444,0,165.77,1,,5498,23400,0.07694,eab1193
+minimax-m4__fast_v8,MiniMax-M4,Fast (v8†),pux782,#71968 pUX782-787,0.8043,0.9024,0.8506,37,46,41,0.5409,0.3906,0.4544,0.4201,9,165,5,True,554,0,372.64,1,,6990,35287,0.11498,eab1193
+minimax-m4__fast_v8,MiniMax-M4,Fast (v8†),ux511,#72729 UX511-523,0.6418,1.0,0.7818,43,67,43,0.6107,0.3746,0.7218,0.4932,27,1061,14,True,1428,0,641.36,1,,8410,90901,0.28852,eab1193
+minimax-m3.1-flash__automatic_v8,MiniMax-M3.1-Flash,Automatic (v8†),phage,#85318 Phage Seq.,0.8556,0.9059,0.88,77,90,85,0.5294,0.5405,0.4511,0.4918,9,59,5,True,121,0,28.86,1,True,3565,6106,0.0042,7685766
+minimax-m3.1-flash__automatic_v8,MiniMax-M3.1-Flash,Automatic (v8†),biolector034,#73918 BioLector-034,0.8983,0.9636,0.9298,53,59,55,0.433,0.4062,0.3312,0.3649,7,97,4,True,273,0,43.31,2,True,13788,11049,0.0087,7685766
+minimax-m3.1-flash__automatic_v8,MiniMax-M3.1-Flash,Automatic (v8†),sdy1,#51585 SDY1 Pheno.,0.9375,1.0,0.9677,15,16,15,0.4375,0.8661,0.1178,0.2074,6,31,9,True,62,0,53.52,1,True,1709,5374,0.00348,7685766
+minimax-m3.1-flash__automatic_v8,MiniMax-M3.1-Flash,Automatic (v8†),pux782,#71968 pUX782-787,0.7826,0.878,0.8276,36,46,41,0.4857,0.4823,0.4018,0.4384,16,123,6,True,659,0,57.6,2,True,20140,16274,0.01279,7685766
+minimax-m3.1-flash__automatic_v8,MiniMax-M3.1-Flash,Automatic (v8†),ux511,#72729 UX511-523,0.8857,0.7209,0.7949,31,35,43,0.5435,0.5436,0.1444,0.2282,25,176,23,True,313,0,59.31,2,False,23814,16112,0.01324,7685766
+minimax-m3.1-flash__fast_v8,MiniMax-M3.1-Flash,Fast (v8†),phage,#85318 Phage Seq.,0.883,0.9765,0.9274,83,94,85,0.525,0.4263,0.6955,0.5286,8,63,6,True,153,0,28.49,1,,6921,7658,0.00563,eab1193
+minimax-m3.1-flash__fast_v8,MiniMax-M3.1-Flash,Fast (v8†),biolector034,#73918 BioLector-034,0.8983,0.9636,0.9298,53,59,55,0.4,0.3542,0.4101,0.3801,8,109,5,True,261,0,48.43,1,,6583,10611,0.00735,eab1193
+minimax-m3.1-flash__fast_v8,MiniMax-M3.1-Flash,Fast (v8†),sdy1,#51585 SDY1 Pheno.,1.0,0.2,0.3333,3,3,15,0.4103,0.2392,0.4101,0.3022,4,197,5,True,346,0,41.76,1,,5502,14276,0.00939,eab1193
+minimax-m3.1-flash__fast_v8,MiniMax-M3.1-Flash,Fast (v8†),pux782,#71968 pUX782-787,0.7872,0.9024,0.8409,37,47,41,0.4,0.4708,0.5051,0.4873,8,106,7,True,608,0,37.11,1,,6994,13040,0.00887,eab1193
+minimax-m3.1-flash__fast_v8,MiniMax-M3.1-Flash,Fast (v8†),ux511,#72729 UX511-523,0.6825,1.0,0.8113,43,63,43,0.5306,0.6209,0.2353,0.3412,26,208,9,True,480,0,56.63,1,,8414,18792,0.01254,eab1193
+minimax-m3.1-flash__agent_dec10,MiniMax-M3.1-Flash,Agent (pre-v8 Dec 10),phage,#85318 Phage Seq.,0.8571,0.9882,0.918,84,98,85,0.5217,0.3867,0.4361,0.4099,12,89,0,False,228,0,84.22,3,True,25634,12482,0.01133,pre-v8 (2026-12-10)
+minimax-m3.1-flash__agent_dec10,MiniMax-M3.1-Flash,Agent (pre-v8 Dec 10),biolector034,#73918 BioLector-034,0.9143,0.5818,0.7111,32,35,55,0.3579,0.1735,0.3155,0.2238,7,148,1,False,465,0,219.42,8,True,169824,34892,0.04641,pre-v8 (2026-12-10)
+minimax-m3.1-flash__agent_dec10,MiniMax-M3.1-Flash,Agent (pre-v8 Dec 10),sdy1,#51585 SDY1 Pheno.,0.9333,0.9333,0.9333,14,15,15,0.4375,0.5947,0.121,0.2011,4,38,4,False,68,0,43.25,3,True,15038,5564,0.00559,pre-v8 (2026-12-10)
+minimax-m3.1-flash__agent_dec10,MiniMax-M3.1-Flash,Agent (pre-v8 Dec 10),pux782,#71968 pUX782-787,0.9412,0.7805,0.8533,32,34,41,0.5324,0.5302,0.2507,0.3404,8,59,0,False,241,0,280.49,1,,6307,9628,0.00672,pre-v8 (2026-12-10)
+minimax-m3.1-flash__agent_dec10,MiniMax-M3.1-Flash,Agent (pre-v8 Dec 10),ux511,#72729 UX511-523,0.7288,1.0,0.8431,43,59,43,0.4706,0.6388,0.2239,0.3316,33,241,0,False,488,0,543.66,7,True,235203,67563,0.07582,pre-v8 (2026-12-10)
+inkling-2-mini-4bit__omlx_automatic,Inkling-2-Mini-4bit,Automatic (oMLX†),phage,#85318 Phage Seq.,0.807,0.5412,0.6479,46,57,85,0.2712,0.4819,0.3496,0.4052,7,42,0,False,94,0,73.93,4,,46972,3984,0.0,pre-v8 (2026-12-08)
+inkling-2-mini-4bit__omlx_automatic,Inkling-2-Mini-4bit,Automatic (oMLX†),biolector034,#73918 BioLector-034,0.9474,0.9818,0.9643,54,57,55,0.3846,0.5493,0.2902,0.3798,7,73,0,False,273,0,79.75,3,,33114,4920,0.0,pre-v8 (2026-12-08)
+inkling-2-mini-4bit__omlx_automatic,Inkling-2-Mini-4bit,Automatic (oMLX†),sdy1,#51585 SDY1 Pheno.,1.0,1.0,1.0,15,15,15,0.3333,0.8387,0.0557,0.1044,5,19,1,False,34,0,33.35,3,,14999,1255,0.0,pre-v8 (2026-12-08)
+inkling-2-mini-4bit__omlx_automatic,Inkling-2-Mini-4bit,Automatic (oMLX†),pux782,#71968 pUX782-787,1.0,0.561,0.7188,23,23,41,0.3656,0.7568,0.1806,0.2917,9,85,1,False,158,0,63.16,3,,43217,2920,0.0,pre-v8 (2026-12-08)
+inkling-2-mini-4bit__omlx_automatic,Inkling-2-Mini-4bit,Automatic (oMLX†),ux511,#72729 UX511-523,1.0,0.5349,0.697,23,23,43,0.3438,0.8949,0.0874,0.1593,16,109,0,False,231,0,110.04,5,,105511,6413,0.0,pre-v8 (2026-12-08)

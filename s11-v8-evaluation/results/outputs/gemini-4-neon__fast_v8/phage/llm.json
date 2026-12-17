@@ -1,0 +1,1146 @@
+{
+  "caseId": "phage",
+  "label": "#85318 Phage Seq.",
+  "model": "Gemini-4-Neon",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "BAS33_R1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "B_R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "B_R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R3",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "B_R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "BD_R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "BD_R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R3",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "material type",
+            "value": "Extracted DNA",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "replicate",
+            "value": "R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "sample abbreviation",
+            "value": "BD_R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "collection date",
+            "value": "17/07/2025",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          },
+          {
+            "category": "location",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25341"
+          },
+          {
+            "category": "provider",
+            "value": "Larissa Ernst; Julia Frunzke",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37900"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "QC of provided DNA",
+        "description": "Quality control of extracted DNA samples by Nanodrop spectrophotometry, duplicate Qubit fluorometry, 0.8% agarose gel electrophoresis stained with GelRed, and overnight homogenization on a tube roller (slow rotation). See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1",
+          "BAS33_R2",
+          "BAS33_R3",
+          "BAS33_Dau5_R1",
+          "BAS33_Dau5_R2",
+          "BAS33_Dau5_R3"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "581.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "49578.98",
+            "unit": ""
+          },
+          {
+            "name": "Nanodrop DNA concentration",
+            "value": [
+              "734",
+              "521",
+              "569",
+              "405",
+              "414",
+              "523"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Nanodrop A260/A280",
+            "value": [
+              "1.8",
+              "1.9",
+              "1.8",
+              "1.8",
+              "1.9",
+              "1.7"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Nanodrop A260/A230",
+            "value": [
+              "2.1",
+              "2.4",
+              "2.4",
+              "2.2",
+              "2.2",
+              "2.0"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Qubit DNA concentration 1",
+            "value": [
+              "292",
+              "97.8",
+              "117",
+              "116",
+              "127",
+              "173"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit DNA concentration 2",
+            "value": [
+              "107",
+              "93",
+              "242",
+              "96.2",
+              "94.6",
+              "94.2"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit DNA concentration average",
+            "value": [
+              "199.5",
+              "95.4",
+              "179.5",
+              "106.1",
+              "110.6",
+              "133.6"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Agarose gel concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Gel loading volume",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "Gel dye",
+            "value": "GelRed",
+            "unit": ""
+          },
+          {
+            "name": "Mixing method",
+            "value": "tube roller (slow rotation)",
+            "unit": ""
+          },
+          {
+            "name": "Mixing duration",
+            "value": "overnight",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BAS33_R1_QC",
+          "BAS33_R2_QC",
+          "BAS33_R3_QC",
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R3_QC"
+        ],
+        "dataFiles": [
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Sample preparation",
+        "description": "Preparation of two diluted DNA inputs per sample (main sequencing library 1 and backup library 2) targeting 400 ng DNA input with calculated volumes rounded up to the next whole µL, followed by Qubit concentration verification. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R3_QC",
+          "BAS33_Dau5_R3_QC",
+          "BAS33_R1_QC",
+          "BAS33_R1_QC",
+          "BAS33_R2_QC",
+          "BAS33_R2_QC",
+          "BAS33_R3_QC",
+          "BAS33_R3_QC"
+        ],
+        "parameters": [
+          {
+            "name": "Recommended DNA input",
+            "value": "400",
+            "unit": "ng"
+          },
+          {
+            "name": "Library designation",
+            "value": [
+              "main sequencing library (1)",
+              "backup library (2)",
+              "main sequencing library (1)",
+              "backup library (2)",
+              "main sequencing library (1)",
+              "backup library (2)",
+              "main sequencing library (1)",
+              "backup library (2)",
+              "main sequencing library (1)",
+              "backup library (2)",
+              "main sequencing library (1)",
+              "backup library (2)"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Calculated sample volume",
+            "value": [
+              "2.01",
+              "2.01",
+              "4.19",
+              "4.19",
+              "2.2",
+              "2.2",
+              "3.77",
+              "3.77",
+              "3.61",
+              "3.61",
+              "2.99",
+              "2.99"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Volume rounding rule",
+            "value": "rounded up to next whole µL",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD1",
+            "value": "514.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "49774.29",
+            "unit": ""
+          },
+          {
+            "name": "Qubit DNA concentration",
+            "value": [
+              "45.0",
+              "46.8",
+              "45.0",
+              "50.4",
+              "43.0",
+              "59.8",
+              "48.0",
+              "49.0",
+              "41.6",
+              "49.2",
+              "44.2",
+              "43.8"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Prepared sample volume",
+            "value": "11",
+            "unit": "µL"
+          },
+          {
+            "name": "Total DNA amount",
+            "value": [
+              "495",
+              "514.8",
+              "495",
+              "554.4",
+              "473",
+              "657.8",
+              "528",
+              "539",
+              "457.6",
+              "541.2",
+              "486.2",
+              "481.8"
+            ],
+            "unit": "ng"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BD_R1 1",
+          "BD_R1 2",
+          "BD_R2 1",
+          "BD_R2 2",
+          "BD_R3 1",
+          "BD_R3 2",
+          "B_R1 1",
+          "B_R1 2",
+          "B_R2 1",
+          "B_R2 2",
+          "B_R3 1",
+          "B_R3 2"
+        ]
+      },
+      {
+        "name": "Native FFPE repair and A-tailing",
+        "description": "Native FFPE DNA repair and end-prep/A-tailing performed according to the Oxford Nanopore Technologies Native Barcoding Kit 24 V14 (SQK-NBD114.24) protocol, followed by Qubit concentration check. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BD_R1 1",
+          "BD_R1 2",
+          "BD_R2 1",
+          "BD_R2 2",
+          "BD_R3 1",
+          "BD_R3 2",
+          "B_R1 1",
+          "B_R1 2",
+          "B_R2 1",
+          "B_R2 2",
+          "B_R3 1",
+          "B_R3 2"
+        ],
+        "parameters": [
+          {
+            "name": "Library preparation kit",
+            "value": "Oxford Nanopore Technologies Native Barcoding Kit 24 V14 (SQK-NBD114.24)",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD1",
+            "value": "544.58",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "47818.55",
+            "unit": ""
+          },
+          {
+            "name": "Qubit DNA concentration after A-tailing",
+            "value": [
+              "33.4",
+              "52.8",
+              "39.8",
+              "56.2",
+              "32.4",
+              "30.8",
+              "32.6",
+              "32.4",
+              "33.6",
+              "35.8",
+              "36.8",
+              "31.4"
+            ],
+            "unit": "ng/µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BD_R1 1_A-tailed",
+          "BD_R1 2_A-tailed",
+          "BD_R2 1_A-tailed",
+          "BD_R2 2_A-tailed",
+          "BD_R3 1_A-tailed",
+          "BD_R3 2_A-tailed",
+          "B_R1 1_A-tailed",
+          "B_R1 2_A-tailed",
+          "B_R2 1_A-tailed",
+          "B_R2 2_A-tailed",
+          "B_R3 1_A-tailed",
+          "B_R3 2_A-tailed"
+        ]
+      },
+      {
+        "name": "Native barcoding",
+        "description": "Native barcode ligation using Native Barcoding Kit 24 V14 (SQK-NBD114.24) with identical barcodes assigned per biological sample across Library 1 and Library 2, followed by pooling samples into each library and Qubit quantification. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BD_R1 1_A-tailed",
+          "BD_R1 2_A-tailed",
+          "BD_R2 1_A-tailed",
+          "BD_R2 2_A-tailed",
+          "BD_R3 1_A-tailed",
+          "BD_R3 2_A-tailed",
+          "B_R1 1_A-tailed",
+          "B_R1 2_A-tailed",
+          "B_R2 1_A-tailed",
+          "B_R2 2_A-tailed",
+          "B_R3 1_A-tailed",
+          "B_R3 2_A-tailed"
+        ],
+        "parameters": [
+          {
+            "name": "Library preparation kit",
+            "value": "Native Barcoding Kit 24 V14 (SQK-NBD114.24)",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode",
+            "value": [
+              "NB19",
+              "NB19",
+              "NB20",
+              "NB20",
+              "NB21",
+              "NB21",
+              "NB22",
+              "NB22",
+              "NB23",
+              "NB23",
+              "NB24",
+              "NB24"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD1",
+            "value": "531.89",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "43225.78",
+            "unit": ""
+          },
+          {
+            "name": "Qubit DNA concentration after barcoding and pooling",
+            "value": [
+              "51.4",
+              "48.4",
+              "51.4",
+              "48.4",
+              "51.4",
+              "48.4",
+              "51.4",
+              "48.4",
+              "51.4",
+              "48.4",
+              "51.4",
+              "48.4"
+            ],
+            "unit": "ng/µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "Library 1",
+          "Library 2",
+          "Library 1",
+          "Library 2",
+          "Library 1",
+          "Library 2",
+          "Library 1",
+          "Library 2",
+          "Library 1",
+          "Library 2",
+          "Library 1",
+          "Library 2"
+        ]
+      },
+      {
+        "name": "Adapter Ligation",
+        "description": "Sequencing adapter ligation of pooled barcoded libraries using Native Barcoding Kit 24 V14 (SQK-NBD114.24), followed by Qubit quantification. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "Library 1",
+          "Library 2"
+        ],
+        "parameters": [
+          {
+            "name": "Library preparation kit",
+            "value": "Native Barcoding Kit 24 V14 (SQK-NBD114.24)",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD1",
+            "value": "544.97",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "42140.42",
+            "unit": ""
+          },
+          {
+            "name": "Qubit DNA concentration after Adapter Ligation",
+            "value": [
+              "48",
+              "58.6"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Library volume",
+            "value": "24",
+            "unit": "µL"
+          },
+          {
+            "name": "Total DNA amount",
+            "value": [
+              "1152",
+              "1406.4"
+            ],
+            "unit": "ng"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "Library 1_adapter_ligated",
+          "Library 2_adapter_ligated"
+        ]
+      },
+      {
+        "name": "Sequencing",
+        "description": "Loading and sequencing of Library 1 on an Oxford Nanopore PromethION FLO-PRO114M flow cell (PBE55013, port 2H). See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "Library 1_adapter_ligated"
+        ],
+        "parameters": [
+          {
+            "name": "Sequencing platform",
+            "value": "PromethION",
+            "unit": ""
+          },
+          {
+            "name": "Flow cell type",
+            "value": "FLO-PRO114M",
+            "unit": ""
+          },
+          {
+            "name": "Flow cell ID",
+            "value": "PBE55013",
+            "unit": ""
+          },
+          {
+            "name": "Flow cell port",
+            "value": "2H",
+            "unit": ""
+          },
+          {
+            "name": "Initial pores",
+            "value": "6924",
+            "unit": ""
+          },
+          {
+            "name": "Run name",
+            "value": "20250721_bacteriophagesBas33_NB_DNA_prom",
+            "unit": ""
+          },
+          {
+            "name": "Estimated bases",
+            "value": "134.82",
+            "unit": "Gb"
+          },
+          {
+            "name": "Estimated N50",
+            "value": "1.49",
+            "unit": "kb"
+          },
+          {
+            "name": "Reads",
+            "value": "113.75",
+            "unit": "M"
+          },
+          {
+            "name": "Runtime",
+            "value": "68 hrs 44 mins",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "20250721_bacteriophagesBas33_NB_DNA_prom"
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "DNA sequencing"
+      },
+      "technologyType": {
+        "name": "Nanopore sequencing"
+      }
+    }
+  }
+}

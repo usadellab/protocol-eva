@@ -1,0 +1,624 @@
+{
+  "caseId": "biolector034",
+  "label": "#73918 BioLector-034",
+  "model": "Inkling-2-Mini-4bit",
+  "mode": "omlx_automatic",
+  "llmData": {
+    "assayMetadata": {
+      "assayTitle": "BioLector Pima1 Malt Glc",
+      "assayType": "BioLector growth experiment"
+    },
+    "protocols": [
+      {
+        "name": "Media preparation",
+        "inputs": [],
+        "outputs": [
+          "Verduyn_N_limited_medium"
+        ],
+        "parameters": [
+          {
+            "name": "Total volume",
+            "value": "200",
+            "unit": "ml"
+          },
+          {
+            "name": "Glucose volume",
+            "value": "20",
+            "unit": "ml"
+          },
+          {
+            "name": "Glucose stock",
+            "value": "50",
+            "unit": "%"
+          },
+          {
+            "name": "Glucose final concentration",
+            "value": "5",
+            "unit": "%"
+          },
+          {
+            "name": "MES buffer pH 7 volume",
+            "value": "40",
+            "unit": "ml"
+          },
+          {
+            "name": "MES buffer stock",
+            "value": "1",
+            "unit": "M"
+          },
+          {
+            "name": "MES buffer final",
+            "value": "0.2",
+            "unit": "M"
+          },
+          {
+            "name": "KH2PO4 volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "KH2PO4 stock",
+            "value": "50",
+            "unit": "g/l"
+          },
+          {
+            "name": "KH2PO4 final",
+            "value": "0.5",
+            "unit": "g/l"
+          },
+          {
+            "name": "(NH4)2SO4 volume",
+            "value": "1",
+            "unit": "ml"
+          },
+          {
+            "name": "(NH4)2SO4 stock",
+            "value": "100",
+            "unit": "g/l"
+          },
+          {
+            "name": "(NH4)2SO4 final",
+            "value": "0.5",
+            "unit": "g/l"
+          },
+          {
+            "name": "MgSO4 x 7 H2O volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "MgSO4 stock",
+            "value": "20",
+            "unit": "g/l"
+          },
+          {
+            "name": "MgSO4 final",
+            "value": "0.2",
+            "unit": "g/l"
+          },
+          {
+            "name": "FeCl3 x 6 H2O volume",
+            "value": "2",
+            "unit": "ml"
+          },
+          {
+            "name": "FeCl3 stock",
+            "value": "1",
+            "unit": "g/l"
+          },
+          {
+            "name": "FeCl3 final",
+            "value": "0.01",
+            "unit": "g/l"
+          },
+          {
+            "name": "Trace element solution volume",
+            "value": "0.2",
+            "unit": "ml"
+          },
+          {
+            "name": "Trace element stock",
+            "value": "1000",
+            "unit": "X"
+          },
+          {
+            "name": "Trace element final",
+            "value": "1",
+            "unit": "X"
+          },
+          {
+            "name": "MilliQ H2O",
+            "value": "132.8",
+            "unit": "ml"
+          }
+        ]
+      },
+      {
+        "name": "Precultures",
+        "inputs": [
+          "UMa133",
+          "UX264",
+          "UX266",
+          "UX268",
+          "UX271",
+          "UX275",
+          "UX318",
+          "UX350",
+          "UX351",
+          "UX352",
+          "UX373",
+          "UX446"
+        ],
+        "outputs": [
+          "UMa133_preculture",
+          "UX264_preculture",
+          "UX266_preculture",
+          "UX268_preculture",
+          "UX271_preculture",
+          "UX275_preculture",
+          "UX318_preculture",
+          "UX350_preculture",
+          "UX351_preculture",
+          "UX352_preculture",
+          "UX373_preculture",
+          "UX446_preculture"
+        ],
+        "parameters": [
+          {
+            "name": "Volume",
+            "value": "3",
+            "unit": "ml"
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Duration",
+            "value": "overnight",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "Main cultures",
+        "inputs": [
+          "UMa133_preculture",
+          "UX264_preculture",
+          "UX266_preculture",
+          "UX268_preculture",
+          "UX271_preculture",
+          "UX275_preculture",
+          "UX318_preculture",
+          "UX350_preculture",
+          "UX351_preculture",
+          "UX352_preculture",
+          "UX373_preculture",
+          "UX446_preculture"
+        ],
+        "outputs": [
+          "UMa133_main",
+          "UX264_main",
+          "UX266_main",
+          "UX268_main",
+          "UX271_main",
+          "UX275_main",
+          "UX318_main",
+          "UX350_main",
+          "UX351_main",
+          "UX352_main",
+          "UX373_main",
+          "UX446_main"
+        ],
+        "parameters": [
+          {
+            "name": "Volume",
+            "value": "4",
+            "unit": "ml"
+          },
+          {
+            "name": "Start OD600",
+            "value": "0.2",
+            "unit": ""
+          },
+          {
+            "name": "OD600 of precultures",
+            "value": [
+              "10.53",
+              "10.40",
+              "12.00",
+              "11.69",
+              "11.60",
+              "11.47",
+              "11.79",
+              "10.58",
+              "11.58",
+              "11.27",
+              "10.02",
+              "10.78"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Inoculation volume",
+            "value": "80",
+            "unit": "µl"
+          },
+          {
+            "name": "Dilution",
+            "value": "1:5",
+            "unit": ""
+          },
+          {
+            "name": "Dilution PBS volume",
+            "value": "160",
+            "unit": "µl"
+          },
+          {
+            "name": "Dilution culture volume",
+            "value": "40",
+            "unit": "µl"
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Duration",
+            "value": "8",
+            "unit": "h"
+          }
+        ]
+      },
+      {
+        "name": "BioLector growth experiment",
+        "inputs": [
+          "UMa133_main",
+          "UX264_main",
+          "UX266_main",
+          "UX268_main",
+          "UX271_main",
+          "UX275_main",
+          "UX318_main",
+          "UX350_main",
+          "UX351_main",
+          "UX352_main",
+          "UX373_main",
+          "UX446_main"
+        ],
+        "outputs": [
+          "UMa133_biolector",
+          "UX264_biolector",
+          "UX266_biolector",
+          "UX268_biolector",
+          "UX271_biolector",
+          "UX275_biolector",
+          "UX318_biolector",
+          "UX350_biolector",
+          "UX351_biolector",
+          "UX352_biolector",
+          "UX373_biolector",
+          "UX446_biolector"
+        ],
+        "parameters": [
+          {
+            "name": "Culture volume per well",
+            "value": "200",
+            "unit": "µl"
+          },
+          {
+            "name": "Medium volume per well",
+            "value": "1.2",
+            "unit": "ml"
+          },
+          {
+            "name": "OD600 of main cultures",
+            "value": [
+              "0.75",
+              "0.70",
+              "0.74",
+              "0.75",
+              "0.83",
+              "0.69",
+              "0.72",
+              "0.73",
+              "0.73",
+              "0.74",
+              "0.69",
+              "0.76"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Volume for 1.5 ml with OD600 = 0.1",
+            "value": "250",
+            "unit": "µl"
+          }
+        ]
+      },
+      {
+        "name": "Addition of Glucose/Maltose/Arabinose",
+        "inputs": [
+          "UMa133_biolector",
+          "UX264_biolector",
+          "UX266_biolector",
+          "UX268_biolector",
+          "UX271_biolector",
+          "UX275_biolector",
+          "UX318_biolector",
+          "UX350_biolector",
+          "UX351_biolector",
+          "UX352_biolector",
+          "UX373_biolector",
+          "UX446_biolector"
+        ],
+        "outputs": [
+          "UMa133_sugar_added",
+          "UX264_sugar_added",
+          "UX266_sugar_added",
+          "UX268_sugar_added",
+          "UX271_sugar_added",
+          "UX275_sugar_added",
+          "UX318_sugar_added",
+          "UX350_sugar_added",
+          "UX351_sugar_added",
+          "UX352_sugar_added",
+          "UX373_sugar_added",
+          "UX446_sugar_added"
+        ],
+        "parameters": [
+          {
+            "name": "Time after start",
+            "value": "24",
+            "unit": "h"
+          },
+          {
+            "name": "Sugar solution volume",
+            "value": "60",
+            "unit": "µl"
+          },
+          {
+            "name": "Sugar solution concentration",
+            "value": "25",
+            "unit": "%"
+          },
+          {
+            "name": "Final sugar concentration",
+            "value": "1",
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "name": "Addition of Nitrogen",
+        "inputs": [
+          "UMa133_sugar_added",
+          "UX264_sugar_added",
+          "UX266_sugar_added",
+          "UX268_sugar_added",
+          "UX271_sugar_added",
+          "UX275_sugar_added",
+          "UX318_sugar_added",
+          "UX350_sugar_added",
+          "UX351_sugar_added",
+          "UX352_sugar_added",
+          "UX373_sugar_added",
+          "UX446_sugar_added"
+        ],
+        "outputs": [
+          "UMa133_nitrogen_added",
+          "UX264_nitrogen_added",
+          "UX266_nitrogen_added",
+          "UX268_nitrogen_added",
+          "UX271_nitrogen_added",
+          "UX275_nitrogen_added",
+          "UX318_nitrogen_added",
+          "UX350_nitrogen_added",
+          "UX351_nitrogen_added",
+          "UX352_nitrogen_added",
+          "UX373_nitrogen_added",
+          "UX446_nitrogen_added"
+        ],
+        "parameters": [
+          {
+            "name": "Time after start",
+            "value": "45",
+            "unit": "h"
+          },
+          {
+            "name": "(NH4)2SO4 volume",
+            "value": "60",
+            "unit": "µl"
+          },
+          {
+            "name": "(NH4)2SO4 stock",
+            "value": "25",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final (NH4)2SO4 concentration",
+            "value": "1",
+            "unit": "g/L"
+          },
+          {
+            "name": "Sterile H2O volume",
+            "value": "60",
+            "unit": "µl"
+          }
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "name": "UMa133",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX264",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX266",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX268",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX271",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX275",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX318",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX350",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX351",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX352",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX373",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      },
+      {
+        "name": "UX446",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          }
+        ]
+      }
+    ]
+  }
+}

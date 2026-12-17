@@ -1,0 +1,2098 @@
+{
+  "caseId": "ux511",
+  "label": "#72729 UX511-523",
+  "model": "Gemini-4-Neon",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "pUX782 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX783 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX784 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX785 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX786 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX787 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX797 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX797",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX798 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX798",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX799 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX799",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX800 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX800",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX801 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX801",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX802 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX802",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX803 #1",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Material type",
+            "value": "plasmid DNA",
+            "unit": "",
+            "termSource": "BAO",
+            "termAccession": "BAO:0000317",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000837"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX803",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Clone",
+            "value": "#1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-06_UMa133",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-13_UMa133",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "2026-05-28_UMa133",
+        "organism": "Ustilago maydis",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Ustilago maydis",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:5270",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Plasmid digest for U. maydis transformation",
+        "description": "Restriction digestion of plasmids pUX782-787 (2026-02-13) and pUX797-803 (2026-03-04) with SspI-HF overnight at 37 °C for Ustilago maydis transformation. See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "pUX782 #1",
+          "pUX783 #1",
+          "pUX784 #1",
+          "pUX785 #1",
+          "pUX786 #1",
+          "pUX787 #1",
+          "pUX797 #1",
+          "pUX798 #1",
+          "pUX799 #1",
+          "pUX800 #1",
+          "pUX801 #1",
+          "pUX802 #1",
+          "pUX803 #1"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-02-13",
+              "2026-02-13",
+              "2026-02-13",
+              "2026-02-13",
+              "2026-02-13",
+              "2026-02-13",
+              "2026-03-04",
+              "2026-03-04",
+              "2026-03-04",
+              "2026-03-04",
+              "2026-03-04",
+              "2026-03-04",
+              "2026-03-04"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Plasmid concentration",
+            "value": [
+              "410",
+              "400",
+              "400",
+              "290",
+              "410",
+              "360",
+              "175",
+              "795",
+              "615",
+              "760",
+              "705",
+              "610",
+              "520"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Plasmid amount",
+            "value": "6",
+            "unit": "µg"
+          },
+          {
+            "name": "Plasmid volume",
+            "value": [
+              "15",
+              "15",
+              "15",
+              "21",
+              "15",
+              "17",
+              "34",
+              "8",
+              "10",
+              "8",
+              "9",
+              "10",
+              "12"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Buffer",
+            "value": "rCutSmart buffer",
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35225"
+          },
+          {
+            "name": "Buffer volume",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "µL",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0920056"
+          },
+          {
+            "name": "Restriction enzyme",
+            "value": "SspI-HF",
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000732"
+          },
+          {
+            "name": "Enzyme volume",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "H2O volume (ad 30 µL)",
+            "value": [
+              "11",
+              "11",
+              "11",
+              "5",
+              "11",
+              "9",
+              "11",
+              "18",
+              "16",
+              "18",
+              "17",
+              "16",
+              "14"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Test digest volume",
+            "value": "3",
+            "unit": "µL"
+          },
+          {
+            "name": "Test digest plasmid amount",
+            "value": "600",
+            "unit": "ng"
+          },
+          {
+            "name": "Expected fragment sizes",
+            "value": [
+              "5151 bp, 2104 bp, 616 bp",
+              "6824 bp, 2104 bp, 616 bp",
+              "6524 bp, 2104 bp, 616 bp",
+              "6624 bp, 2104 bp, 616 bp",
+              "6627 bp, 2104 bp, 616 bp",
+              "6633 bp, 2104 bp, 616 bp",
+              "6624 bp, 2104 bp, 616 bp",
+              "6627 bp, 2104 bp, 616 bp",
+              "6633 bp, 2104 bp, 616 bp",
+              "6624 bp, 2104 bp, 616 bp",
+              "6615 bp, 2104 bp, 616 bp",
+              "6609 bp, 2104 bp, 616 bp",
+              "6631 bp, 2104 bp, 616 bp"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Temperature",
+            "value": "37",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Incubation time",
+            "value": "overnight",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000185",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "pUX782 #1_SspI_digest",
+          "pUX783 #1_SspI_digest",
+          "pUX784 #1_SspI_digest",
+          "pUX785 #1_SspI_digest",
+          "pUX786 #1_SspI_digest",
+          "pUX787 #1_SspI_digest",
+          "pUX797 #1_SspI_digest",
+          "pUX798 #1_SspI_digest",
+          "pUX799 #1_SspI_digest",
+          "pUX800 #1_SspI_digest",
+          "pUX801 #1_SspI_digest",
+          "pUX802 #1_SspI_digest",
+          "pUX803 #1_SspI_digest"
+        ]
+      },
+      {
+        "name": "Agarose gel electrophoresis of test digests",
+        "description": "Verification of SspI-HF plasmid test digests on 0.8% agarose gels in 1X TAE buffer with Midori Green (2026-02-18 and 2026-03-05). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "pUX782 #1_SspI_digest",
+          "pUX783 #1_SspI_digest",
+          "pUX784 #1_SspI_digest",
+          "pUX785 #1_SspI_digest",
+          "pUX786 #1_SspI_digest",
+          "pUX787 #1_SspI_digest",
+          "pUX797 #1_SspI_digest",
+          "pUX798 #1_SspI_digest",
+          "pUX799 #1_SspI_digest",
+          "pUX800 #1_SspI_digest",
+          "pUX801 #1_SspI_digest",
+          "pUX802 #1_SspI_digest",
+          "pUX803 #1_SspI_digest"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Agarose concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Gel buffer",
+            "value": "1X TAE buffer",
+            "unit": ""
+          },
+          {
+            "name": "Nucleic acid stain",
+            "value": "Midori Green",
+            "unit": ""
+          },
+          {
+            "name": "Digest volume loaded",
+            "value": "3",
+            "unit": "µL"
+          },
+          {
+            "name": "Loading dye",
+            "value": "6X purple loading dye (NEB)",
+            "unit": ""
+          },
+          {
+            "name": "Loading dye volume",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "DNA ladder",
+            "value": "1 kb ladder",
+            "unit": ""
+          },
+          {
+            "name": "Ladder volume",
+            "value": "5",
+            "unit": "µL"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "pUX782 #1_test_digest_gel",
+          "pUX783 #1_test_digest_gel",
+          "pUX784 #1_test_digest_gel",
+          "pUX785 #1_test_digest_gel",
+          "pUX786 #1_test_digest_gel",
+          "pUX787 #1_test_digest_gel",
+          "pUX797 #1_test_digest_gel",
+          "pUX798 #1_test_digest_gel",
+          "pUX799 #1_test_digest_gel",
+          "pUX800 #1_test_digest_gel",
+          "pUX801 #1_test_digest_gel",
+          "pUX802 #1_test_digest_gel",
+          "pUX803 #1_test_digest_gel"
+        ],
+        "dataFiles": [
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_76a1dde7.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png",
+          "grafik_e9e15b0e.elab2arc.png"
+        ]
+      },
+      {
+        "name": "U. maydis transformation",
+        "description": "Transformation of Ustilago maydis UMa133 protoplasts with SspI-linearized plasmids to generate strains UX511-516 (2026-02-18) and UX517-523 (2026-03-05). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "pUX782 #1_SspI_digest",
+          "pUX783 #1_SspI_digest",
+          "pUX784 #1_SspI_digest",
+          "pUX785 #1_SspI_digest",
+          "pUX786 #1_SspI_digest",
+          "pUX787 #1_SspI_digest",
+          "pUX797 #1_SspI_digest",
+          "pUX798 #1_SspI_digest",
+          "pUX799 #1_SspI_digest",
+          "pUX800 #1_SspI_digest",
+          "pUX801 #1_SspI_digest",
+          "pUX802 #1_SspI_digest",
+          "pUX803 #1_SspI_digest"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-02-18",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05",
+              "2026-03-05"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Method reference",
+            "value": "eLabFTW experiment 24292",
+            "unit": ""
+          },
+          {
+            "name": "Protoplast strain",
+            "value": "UMa133",
+            "unit": ""
+          },
+          {
+            "name": "Plasmid digest volume",
+            "value": "27",
+            "unit": "µL"
+          },
+          {
+            "name": "Linearization enzyme",
+            "value": "SspI",
+            "unit": ""
+          },
+          {
+            "name": "NatR stock volume per 10 mL RegL bottom agar",
+            "value": [
+              "18",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": "µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX782",
+              "pUX783",
+              "pUX784",
+              "pUX785",
+              "pUX786",
+              "pUX787",
+              "pUX797",
+              "pUX798",
+              "pUX799",
+              "pUX800",
+              "pUX801",
+              "pUX802",
+              "pUX803"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "name": "Antibiotic selection",
+            "value": [
+              "NatR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR",
+              "HygR"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "UX511_transformants",
+          "UX512_transformants",
+          "UX513_transformants",
+          "UX514_transformants",
+          "UX515_transformants",
+          "UX516_transformants",
+          "UX517_transformants",
+          "UX518_transformants",
+          "UX519_transformants",
+          "UX520_transformants",
+          "UX521_transformants",
+          "UX522_transformants",
+          "UX523_transformants"
+        ]
+      },
+      {
+        "name": "Single streak-outs",
+        "description": "Single streak-outs of 12 clones per transformed strain on selective CM plates at 28 °C for 2 days (2026-03-03 and 2026-03-11). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_transformants",
+          "UX512_transformants",
+          "UX513_transformants",
+          "UX514_transformants",
+          "UX515_transformants",
+          "UX516_transformants",
+          "UX517_transformants",
+          "UX518_transformants",
+          "UX519_transformants",
+          "UX520_transformants",
+          "UX521_transformants",
+          "UX522_transformants",
+          "UX523_transformants"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-03",
+              "2026-03-03",
+              "2026-03-03",
+              "2026-03-03",
+              "2026-03-03",
+              "2026-03-03",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Plate medium",
+            "value": [
+              "CM + Nat",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg",
+              "CM + Hyg"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Clones per strain",
+            "value": "12",
+            "unit": ""
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Incubation time",
+            "value": "2",
+            "unit": "days",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000185"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_clones",
+          "UX512_clones",
+          "UX513_clones",
+          "UX514_clones",
+          "UX515_clones",
+          "UX516_clones",
+          "UX517_clones",
+          "UX518_clones",
+          "UX519_clones",
+          "UX520_clones",
+          "UX521_clones",
+          "UX522_clones",
+          "UX523_clones"
+        ]
+      },
+      {
+        "name": "Cultures for gDNA extraction",
+        "description": "Inoculation of 3 mL CM+Glc medium with single colonies (6 whitish clones per UX strain plus UMa133 control) and incubation for 3 days at RT (2026-03-06 and 2026-03-13). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_clones",
+          "UX512_clones",
+          "UX513_clones",
+          "UX514_clones",
+          "UX515_clones",
+          "UX516_clones",
+          "2026-03-06_UMa133",
+          "UX517_clones",
+          "UX518_clones",
+          "UX519_clones",
+          "UX520_clones",
+          "UX521_clones",
+          "UX522_clones",
+          "UX523_clones",
+          "2026-03-13_UMa133"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-06",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13",
+              "2026-03-13"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Medium",
+            "value": "CM+Glc",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume",
+            "value": "3",
+            "unit": "mL"
+          },
+          {
+            "name": "Inoculum",
+            "value": "single colony",
+            "unit": ""
+          },
+          {
+            "name": "Clones cultured per strain",
+            "value": [
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Colony phenotype",
+            "value": [
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              "whitish",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Temperature",
+            "value": "RT",
+            "unit": "",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Incubation time",
+            "value": "3",
+            "unit": "days",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000185"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_gDNA_cultures",
+          "UX512_gDNA_cultures",
+          "UX513_gDNA_cultures",
+          "UX514_gDNA_cultures",
+          "UX515_gDNA_cultures",
+          "UX516_gDNA_cultures",
+          "2026-03-06_UMa133_gDNA_culture",
+          "UX517_gDNA_cultures",
+          "UX518_gDNA_cultures",
+          "UX519_gDNA_cultures",
+          "UX520_gDNA_cultures",
+          "UX521_gDNA_cultures",
+          "UX522_gDNA_cultures",
+          "UX523_gDNA_cultures",
+          "2026-03-13_UMa133_gDNA_culture"
+        ]
+      },
+      {
+        "name": "Drop plate and culture harvesting",
+        "description": "Preparation of a drop plate and harvesting of UX511-516 and UMa133 cultures on 2026-03-09, storing white cell pellets at -20 °C. See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_gDNA_cultures",
+          "UX512_gDNA_cultures",
+          "UX513_gDNA_cultures",
+          "UX514_gDNA_cultures",
+          "UX515_gDNA_cultures",
+          "UX516_gDNA_cultures",
+          "2026-03-06_UMa133_gDNA_culture"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-03-09",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Drop plate prepared",
+            "value": "yes",
+            "unit": ""
+          },
+          {
+            "name": "Cell pellet appearance",
+            "value": "white",
+            "unit": ""
+          },
+          {
+            "name": "Storage temperature",
+            "value": "-20",
+            "unit": "°C"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_cell_pellets",
+          "UX512_cell_pellets",
+          "UX513_cell_pellets",
+          "UX514_cell_pellets",
+          "UX515_cell_pellets",
+          "UX516_cell_pellets",
+          "2026-03-06_UMa133_cell_pellet"
+        ]
+      },
+      {
+        "name": "Precultures",
+        "description": "Overnight precultures of selected clones of UX511-516 (2026-03-18) and UX517-523 (2026-03-26) in 5 mL CM+Glc medium on a rotating wheel at 28 °C. See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_clones",
+          "UX511_clones",
+          "UX512_clones",
+          "UX512_clones",
+          "UX513_clones",
+          "UX513_clones",
+          "UX514_clones",
+          "UX514_clones",
+          "UX515_clones",
+          "UX515_clones",
+          "UX516_clones",
+          "UX516_clones",
+          "UX517_clones",
+          "UX517_clones",
+          "UX518_clones",
+          "UX518_clones",
+          "UX519_clones",
+          "UX519_clones",
+          "UX520_clones",
+          "UX520_clones",
+          "UX521_clones",
+          "UX521_clones",
+          "UX522_clones",
+          "UX522_clones",
+          "UX523_clones",
+          "UX523_clones",
+          "UX523_clones",
+          "UX523_clones"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26",
+              "2026-03-26"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Clone",
+            "value": [
+              "#7",
+              "#8",
+              "#4",
+              "#6",
+              "#2",
+              "#4",
+              "#3",
+              "#7",
+              "#4",
+              "#5",
+              "#1",
+              "#11",
+              "#9",
+              "#10",
+              "#5",
+              "#6",
+              "#5",
+              "#8",
+              "#1",
+              "#2",
+              "#1",
+              "#6",
+              "#1",
+              "#6",
+              "#6",
+              "#8",
+              "#10",
+              "#11"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          },
+          {
+            "name": "Medium",
+            "value": "CM+Glc",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume",
+            "value": "5",
+            "unit": "mL"
+          },
+          {
+            "name": "Agitation",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "Temperature",
+            "value": "28",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Incubation time",
+            "value": "overnight",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000185",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_#7_preculture",
+          "UX511_#8_preculture",
+          "UX512_#4_preculture",
+          "UX512_#6_preculture",
+          "UX513_#2_preculture",
+          "UX513_#4_preculture",
+          "UX514_#3_preculture",
+          "UX514_#7_preculture",
+          "UX515_#4_preculture",
+          "UX515_#5_preculture",
+          "UX516_#1_preculture",
+          "UX516_#11_preculture",
+          "UX517_#9_preculture",
+          "UX517_#10_preculture",
+          "UX518_#5_preculture",
+          "UX518_#6_preculture",
+          "UX519_#5_preculture",
+          "UX519_#8_preculture",
+          "UX520_#1_preculture",
+          "UX520_#2_preculture",
+          "UX521_#1_preculture",
+          "UX521_#6_preculture",
+          "UX522_#1_preculture",
+          "UX522_#6_preculture",
+          "UX523_#6_preculture",
+          "UX523_#8_preculture",
+          "UX523_#10_preculture",
+          "UX523_#11_preculture"
+        ]
+      },
+      {
+        "name": "gDNA extraction",
+        "description": "Genomic DNA extraction from U. maydis transformants and UMa133 controls across three runs (2026-03-10, 2026-03-16, and 2026-05-28). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_cell_pellets",
+          "UX512_cell_pellets",
+          "UX513_cell_pellets",
+          "UX514_cell_pellets",
+          "UX515_cell_pellets",
+          "UX516_cell_pellets",
+          "2026-03-06_UMa133_cell_pellet",
+          "UX517_gDNA_cultures",
+          "UX518_gDNA_cultures",
+          "UX519_gDNA_cultures",
+          "UX520_gDNA_cultures",
+          "UX521_gDNA_cultures",
+          "UX522_gDNA_cultures",
+          "UX523_gDNA_cultures",
+          "2026-03-13_UMa133_gDNA_culture",
+          "UX523_#6_preculture",
+          "UX523_#8_preculture",
+          "UX523_#10_preculture",
+          "UX523_#11_preculture",
+          "2026-05-28_UMa133"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Method reference",
+            "value": "eLabFTW experiment 24292",
+            "unit": ""
+          },
+          {
+            "name": "Starting material",
+            "value": [
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "liquid culture",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              "cell pellet stored at -20 °C",
+              ""
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_gDNA",
+          "UX512_gDNA",
+          "UX513_gDNA",
+          "UX514_gDNA",
+          "UX515_gDNA",
+          "UX516_gDNA",
+          "2026-03-06_UMa133_gDNA",
+          "UX517_gDNA",
+          "UX518_gDNA",
+          "UX519_gDNA",
+          "UX520_gDNA",
+          "UX521_gDNA",
+          "UX522_gDNA",
+          "UX523_gDNA",
+          "2026-03-13_UMa133_gDNA",
+          "UX523_#6_gDNA",
+          "UX523_#8_gDNA",
+          "UX523_#10_gDNA",
+          "UX523_#11_gDNA",
+          "2026-05-28_UMa133_gDNA"
+        ]
+      },
+      {
+        "name": "gDNA restriction digest",
+        "description": "Overnight restriction digestion of genomic DNA with XmnI or BsrGI in CutSmart buffer at 37 °C for Southern blot analysis (2026-03-10, 2026-03-16, and 2026-05-28). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "2026-03-06_UMa133_gDNA",
+          "UX511_gDNA",
+          "UX512_gDNA",
+          "UX513_gDNA",
+          "UX514_gDNA",
+          "2026-03-06_UMa133_gDNA",
+          "UX515_gDNA",
+          "UX516_gDNA",
+          "2026-03-13_UMa133_gDNA",
+          "UX517_gDNA",
+          "UX518_gDNA",
+          "UX519_gDNA",
+          "UX520_gDNA",
+          "UX521_gDNA",
+          "UX522_gDNA",
+          "UX523_gDNA",
+          "2026-05-28_UMa133_gDNA",
+          "UX523_#6_gDNA",
+          "UX523_#8_gDNA",
+          "UX523_#10_gDNA",
+          "UX523_#11_gDNA"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-10",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28",
+              "2026-05-28"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Restriction enzyme",
+            "value": [
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "BsrGI",
+              "BsrGI",
+              "BsrGI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI",
+              "XmnI"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000732"
+          },
+          {
+            "name": "Expected fragment sizes",
+            "value": [
+              "2658 bp, 1982 bp",
+              "5895 bp",
+              "6132 bp, 1436 bp",
+              "7368 bp",
+              "7268 bp",
+              "4936 bp",
+              "7667 bp",
+              "7673 bp",
+              "2658 bp, 1982 bp",
+              "7368 bp",
+              "7371 bp",
+              "7377 bp",
+              "7368 bp",
+              "7359 bp",
+              "5359 bp, 1994 bp",
+              "7375 bp",
+              "2658 bp, 1982 bp",
+              "7375 bp",
+              "7375 bp",
+              "7375 bp",
+              "7375 bp"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "gDNA volume",
+            "value": "15",
+            "unit": "µL"
+          },
+          {
+            "name": "Buffer",
+            "value": "CutSmart",
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35225"
+          },
+          {
+            "name": "Buffer volume",
+            "value": "2",
+            "unit": "µL",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0920056"
+          },
+          {
+            "name": "Enzyme volume",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "H2O volume",
+            "value": "2",
+            "unit": "µL"
+          },
+          {
+            "name": "Total reaction volume",
+            "value": "20",
+            "unit": "µL"
+          },
+          {
+            "name": "Temperature",
+            "value": "37",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Incubation time",
+            "value": "overnight",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000185",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-03-06_UMa133_gDNA_XmnI_digest",
+          "UX511_gDNA_XmnI_digest",
+          "UX512_gDNA_XmnI_digest",
+          "UX513_gDNA_XmnI_digest",
+          "UX514_gDNA_XmnI_digest",
+          "2026-03-06_UMa133_gDNA_BsrGI_digest",
+          "UX515_gDNA_BsrGI_digest",
+          "UX516_gDNA_BsrGI_digest",
+          "2026-03-13_UMa133_gDNA_XmnI_digest",
+          "UX517_gDNA_XmnI_digest",
+          "UX518_gDNA_XmnI_digest",
+          "UX519_gDNA_XmnI_digest",
+          "UX520_gDNA_XmnI_digest",
+          "UX521_gDNA_XmnI_digest",
+          "UX522_gDNA_XmnI_digest",
+          "UX523_gDNA_XmnI_digest",
+          "2026-05-28_UMa133_gDNA_XmnI_digest",
+          "UX523_#6_gDNA_XmnI_digest",
+          "UX523_#8_gDNA_XmnI_digest",
+          "UX523_#10_gDNA_XmnI_digest",
+          "UX523_#11_gDNA_XmnI_digest"
+        ]
+      },
+      {
+        "name": "Southern blot",
+        "description": "Southern blot gel electrophoresis, blot assembly, disassembly, hybridization with new car2 probe, and washing and detection across three runs (2026-03-11 to 2026-03-16, 2026-03-17 to 2026-03-24, and 2026-06-09 to 2026-06-11). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "2026-03-06_UMa133_gDNA_XmnI_digest",
+          "UX511_gDNA_XmnI_digest",
+          "UX512_gDNA_XmnI_digest",
+          "UX513_gDNA_XmnI_digest",
+          "UX514_gDNA_XmnI_digest",
+          "2026-03-06_UMa133_gDNA_BsrGI_digest",
+          "UX515_gDNA_BsrGI_digest",
+          "UX516_gDNA_BsrGI_digest",
+          "2026-03-13_UMa133_gDNA_XmnI_digest",
+          "UX517_gDNA_XmnI_digest",
+          "UX518_gDNA_XmnI_digest",
+          "UX519_gDNA_XmnI_digest",
+          "UX520_gDNA_XmnI_digest",
+          "UX521_gDNA_XmnI_digest",
+          "UX522_gDNA_XmnI_digest",
+          "UX523_gDNA_XmnI_digest",
+          "2026-05-28_UMa133_gDNA_XmnI_digest",
+          "UX523_#6_gDNA_XmnI_digest",
+          "UX523_#8_gDNA_XmnI_digest",
+          "UX523_#10_gDNA_XmnI_digest",
+          "UX523_#11_gDNA_XmnI_digest"
+        ],
+        "parameters": [
+          {
+            "name": "Blot assembly date",
+            "value": [
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-11",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-03-17",
+              "2026-06-09",
+              "2026-06-09",
+              "2026-06-09",
+              "2026-06-09",
+              "2026-06-09"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Hybridization date",
+            "value": [
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-12",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-03-18",
+              "2026-06-10",
+              "2026-06-10",
+              "2026-06-10",
+              "2026-06-10",
+              "2026-06-10"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Washing and detection date",
+            "value": [
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-16",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-03-24",
+              "2026-06-11",
+              "2026-06-11",
+              "2026-06-11",
+              "2026-06-11",
+              "2026-06-11"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Method reference",
+            "value": "eLabFTW experiment 24292",
+            "unit": ""
+          },
+          {
+            "name": "Number of southern gels",
+            "value": [
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Hybridization probe",
+            "value": "new car2 probe (eLabFTW experiment 63497)",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-03-06_UMa133_XmnI_Southern_blot",
+          "UX511_Southern_blot",
+          "UX512_Southern_blot",
+          "UX513_Southern_blot",
+          "UX514_Southern_blot",
+          "2026-03-06_UMa133_BsrGI_Southern_blot",
+          "UX515_Southern_blot",
+          "UX516_Southern_blot",
+          "2026-03-13_UMa133_Southern_blot",
+          "UX517_Southern_blot",
+          "UX518_Southern_blot",
+          "UX519_Southern_blot",
+          "UX520_Southern_blot",
+          "UX521_Southern_blot",
+          "UX522_Southern_blot",
+          "UX523_Southern_blot",
+          "2026-05-28_UMa133_Southern_blot",
+          "UX523_#6_Southern_blot",
+          "UX523_#8_Southern_blot",
+          "UX523_#10_Southern_blot",
+          "UX523_#11_Southern_blot"
+        ],
+        "dataFiles": [
+          "grafik_bc82c478.elab2arc.png",
+          "grafik_be57156f.elab2arc.png",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "grafik_6fed9d0a.elab2arc.png",
+          "grafik_84dc38ff.elab2arc.png",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "grafik_3acf4cbb.elab2arc.png",
+          "grafik_3acf4cbb.elab2arc.png",
+          "grafik_3acf4cbb.elab2arc.png",
+          "grafik_3acf4cbb.elab2arc.png",
+          "grafik_3acf4cbb.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Glycerol stocks of verified clones",
+        "description": "Preparation of glycerol stocks (and -20 °C cell pellets for UX523 clones) for verified clones of UX511-516 (2026-03-19), UX517-523 (2026-03-27), and re-verified UX523 clones #6 and #10 (2026-06-11). See detailed protocol in: protocols/eLabFTW_protocol_72729_Generation_of_UX511-523.elab2arc.md",
+        "inputs": [
+          "UX511_#7_preculture",
+          "UX511_#8_preculture",
+          "UX512_#4_preculture",
+          "UX512_#6_preculture",
+          "UX513_#2_preculture",
+          "UX513_#4_preculture",
+          "UX514_#3_preculture",
+          "UX514_#7_preculture",
+          "UX515_#4_preculture",
+          "UX515_#5_preculture",
+          "UX516_#1_preculture",
+          "UX516_#11_preculture",
+          "UX517_#9_preculture",
+          "UX517_#10_preculture",
+          "UX518_#5_preculture",
+          "UX518_#6_preculture",
+          "UX519_#5_preculture",
+          "UX519_#8_preculture",
+          "UX520_#1_preculture",
+          "UX520_#2_preculture",
+          "UX521_#1_preculture",
+          "UX521_#6_preculture",
+          "UX522_#1_preculture",
+          "UX522_#6_preculture",
+          "UX523_#6_preculture",
+          "UX523_#8_preculture",
+          "UX523_#10_preculture",
+          "UX523_#11_preculture",
+          "UX523_#6_preculture",
+          "UX523_#10_preculture"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-19",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-03-27",
+              "2026-06-11",
+              "2026-06-11"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Stock designation",
+            "value": [
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "g",
+              "k",
+              "",
+              "",
+              "",
+              "k",
+              "g"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Stock type",
+            "value": [
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock",
+              "only holy stock + cell pellet stored at -20 °C",
+              "only working stock + cell pellet stored at -20 °C",
+              "only working stock + cell pellet stored at -20 °C",
+              "only working stock + cell pellet stored at -20 °C",
+              "only holy stock",
+              "only holy stock"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "UX511_#7_glycerol_stock",
+          "UX511_#8_glycerol_stock",
+          "UX512_#4_glycerol_stock",
+          "UX512_#6_glycerol_stock",
+          "UX513_#2_glycerol_stock",
+          "UX513_#4_glycerol_stock",
+          "UX514_#3_glycerol_stock",
+          "UX514_#7_glycerol_stock",
+          "UX515_#4_glycerol_stock",
+          "UX515_#5_glycerol_stock",
+          "UX516_#1_glycerol_stock",
+          "UX516_#11_glycerol_stock",
+          "UX517_#9_glycerol_stock",
+          "UX517_#10_glycerol_stock",
+          "UX518_#5_glycerol_stock",
+          "UX518_#6_glycerol_stock",
+          "UX519_#5_glycerol_stock",
+          "UX519_#8_glycerol_stock",
+          "UX520_#1_glycerol_stock",
+          "UX520_#2_glycerol_stock",
+          "UX521_#1_glycerol_stock",
+          "UX521_#6_glycerol_stock",
+          "UX522_#1_glycerol_stock",
+          "UX522_#6_glycerol_stock",
+          "2026-03-27_UX523_#6_glycerol_stock",
+          "2026-03-27_UX523_#8_glycerol_stock",
+          "2026-03-27_UX523_#10_glycerol_stock",
+          "2026-03-27_UX523_#11_glycerol_stock",
+          "2026-06-11_UX523_#6_glycerol_stock",
+          "2026-06-11_UX523_#10_glycerol_stock"
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "genetic transformation and Southern blot verification"
+      },
+      "technologyType": {
+        "name": "Southern blotting"
+      }
+    }
+  }
+}

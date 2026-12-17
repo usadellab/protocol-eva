@@ -5,8 +5,9 @@ import requests
 import json
 import time
 import os
+from pathlib import Path
 
-TARGET_DIR = "/Users/xr/git/protocolrender/microbe_protocols/protocol-eva/datasets/target_protocol"
+TARGET_DIR = str(Path(__file__).resolve().parent.parent / "datasets" / "target_protocol")
 
 def run_extraction(protocol_file):
     protocol_text = open(protocol_file).read()

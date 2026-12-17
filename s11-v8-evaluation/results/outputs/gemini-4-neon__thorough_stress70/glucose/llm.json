@@ -1,0 +1,3996 @@
+{
+  "caseId": "glucose",
+  "label": "#70 Glucose/CCCP",
+  "model": "Gemini-4-Neon",
+  "mode": "thorough_stress70",
+  "llmData": {
+    "assayMetadata": {
+      "title": "EXP_008 Glucose and CCCP treatment in E.coli",
+      "date": "2025-08-27",
+      "performer": "experimenter",
+      "measurementType": "Fluorescence Spectroscopy",
+      "measurementTypeTermSource": "NCIT",
+      "measurementTypeTermAccession": "NCIT:C17738",
+      "technologyType": "microplate reader",
+      "technologyTypeTermSource": "OBI",
+      "technologyTypeTermAccession": "OBI:0001058",
+      "technologyPlatform": "Voyager Plate Reader",
+      "description": "Multi-run plate reader fluorescence assay of Escherichia coli ATP Matryoshka biosensor strains (7mu LSSmApple, 7mu LSSmOrange), dead mutants (GA, GO), and WT XL1-Blue treated with 0.63 mM D-glucose and a 5-point CCCP gradient (0-62.5 µM) in M9 minimal medium across 11 dated runs (2025-09-08 to 2026-02-26), including a spectrum-only run, M9/Glucose and CCCP reagent preparations, and Microsynth plasmid Sanger sequencing."
+    },
+    "samples": [
+      {
+        "name": "2025-09-08_7mu_LSSmApple",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_MATP_QUE 7mu LSSmApple"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmApple reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-09-08_GA",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ275pRETb MATP QNA GA"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-09-22_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-09-22_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-01_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-01_7mu_LSSmApple",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_MATP_QUE 7mu LSSmApple"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmApple reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-01_GA",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ275pRETb MATP QNA GA"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-08_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-08_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-08_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-15_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-15_7mu_LSSmApple",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_MATP_QUE 7mu LSSmApple"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmApple reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2025-12-15_GA",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ275pRETb MATP QNA GA"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-05_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-05_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-05_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-12_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-12_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-12_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-26_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-26_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-26_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-02_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-02_7mu_LSSmApple",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_MATP_QUE 7mu LSSmApple"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmApple reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-02_GA",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ275pRETb MATP QNA GA"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-09_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-09_7mu_LSSmApple",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_MATP_QUE 7mu LSSmApple"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmApple reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-09_GA",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ275pRETb MATP QNA GA"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-23_WT_XL1_Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue"
+          },
+          {
+            "category": "Genotype",
+            "value": "wild-type",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C62195"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-23_7mu_LSSmOrange",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "Ec pRSETb_QUE 7mu LSSmOrange"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_QUE 7mu LSSmOrange",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "ATP biosensor (LSSmOrange reporter)",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-23_GO",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562"
+          },
+          {
+            "category": "Strain",
+            "value": "pAZ276pRETb MATP QNA GO"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ276pRETb MATP QNA GO",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "category": "Genotype",
+            "value": "dead mutant",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Preculture Inoculation and Growth",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple",
+          "2025-09-08_GA",
+          "2025-09-22_7mu_LSSmOrange",
+          "2025-09-22_GO",
+          "2025-12-01_WT_XL1_Blue",
+          "2025-12-01_7mu_LSSmApple",
+          "2025-12-01_GA",
+          "2025-12-08_WT_XL1_Blue",
+          "2025-12-08_7mu_LSSmOrange",
+          "2025-12-08_GO",
+          "2025-12-15_WT_XL1_Blue",
+          "2025-12-15_7mu_LSSmApple",
+          "2025-12-15_GA",
+          "2026-01-05_WT_XL1_Blue",
+          "2026-01-05_7mu_LSSmOrange",
+          "2026-01-05_GO",
+          "2026-01-12_WT_XL1_Blue",
+          "2026-01-12_7mu_LSSmOrange",
+          "2026-01-12_GO",
+          "2026-01-26_WT_XL1_Blue",
+          "2026-01-26_7mu_LSSmOrange",
+          "2026-01-26_GO",
+          "2026-02-02_WT_XL1_Blue",
+          "2026-02-02_7mu_LSSmApple",
+          "2026-02-02_GA",
+          "2026-02-09_WT_XL1_Blue",
+          "2026-02-09_7mu_LSSmApple",
+          "2026-02-09_GA",
+          "2026-02-23_WT_XL1_Blue",
+          "2026-02-23_7mu_LSSmOrange",
+          "2026-02-23_GO"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_precult",
+          "2025-09-08_GA_precult",
+          "2025-09-22_7mu_LSSmOrange_precult",
+          "2025-09-22_GO_precult",
+          "2025-12-01_WT_XL1_Blue_precult",
+          "2025-12-01_7mu_LSSmApple_precult",
+          "2025-12-01_GA_precult",
+          "2025-12-08_WT_XL1_Blue_precult",
+          "2025-12-08_7mu_LSSmOrange_precult",
+          "2025-12-08_GO_precult",
+          "2025-12-15_WT_XL1_Blue_precult",
+          "2025-12-15_7mu_LSSmApple_precult",
+          "2025-12-15_GA_precult",
+          "2026-01-05_WT_XL1_Blue_precult",
+          "2026-01-05_7mu_LSSmOrange_precult",
+          "2026-01-05_GO_precult",
+          "2026-01-12_WT_XL1_Blue_precult",
+          "2026-01-12_7mu_LSSmOrange_precult",
+          "2026-01-12_GO_precult",
+          "2026-01-26_WT_XL1_Blue_precult",
+          "2026-01-26_7mu_LSSmOrange_precult",
+          "2026-01-26_GO_precult",
+          "2026-02-02_WT_XL1_Blue_precult",
+          "2026-02-02_7mu_LSSmApple_precult",
+          "2026-02-02_GA_precult",
+          "2026-02-09_WT_XL1_Blue_precult",
+          "2026-02-09_7mu_LSSmApple_precult",
+          "2026-02-09_GA_precult",
+          "2026-02-23_WT_XL1_Blue_precult",
+          "2026-02-23_7mu_LSSmOrange_precult",
+          "2026-02-23_GO_precult"
+        ],
+        "parameters": [
+          {
+            "name": "Inoculation date",
+            "value": [
+              "2025-09-08",
+              "2025-09-08",
+              "2025-09-22",
+              "2025-09-22",
+              "2025-12-01",
+              "2025-12-01",
+              "2025-12-01",
+              "2025-12-08",
+              "2025-12-08",
+              "2025-12-08",
+              "2025-12-15",
+              "2025-12-15",
+              "2025-12-15",
+              "2026-01-05",
+              "2026-01-05",
+              "2026-01-05",
+              "2026-01-12",
+              "2026-01-12",
+              "2026-01-12",
+              "2026-01-26",
+              "2026-01-26",
+              "2026-01-26",
+              "2026-02-02",
+              "2026-02-02",
+              "2026-02-02",
+              "2026-02-09",
+              "2026-02-09",
+              "2026-02-09",
+              "2026-02-23",
+              "2026-02-23",
+              "2026-02-23"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Culture medium",
+            "value": [
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin",
+              "LB",
+              "LB + Ampicillin",
+              "LB + Ampicillin"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000079"
+          },
+          {
+            "name": "Culture volume",
+            "value": "5",
+            "unit": "mL"
+          },
+          {
+            "name": "Cryo-culture inoculum",
+            "value": [
+              "scrape",
+              "scrape",
+              "not specified",
+              "not specified",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL",
+              "0.5 µL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Antibiotic",
+            "value": "ampicillin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:28971",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C258"
+          },
+          {
+            "name": "Ampicillin stock concentration",
+            "value": "100",
+            "unit": "mg/mL"
+          },
+          {
+            "name": "Ampicillin final concentration",
+            "value": [
+              "100",
+              "100",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100",
+              "0",
+              "100",
+              "100"
+            ],
+            "unit": "µg/mL"
+          },
+          {
+            "name": "Ampicillin volume added",
+            "value": [
+              "5",
+              "5",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5",
+              "0",
+              "5",
+              "5"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "LB volume",
+            "value": [
+              "4995",
+              "4995",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995",
+              "5000",
+              "4995",
+              "4995"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Shaking speed",
+            "value": "200",
+            "unit": "rpm"
+          },
+          {
+            "name": "Overnight incubation duration",
+            "value": [
+              "16 h",
+              "16 h",
+              "overnight",
+              "overnight",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h",
+              "18 h"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Daytime holding temperature",
+            "value": [
+              "",
+              "",
+              "",
+              "",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25",
+              "25"
+            ],
+            "unit": "°C"
+          },
+          {
+            "name": "Daytime holding duration",
+            "value": [
+              "",
+              "",
+              "",
+              "",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6"
+            ],
+            "unit": "h"
+          },
+          {
+            "name": "Intermediate OD600 at 6 h",
+            "value": [
+              "0.44",
+              "0.17",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Preculture OD600",
+            "value": [
+              "6.71",
+              "6.51",
+              "7.56",
+              "5.68",
+              "7.34",
+              "7.47",
+              "5.74",
+              "7.57",
+              "7.41",
+              "6.1",
+              "6.89",
+              "5.79",
+              "5.24",
+              "6.62",
+              "7.19",
+              "5.86",
+              "6.51",
+              "6.53",
+              "5.67",
+              "6.31",
+              "6.37",
+              "5.87",
+              "5.94",
+              "5.57",
+              "5.49",
+              "7.31",
+              "6.68",
+              "5.63",
+              "6.18",
+              "6.76",
+              "5.65"
+            ],
+            "unit": "",
+            "termSource": "MCO",
+            "termAccession": "MCO:0000077"
+          },
+          {
+            "name": "Raw 1:10 preculture OD600",
+            "value": [
+              "",
+              "",
+              "0.756",
+              "0.568",
+              "0.743",
+              "0.747",
+              "0.574",
+              "0.757",
+              "0.741",
+              "0.61",
+              "0.689",
+              "0.579",
+              "0.524",
+              "0.662",
+              "0.719",
+              "0.586",
+              "0.651",
+              "0.653",
+              "0.567",
+              "0.631",
+              "0.637",
+              "0.587",
+              "0.594",
+              "0.557",
+              "0.549",
+              "0.731",
+              "0.668",
+              "0.563",
+              "0.618",
+              "0.676",
+              "0.565"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "OD4 Normalization and Infors Subculture",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple_precult",
+          "2025-09-08_GA_precult",
+          "2025-09-22_7mu_LSSmOrange_precult",
+          "2025-09-22_GO_precult",
+          "2025-12-01_WT_XL1_Blue_precult",
+          "2025-12-01_7mu_LSSmApple_precult",
+          "2025-12-01_GA_precult",
+          "2025-12-08_WT_XL1_Blue_precult",
+          "2025-12-08_7mu_LSSmOrange_precult",
+          "2025-12-08_GO_precult",
+          "2025-12-15_WT_XL1_Blue_precult",
+          "2025-12-15_7mu_LSSmApple_precult",
+          "2025-12-15_GA_precult",
+          "2026-01-05_WT_XL1_Blue_precult",
+          "2026-01-05_7mu_LSSmOrange_precult",
+          "2026-01-05_GO_precult",
+          "2026-01-12_WT_XL1_Blue_precult",
+          "2026-01-12_7mu_LSSmOrange_precult",
+          "2026-01-12_GO_precult",
+          "2026-01-26_WT_XL1_Blue_precult",
+          "2026-01-26_7mu_LSSmOrange_precult",
+          "2026-01-26_GO_precult",
+          "2026-02-02_WT_XL1_Blue_precult",
+          "2026-02-02_7mu_LSSmApple_precult",
+          "2026-02-02_GA_precult",
+          "2026-02-09_WT_XL1_Blue_precult",
+          "2026-02-09_7mu_LSSmApple_precult",
+          "2026-02-09_GA_precult",
+          "2026-02-23_WT_XL1_Blue_precult",
+          "2026-02-23_7mu_LSSmOrange_precult",
+          "2026-02-23_GO_precult"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_subcult",
+          "2025-09-08_GA_subcult",
+          "2025-09-22_7mu_LSSmOrange_subcult",
+          "2025-09-22_GO_subcult",
+          "2025-12-01_WT_XL1_Blue_subcult",
+          "2025-12-01_7mu_LSSmApple_subcult",
+          "2025-12-01_GA_subcult",
+          "2025-12-08_WT_XL1_Blue_subcult",
+          "2025-12-08_7mu_LSSmOrange_subcult",
+          "2025-12-08_GO_subcult",
+          "2025-12-15_WT_XL1_Blue_subcult",
+          "2025-12-15_7mu_LSSmApple_subcult",
+          "2025-12-15_GA_subcult",
+          "2026-01-05_WT_XL1_Blue_subcult",
+          "2026-01-05_7mu_LSSmOrange_subcult",
+          "2026-01-05_GO_subcult",
+          "2026-01-12_WT_XL1_Blue_subcult",
+          "2026-01-12_7mu_LSSmOrange_subcult",
+          "2026-01-12_GO_subcult",
+          "2026-01-26_WT_XL1_Blue_subcult",
+          "2026-01-26_7mu_LSSmOrange_subcult",
+          "2026-01-26_GO_subcult",
+          "2026-02-02_WT_XL1_Blue_subcult",
+          "2026-02-02_7mu_LSSmApple_subcult",
+          "2026-02-02_GA_subcult",
+          "2026-02-09_WT_XL1_Blue_subcult",
+          "2026-02-09_7mu_LSSmApple_subcult",
+          "2026-02-09_GA_subcult",
+          "2026-02-23_WT_XL1_Blue_subcult",
+          "2026-02-23_7mu_LSSmOrange_subcult",
+          "2026-02-23_GO_subcult"
+        ],
+        "parameters": [
+          {
+            "name": "Subculture setup date",
+            "value": [
+              "2025-09-08",
+              "2025-09-08",
+              "2025-09-23",
+              "2025-09-23",
+              "2025-12-02",
+              "2025-12-02",
+              "2025-12-02",
+              "2025-12-09",
+              "2025-12-09",
+              "2025-12-09",
+              "2025-12-16",
+              "2025-12-16",
+              "2025-12-16",
+              "2026-01-06",
+              "2026-01-06",
+              "2026-01-06",
+              "2026-01-13",
+              "2026-01-13",
+              "2026-01-13",
+              "2026-01-27",
+              "2026-01-27",
+              "2026-01-27",
+              "2026-02-03",
+              "2026-02-03",
+              "2026-02-03",
+              "2026-02-10",
+              "2026-02-10",
+              "2026-02-10",
+              "2026-02-24",
+              "2026-02-24",
+              "2026-02-24"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Target normalization OD600",
+            "value": "4",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume for OD4 dilution",
+            "value": [
+              "",
+              "",
+              "530",
+              "704",
+              "544",
+              "535",
+              "697",
+              "529",
+              "540",
+              "656",
+              "580",
+              "691",
+              "763",
+              "604",
+              "556",
+              "682",
+              "614",
+              "612",
+              "705",
+              "634",
+              "628",
+              "681",
+              "673",
+              "718",
+              "729",
+              "547",
+              "599",
+              "710",
+              "647",
+              "592",
+              "708"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "LB volume for OD4 dilution",
+            "value": [
+              "",
+              "",
+              "470",
+              "296",
+              "456",
+              "465",
+              "303",
+              "471",
+              "460",
+              "344",
+              "420",
+              "309",
+              "237",
+              "396",
+              "444",
+              "318",
+              "386",
+              "388",
+              "295",
+              "366",
+              "372",
+              "319",
+              "327",
+              "282",
+              "271",
+              "453",
+              "401",
+              "290",
+              "353",
+              "408",
+              "292"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Measured OD600 after OD4 adjustment",
+            "value": [
+              "",
+              "",
+              "4.35",
+              "4.69",
+              "3.87",
+              "4",
+              "4.48",
+              "4.17",
+              "3.91",
+              "4.08",
+              "4.12",
+              "4.22",
+              "4.24",
+              "4.04",
+              "3.98",
+              "4.03",
+              "4.07",
+              "4.02",
+              "4.09",
+              "4.05",
+              "4.08",
+              "3.97",
+              "4.15",
+              "3.98",
+              "3.83",
+              "3.97",
+              "3.85",
+              "4.05",
+              "4.17",
+              "3.94",
+              "4.14"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Subculture inoculum volume",
+            "value": "100",
+            "unit": "µL"
+          },
+          {
+            "name": "Subculture LB volume",
+            "value": "10",
+            "unit": "mL"
+          },
+          {
+            "name": "Subculture Ampicillin volume",
+            "value": [
+              "10",
+              "10",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10",
+              "0",
+              "10",
+              "10"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Infors hold temperature",
+            "value": [
+              "10",
+              "10",
+              "",
+              "",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10",
+              "10"
+            ],
+            "unit": "°C"
+          },
+          {
+            "name": "Infors hold shaking speed",
+            "value": [
+              "0",
+              "0",
+              "",
+              "",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "unit": "rpm"
+          },
+          {
+            "name": "Infors hold duration",
+            "value": [
+              "16",
+              "16",
+              "",
+              "",
+              "15",
+              "15",
+              "15",
+              "16",
+              "16",
+              "16",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "15",
+              "14",
+              "14",
+              "14",
+              "15",
+              "15",
+              "15"
+            ],
+            "unit": "h"
+          },
+          {
+            "name": "Growth temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Growth shaking speed",
+            "value": "200",
+            "unit": "rpm"
+          },
+          {
+            "name": "Growth duration at 37 °C",
+            "value": [
+              "230",
+              "230",
+              "220",
+              "220",
+              "150",
+              "210",
+              "200",
+              "150",
+              "210",
+              "240",
+              "160",
+              "220",
+              "220",
+              "165",
+              "200",
+              "240",
+              "180",
+              "210",
+              "240",
+              "190",
+              "240",
+              "240",
+              "205",
+              "240",
+              "240",
+              "200",
+              "260",
+              "270",
+              "165",
+              "230",
+              "255"
+            ],
+            "unit": "min"
+          },
+          {
+            "name": "Intermediate growth OD600",
+            "value": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0.21 (150 min); 0.42 (200 min)",
+              "0.21 (150 min)",
+              "",
+              "",
+              "0.43 (210 min)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0.37 (200 min)",
+              "",
+              "",
+              "0.34 (210 min)",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Harvest pre-wash OD600",
+            "value": [
+              "0.51",
+              "0.61",
+              "0.58",
+              "0.78",
+              "0.48",
+              "0.48",
+              "0.58",
+              "0.63",
+              "0.8",
+              "0.72",
+              "0.081",
+              "0.062",
+              "0.48",
+              "0.74",
+              "0.5",
+              "0.6",
+              "0.85",
+              "0.56",
+              "0.51",
+              "0.91",
+              "0.84",
+              "0.5",
+              "1",
+              "0.65",
+              "0.56",
+              "0.63",
+              "0.6",
+              "0.5",
+              "0.54",
+              "0.51",
+              "0.52"
+            ],
+            "unit": "",
+            "termSource": "MCO",
+            "termAccession": "MCO:0000077"
+          },
+          {
+            "name": "OD4 dilution total volume",
+            "value": [
+              "",
+              "",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000",
+              "1000"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Raw 1:10 OD600 after OD4 adjustment",
+            "value": [
+              "",
+              "",
+              "0.435",
+              "0.469",
+              "0.387",
+              "0.4",
+              "0.448",
+              "0.417",
+              "0.391",
+              "0.408",
+              "0.412",
+              "0.422",
+              "0.424",
+              "0.404",
+              "0.398",
+              "0.403",
+              "0.407",
+              "0.402",
+              "0.409",
+              "0.405",
+              "0.408",
+              "0.397",
+              "0.415",
+              "0.398",
+              "0.383",
+              "0.397",
+              "0.385",
+              "0.405",
+              "0.417",
+              "0.394",
+              "0.414"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Raw 1:10 pre-wash OD600",
+            "value": [
+              "0.051",
+              "0.061",
+              "0.058",
+              "0.078",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "M9 Washing and Assay OD Normalization",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple_subcult",
+          "2025-09-08_GA_subcult",
+          "2025-09-22_7mu_LSSmOrange_subcult",
+          "2025-09-22_GO_subcult",
+          "2025-12-01_WT_XL1_Blue_subcult",
+          "2025-12-01_7mu_LSSmApple_subcult",
+          "2025-12-01_GA_subcult",
+          "2025-12-08_WT_XL1_Blue_subcult",
+          "2025-12-08_7mu_LSSmOrange_subcult",
+          "2025-12-08_GO_subcult",
+          "2025-12-15_WT_XL1_Blue_subcult",
+          "2025-12-15_7mu_LSSmApple_subcult",
+          "2025-12-15_GA_subcult",
+          "2026-01-05_WT_XL1_Blue_subcult",
+          "2026-01-05_7mu_LSSmOrange_subcult",
+          "2026-01-05_GO_subcult",
+          "2026-01-12_WT_XL1_Blue_subcult",
+          "2026-01-12_7mu_LSSmOrange_subcult",
+          "2026-01-12_GO_subcult",
+          "2026-01-26_WT_XL1_Blue_subcult",
+          "2026-01-26_7mu_LSSmOrange_subcult",
+          "2026-01-26_GO_subcult",
+          "2026-02-02_WT_XL1_Blue_subcult",
+          "2026-02-02_7mu_LSSmApple_subcult",
+          "2026-02-02_GA_subcult",
+          "2026-02-09_WT_XL1_Blue_subcult",
+          "2026-02-09_7mu_LSSmApple_subcult",
+          "2026-02-09_GA_subcult",
+          "2026-02-23_WT_XL1_Blue_subcult",
+          "2026-02-23_7mu_LSSmOrange_subcult",
+          "2026-02-23_GO_subcult"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_washed",
+          "2025-09-08_GA_washed",
+          "2025-09-22_7mu_LSSmOrange_washed",
+          "2025-09-22_GO_washed",
+          "2025-12-01_WT_XL1_Blue_washed",
+          "2025-12-01_7mu_LSSmApple_washed",
+          "2025-12-01_GA_washed",
+          "2025-12-08_WT_XL1_Blue_washed",
+          "2025-12-08_7mu_LSSmOrange_washed",
+          "2025-12-08_GO_washed",
+          "2025-12-15_WT_XL1_Blue_washed",
+          "2025-12-15_7mu_LSSmApple_washed",
+          "2025-12-15_GA_washed",
+          "2026-01-05_WT_XL1_Blue_washed",
+          "2026-01-05_7mu_LSSmOrange_washed",
+          "2026-01-05_GO_washed",
+          "2026-01-12_WT_XL1_Blue_washed",
+          "2026-01-12_7mu_LSSmOrange_washed",
+          "2026-01-12_GO_washed",
+          "2026-01-26_WT_XL1_Blue_washed",
+          "2026-01-26_7mu_LSSmOrange_washed",
+          "2026-01-26_GO_washed",
+          "2026-02-02_WT_XL1_Blue_washed",
+          "2026-02-02_7mu_LSSmApple_washed",
+          "2026-02-02_GA_washed",
+          "2026-02-09_WT_XL1_Blue_washed",
+          "2026-02-09_7mu_LSSmApple_washed",
+          "2026-02-09_GA_washed",
+          "2026-02-23_WT_XL1_Blue_washed",
+          "2026-02-23_7mu_LSSmOrange_washed",
+          "2026-02-23_GO_washed"
+        ],
+        "parameters": [
+          {
+            "name": "Wash date",
+            "value": [
+              "2025-09-09",
+              "2025-09-09",
+              "2025-09-23",
+              "2025-09-23",
+              "2025-12-03",
+              "2025-12-03",
+              "2025-12-03",
+              "2025-12-10",
+              "2025-12-10",
+              "2025-12-10",
+              "2025-12-17",
+              "2025-12-17",
+              "2025-12-17",
+              "2026-01-07",
+              "2026-01-07",
+              "2026-01-07",
+              "2026-01-14",
+              "2026-01-14",
+              "2026-01-14",
+              "2026-01-28",
+              "2026-01-28",
+              "2026-01-28",
+              "2026-02-04",
+              "2026-02-04",
+              "2026-02-04",
+              "2026-02-11 (logged 2026-02-04)",
+              "2026-02-11 (logged 2026-02-04)",
+              "2026-02-11 (logged 2026-02-04)",
+              "2026-02-25 (logged 2026-01-28)",
+              "2026-02-25 (logged 2026-01-28)",
+              "2026-02-25 (logged 2026-01-28)"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Harvested culture volume",
+            "value": "4",
+            "unit": "mL"
+          },
+          {
+            "name": "Wash buffer",
+            "value": "M9 minimal medium",
+            "unit": ""
+          },
+          {
+            "name": "Wash volume per cycle",
+            "value": "1",
+            "unit": "mL"
+          },
+          {
+            "name": "Wash cycles",
+            "value": "2",
+            "unit": ""
+          },
+          {
+            "name": "Centrifugation speed",
+            "value": "4000",
+            "unit": "rpm"
+          },
+          {
+            "name": "Centrifugation duration",
+            "value": "5",
+            "unit": "min"
+          },
+          {
+            "name": "Centrifugation temperature",
+            "value": "RT",
+            "unit": ""
+          },
+          {
+            "name": "Resuspension M9 volume",
+            "value": "1",
+            "unit": "mL"
+          },
+          {
+            "name": "Post-wash OD600",
+            "value": [
+              "0.76",
+              "0.95",
+              "2.5",
+              "2.98",
+              "1.8",
+              "1.5",
+              "1.83",
+              "2.27",
+              "3.22",
+              "1.9",
+              "2.72",
+              "1.91",
+              "1.54",
+              "2.52",
+              "1.63",
+              "2.05",
+              "3.06",
+              "1.93",
+              "1.48",
+              "3.45",
+              "3.11",
+              "1.86",
+              "3.6",
+              "2.36",
+              "2.21",
+              "2.03",
+              "4.07",
+              "1.68",
+              "2.01",
+              "1.95",
+              "1.79"
+            ],
+            "unit": "",
+            "termSource": "MCO",
+            "termAccession": "MCO:0000077"
+          },
+          {
+            "name": "Target assay OD600",
+            "value": [
+              "0.1",
+              "0.1",
+              "0.5",
+              "0.5",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1",
+              "0.1"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Target Falcon volume",
+            "value": [
+              "7",
+              "7",
+              "1",
+              "1",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6",
+              "6"
+            ],
+            "unit": "mL"
+          },
+          {
+            "name": "Bacterial volume for assay dilution",
+            "value": [
+              "895",
+              "715",
+              "200",
+              "168",
+              "278",
+              "333",
+              "273",
+              "220",
+              "155",
+              "263",
+              "220",
+              "314",
+              "390",
+              "238",
+              "368",
+              "293",
+              "496",
+              "311",
+              "405",
+              "174",
+              "193",
+              "323",
+              "167",
+              "254",
+              "271",
+              "296",
+              "147",
+              "357",
+              "299",
+              "308",
+              "335"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "M9 volume for assay dilution",
+            "value": [
+              "5909",
+              "6085",
+              "800",
+              "832",
+              "4722",
+              "4667",
+              "4727",
+              "4780",
+              "4845",
+              "4737",
+              "5780",
+              "5686",
+              "5610",
+              "5762",
+              "5632",
+              "5707",
+              "5804",
+              "5689",
+              "5595",
+              "5826",
+              "5807",
+              "5677",
+              "5833",
+              "5746",
+              "5729",
+              "5704",
+              "5853",
+              "5643",
+              "5701",
+              "5692",
+              "5665"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Final adjusted OD600",
+            "value": [
+              "0.097",
+              "0.103",
+              "0.55",
+              "0.49",
+              "0.095",
+              "0.101",
+              "0.099",
+              "0.094",
+              "0.097",
+              "0.105",
+              "0.101",
+              "0.103",
+              "0.113",
+              "0.1",
+              "0.099",
+              "0.104",
+              "0.096",
+              "0.095",
+              "0.103",
+              "0.105",
+              "0.104",
+              "0.104",
+              "0.101",
+              "0.107",
+              "0.105",
+              "0.094",
+              "0.1",
+              "0.103",
+              "0.096",
+              "0.096",
+              "0.095"
+            ],
+            "unit": "",
+            "termSource": "MCO",
+            "termAccession": "MCO:0000077"
+          },
+          {
+            "name": "Assay dilution calculation volume",
+            "value": [
+              "6800",
+              "6800",
+              "1000",
+              "1000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "6000",
+              "6000",
+              "6000",
+              "6000",
+              "6000",
+              "6000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "5000",
+              "6000",
+              "6000",
+              "6000"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Raw 1:10 post-wash OD600",
+            "value": [
+              "0.076",
+              "0.095",
+              "0.25",
+              "0.298",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Raw 1:10 final adjusted OD600",
+            "value": [
+              "",
+              "",
+              "0.055",
+              "0.049",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "96-Well Plate Setup",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple_washed",
+          "2025-09-08_GA_washed",
+          "2025-09-22_7mu_LSSmOrange_washed",
+          "2025-09-22_GO_washed",
+          "2025-12-01_WT_XL1_Blue_washed",
+          "2025-12-01_7mu_LSSmApple_washed",
+          "2025-12-01_GA_washed",
+          "2025-12-08_WT_XL1_Blue_washed",
+          "2025-12-08_7mu_LSSmOrange_washed",
+          "2025-12-08_GO_washed",
+          "2025-12-15_WT_XL1_Blue_washed",
+          "2025-12-15_7mu_LSSmApple_washed",
+          "2025-12-15_GA_washed",
+          "2026-01-05_WT_XL1_Blue_washed",
+          "2026-01-05_7mu_LSSmOrange_washed",
+          "2026-01-05_GO_washed",
+          "2026-01-12_WT_XL1_Blue_washed",
+          "2026-01-12_7mu_LSSmOrange_washed",
+          "2026-01-12_GO_washed",
+          "2026-01-26_WT_XL1_Blue_washed",
+          "2026-01-26_7mu_LSSmOrange_washed",
+          "2026-01-26_GO_washed",
+          "2026-02-02_WT_XL1_Blue_washed",
+          "2026-02-02_7mu_LSSmApple_washed",
+          "2026-02-02_GA_washed",
+          "2026-02-09_WT_XL1_Blue_washed",
+          "2026-02-09_7mu_LSSmApple_washed",
+          "2026-02-09_GA_washed",
+          "2026-02-23_WT_XL1_Blue_washed",
+          "2026-02-23_7mu_LSSmOrange_washed",
+          "2026-02-23_GO_washed"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_plated",
+          "2025-09-08_GA_plated",
+          "2025-09-22_7mu_LSSmOrange_plated",
+          "2025-09-22_GO_plated",
+          "2025-12-01_WT_XL1_Blue_plated",
+          "2025-12-01_7mu_LSSmApple_plated",
+          "2025-12-01_GA_plated",
+          "2025-12-08_WT_XL1_Blue_plated",
+          "2025-12-08_7mu_LSSmOrange_plated",
+          "2025-12-08_GO_plated",
+          "2025-12-15_WT_XL1_Blue_plated",
+          "2025-12-15_7mu_LSSmApple_plated",
+          "2025-12-15_GA_plated",
+          "2026-01-05_WT_XL1_Blue_plated",
+          "2026-01-05_7mu_LSSmOrange_plated",
+          "2026-01-05_GO_plated",
+          "2026-01-12_WT_XL1_Blue_plated",
+          "2026-01-12_7mu_LSSmOrange_plated",
+          "2026-01-12_GO_plated",
+          "2026-01-26_WT_XL1_Blue_plated",
+          "2026-01-26_7mu_LSSmOrange_plated",
+          "2026-01-26_GO_plated",
+          "2026-02-02_WT_XL1_Blue_plated",
+          "2026-02-02_7mu_LSSmApple_plated",
+          "2026-02-02_GA_plated",
+          "2026-02-09_WT_XL1_Blue_plated",
+          "2026-02-09_7mu_LSSmApple_plated",
+          "2026-02-09_GA_plated",
+          "2026-02-23_WT_XL1_Blue_plated",
+          "2026-02-23_7mu_LSSmOrange_plated",
+          "2026-02-23_GO_plated"
+        ],
+        "parameters": [
+          {
+            "name": "Plate format",
+            "value": "96-well plate",
+            "unit": ""
+          },
+          {
+            "name": "Strains per plate",
+            "value": [
+              "2",
+              "2",
+              "2",
+              "2",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Bacterial suspension volume per well",
+            "value": "180",
+            "unit": "µL"
+          },
+          {
+            "name": "Outer well evaporation barrier",
+            "value": "MilliQ water",
+            "unit": ""
+          },
+          {
+            "name": "Outer well volume",
+            "value": "200",
+            "unit": "µL"
+          }
+        ]
+      },
+      {
+        "name": "Plate Reader Baseline and Glucose Treatment",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple_plated",
+          "2025-09-08_GA_plated",
+          "2025-12-01_WT_XL1_Blue_plated",
+          "2025-12-01_7mu_LSSmApple_plated",
+          "2025-12-01_GA_plated",
+          "2025-12-08_WT_XL1_Blue_plated",
+          "2025-12-08_7mu_LSSmOrange_plated",
+          "2025-12-08_GO_plated",
+          "2025-12-15_WT_XL1_Blue_plated",
+          "2025-12-15_7mu_LSSmApple_plated",
+          "2025-12-15_GA_plated",
+          "2026-01-05_WT_XL1_Blue_plated",
+          "2026-01-05_7mu_LSSmOrange_plated",
+          "2026-01-05_GO_plated",
+          "2026-01-12_WT_XL1_Blue_plated",
+          "2026-01-12_7mu_LSSmOrange_plated",
+          "2026-01-12_GO_plated",
+          "2026-01-26_WT_XL1_Blue_plated",
+          "2026-01-26_7mu_LSSmOrange_plated",
+          "2026-01-26_GO_plated",
+          "2026-02-02_WT_XL1_Blue_plated",
+          "2026-02-02_7mu_LSSmApple_plated",
+          "2026-02-02_GA_plated",
+          "2026-02-09_WT_XL1_Blue_plated",
+          "2026-02-09_7mu_LSSmApple_plated",
+          "2026-02-09_GA_plated",
+          "2026-02-23_WT_XL1_Blue_plated",
+          "2026-02-23_7mu_LSSmOrange_plated",
+          "2026-02-23_GO_plated"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_GA_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_GA_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_GO_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_GO_glc"
+        ],
+        "dataFiles": [
+          "Bildschirmfoto-2025-09-09-um-11.28.03.png",
+          "Bildschirmfoto-2025-09-09-um-11.28.03.png",
+          "Bildschirmfoto 2025-12-04 um 13.10.46.png",
+          "Bildschirmfoto 2025-12-04 um 13.10.46.png",
+          "Bildschirmfoto 2025-12-04 um 13.10.46.png",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "parameters": [
+          {
+            "name": "Instrument",
+            "value": "microplate reader",
+            "unit": "",
+            "termSource": "OBI",
+            "termAccession": "OBI:0001058"
+          },
+          {
+            "name": "Software",
+            "value": [
+              "Plate Reader Control",
+              "Plate Reader Control",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager",
+              "Voyager"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Reader protocol",
+            "value": [
+              "ATPMatryshka",
+              "ATPMatryshka",
+              "LSSmApple_Matryoshka_CCCP",
+              "LSSmApple_Matryoshka_CCCP",
+              "LSSmApple_Matryoshka_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mApple_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP",
+              "ATP_Matryoshka_mOrange_CCCP"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Assay temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Baseline duration",
+            "value": [
+              "175",
+              "175",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180",
+              "180"
+            ],
+            "unit": "min"
+          },
+          {
+            "name": "Baseline RAW_DATA item trigger",
+            "value": [
+              "100",
+              "100",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Treatment 1 compound",
+            "value": "D-glucose",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:17634"
+          },
+          {
+            "name": "Glucose working concentration",
+            "value": "6.3",
+            "unit": "mM"
+          },
+          {
+            "name": "Glucose volume added per well",
+            "value": "20",
+            "unit": "µL"
+          },
+          {
+            "name": "Glucose final concentration",
+            "value": "0.63",
+            "unit": "mM"
+          },
+          {
+            "name": "Pipetting time window",
+            "value": [
+              "210",
+              "210",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": "s"
+          },
+          {
+            "name": "Plate reload time window",
+            "value": [
+              "14",
+              "14",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": "s"
+          },
+          {
+            "name": "Post-glucose incubation duration",
+            "value": [
+              "23",
+              "23",
+              "23",
+              "23",
+              "23",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5",
+              "26.5"
+            ],
+            "unit": "h"
+          },
+          {
+            "name": "Post-glucose measurement cycles",
+            "value": [
+              "890 items",
+              "890 items",
+              "",
+              "",
+              "",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops",
+              "450 loops"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "CCCP treatment date",
+            "value": [
+              "2025-09-10",
+              "2025-09-10",
+              "2025-12-04",
+              "2025-12-04",
+              "2025-12-04",
+              "2025-12-11",
+              "2025-12-11",
+              "2025-12-11",
+              "2025-12-18",
+              "2025-12-18",
+              "2025-12-18",
+              "2026-01-08",
+              "2026-01-08",
+              "2026-01-08",
+              "2026-01-15",
+              "2026-01-15",
+              "2026-01-15",
+              "2026-01-29",
+              "2026-01-29",
+              "2026-01-29",
+              "2026-02-05",
+              "2026-02-05",
+              "2026-02-05",
+              "2026-02-12 (logged 2026-02-05)",
+              "2026-02-12 (logged 2026-02-05)",
+              "2026-02-12 (logged 2026-02-05)",
+              "2026-02-26 (logged 2026-01-29)",
+              "2026-02-26 (logged 2026-01-29)",
+              "2026-02-26 (logged 2026-01-29)"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Run anomaly note",
+            "value": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Program restarted from beginning after CCCP addition",
+              "Program restarted from beginning after CCCP addition",
+              "Program restarted from beginning after CCCP addition",
+              "",
+              "",
+              "",
+              "Spectrometer error on 2026-01-29 morning; OD not measured temporarily",
+              "Spectrometer error on 2026-01-29 morning; OD not measured temporarily",
+              "Spectrometer error on 2026-01-29 morning; OD not measured temporarily",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "CCCP Gradient Treatment and Fluorescence Measurement",
+        "inputs": [
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_7mu_LSSmApple_glc",
+          "2025-09-08_GA_glc",
+          "2025-09-08_GA_glc",
+          "2025-09-08_GA_glc",
+          "2025-09-08_GA_glc",
+          "2025-09-08_GA_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_WT_XL1_Blue_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_7mu_LSSmApple_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-01_GA_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_WT_XL1_Blue_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_7mu_LSSmOrange_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-08_GO_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_WT_XL1_Blue_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_7mu_LSSmApple_glc",
+          "2025-12-15_GA_glc",
+          "2025-12-15_GA_glc",
+          "2025-12-15_GA_glc",
+          "2025-12-15_GA_glc",
+          "2025-12-15_GA_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_WT_XL1_Blue_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_7mu_LSSmOrange_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-05_GO_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_WT_XL1_Blue_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_7mu_LSSmOrange_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-12_GO_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_WT_XL1_Blue_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_7mu_LSSmOrange_glc",
+          "2026-01-26_GO_glc",
+          "2026-01-26_GO_glc",
+          "2026-01-26_GO_glc",
+          "2026-01-26_GO_glc",
+          "2026-01-26_GO_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_WT_XL1_Blue_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_7mu_LSSmApple_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-02_GA_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_WT_XL1_Blue_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_7mu_LSSmApple_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-09_GA_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_WT_XL1_Blue_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_7mu_LSSmOrange_glc",
+          "2026-02-23_GO_glc",
+          "2026-02-23_GO_glc",
+          "2026-02-23_GO_glc",
+          "2026-02-23_GO_glc",
+          "2026-02-23_GO_glc"
+        ],
+        "outputs": [
+          "2025-09-08_7mu_LSSmApple_glc_cccp_62.5",
+          "2025-09-08_7mu_LSSmApple_glc_cccp_15.625",
+          "2025-09-08_7mu_LSSmApple_glc_cccp_3.9",
+          "2025-09-08_7mu_LSSmApple_glc_cccp_0.97",
+          "2025-09-08_7mu_LSSmApple_glc_cccp_0",
+          "2025-09-08_GA_glc_cccp_62.5",
+          "2025-09-08_GA_glc_cccp_15.625",
+          "2025-09-08_GA_glc_cccp_3.9",
+          "2025-09-08_GA_glc_cccp_0.97",
+          "2025-09-08_GA_glc_cccp_0",
+          "2025-12-01_WT_XL1_Blue_glc_cccp_62.5",
+          "2025-12-01_WT_XL1_Blue_glc_cccp_15.625",
+          "2025-12-01_WT_XL1_Blue_glc_cccp_3.9",
+          "2025-12-01_WT_XL1_Blue_glc_cccp_0.97",
+          "2025-12-01_WT_XL1_Blue_glc_cccp_0",
+          "2025-12-01_7mu_LSSmApple_glc_cccp_62.5",
+          "2025-12-01_7mu_LSSmApple_glc_cccp_15.625",
+          "2025-12-01_7mu_LSSmApple_glc_cccp_3.9",
+          "2025-12-01_7mu_LSSmApple_glc_cccp_0.97",
+          "2025-12-01_7mu_LSSmApple_glc_cccp_0",
+          "2025-12-01_GA_glc_cccp_62.5",
+          "2025-12-01_GA_glc_cccp_15.625",
+          "2025-12-01_GA_glc_cccp_3.9",
+          "2025-12-01_GA_glc_cccp_0.97",
+          "2025-12-01_GA_glc_cccp_0",
+          "2025-12-08_WT_XL1_Blue_glc_cccp_62.5",
+          "2025-12-08_WT_XL1_Blue_glc_cccp_15.625",
+          "2025-12-08_WT_XL1_Blue_glc_cccp_3.9",
+          "2025-12-08_WT_XL1_Blue_glc_cccp_0.97",
+          "2025-12-08_WT_XL1_Blue_glc_cccp_0",
+          "2025-12-08_7mu_LSSmOrange_glc_cccp_62.5",
+          "2025-12-08_7mu_LSSmOrange_glc_cccp_15.625",
+          "2025-12-08_7mu_LSSmOrange_glc_cccp_3.9",
+          "2025-12-08_7mu_LSSmOrange_glc_cccp_0.97",
+          "2025-12-08_7mu_LSSmOrange_glc_cccp_0",
+          "2025-12-08_GO_glc_cccp_62.5",
+          "2025-12-08_GO_glc_cccp_15.625",
+          "2025-12-08_GO_glc_cccp_3.9",
+          "2025-12-08_GO_glc_cccp_0.97",
+          "2025-12-08_GO_glc_cccp_0",
+          "2025-12-15_WT_XL1_Blue_glc_cccp_62.5",
+          "2025-12-15_WT_XL1_Blue_glc_cccp_15.625",
+          "2025-12-15_WT_XL1_Blue_glc_cccp_3.9",
+          "2025-12-15_WT_XL1_Blue_glc_cccp_0.97",
+          "2025-12-15_WT_XL1_Blue_glc_cccp_0",
+          "2025-12-15_7mu_LSSmApple_glc_cccp_62.5",
+          "2025-12-15_7mu_LSSmApple_glc_cccp_15.625",
+          "2025-12-15_7mu_LSSmApple_glc_cccp_3.9",
+          "2025-12-15_7mu_LSSmApple_glc_cccp_0.97",
+          "2025-12-15_7mu_LSSmApple_glc_cccp_0",
+          "2025-12-15_GA_glc_cccp_62.5",
+          "2025-12-15_GA_glc_cccp_15.625",
+          "2025-12-15_GA_glc_cccp_3.9",
+          "2025-12-15_GA_glc_cccp_0.97",
+          "2025-12-15_GA_glc_cccp_0",
+          "2026-01-05_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-01-05_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-01-05_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-01-05_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-01-05_WT_XL1_Blue_glc_cccp_0",
+          "2026-01-05_7mu_LSSmOrange_glc_cccp_62.5",
+          "2026-01-05_7mu_LSSmOrange_glc_cccp_15.625",
+          "2026-01-05_7mu_LSSmOrange_glc_cccp_3.9",
+          "2026-01-05_7mu_LSSmOrange_glc_cccp_0.97",
+          "2026-01-05_7mu_LSSmOrange_glc_cccp_0",
+          "2026-01-05_GO_glc_cccp_62.5",
+          "2026-01-05_GO_glc_cccp_15.625",
+          "2026-01-05_GO_glc_cccp_3.9",
+          "2026-01-05_GO_glc_cccp_0.97",
+          "2026-01-05_GO_glc_cccp_0",
+          "2026-01-12_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-01-12_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-01-12_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-01-12_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-01-12_WT_XL1_Blue_glc_cccp_0",
+          "2026-01-12_7mu_LSSmOrange_glc_cccp_62.5",
+          "2026-01-12_7mu_LSSmOrange_glc_cccp_15.625",
+          "2026-01-12_7mu_LSSmOrange_glc_cccp_3.9",
+          "2026-01-12_7mu_LSSmOrange_glc_cccp_0.97",
+          "2026-01-12_7mu_LSSmOrange_glc_cccp_0",
+          "2026-01-12_GO_glc_cccp_62.5",
+          "2026-01-12_GO_glc_cccp_15.625",
+          "2026-01-12_GO_glc_cccp_3.9",
+          "2026-01-12_GO_glc_cccp_0.97",
+          "2026-01-12_GO_glc_cccp_0",
+          "2026-01-26_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-01-26_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-01-26_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-01-26_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-01-26_WT_XL1_Blue_glc_cccp_0",
+          "2026-01-26_7mu_LSSmOrange_glc_cccp_62.5",
+          "2026-01-26_7mu_LSSmOrange_glc_cccp_15.625",
+          "2026-01-26_7mu_LSSmOrange_glc_cccp_3.9",
+          "2026-01-26_7mu_LSSmOrange_glc_cccp_0.97",
+          "2026-01-26_7mu_LSSmOrange_glc_cccp_0",
+          "2026-01-26_GO_glc_cccp_62.5",
+          "2026-01-26_GO_glc_cccp_15.625",
+          "2026-01-26_GO_glc_cccp_3.9",
+          "2026-01-26_GO_glc_cccp_0.97",
+          "2026-01-26_GO_glc_cccp_0",
+          "2026-02-02_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-02-02_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-02-02_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-02-02_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-02-02_WT_XL1_Blue_glc_cccp_0",
+          "2026-02-02_7mu_LSSmApple_glc_cccp_62.5",
+          "2026-02-02_7mu_LSSmApple_glc_cccp_15.625",
+          "2026-02-02_7mu_LSSmApple_glc_cccp_3.9",
+          "2026-02-02_7mu_LSSmApple_glc_cccp_0.97",
+          "2026-02-02_7mu_LSSmApple_glc_cccp_0",
+          "2026-02-02_GA_glc_cccp_62.5",
+          "2026-02-02_GA_glc_cccp_15.625",
+          "2026-02-02_GA_glc_cccp_3.9",
+          "2026-02-02_GA_glc_cccp_0.97",
+          "2026-02-02_GA_glc_cccp_0",
+          "2026-02-09_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-02-09_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-02-09_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-02-09_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-02-09_WT_XL1_Blue_glc_cccp_0",
+          "2026-02-09_7mu_LSSmApple_glc_cccp_62.5",
+          "2026-02-09_7mu_LSSmApple_glc_cccp_15.625",
+          "2026-02-09_7mu_LSSmApple_glc_cccp_3.9",
+          "2026-02-09_7mu_LSSmApple_glc_cccp_0.97",
+          "2026-02-09_7mu_LSSmApple_glc_cccp_0",
+          "2026-02-09_GA_glc_cccp_62.5",
+          "2026-02-09_GA_glc_cccp_15.625",
+          "2026-02-09_GA_glc_cccp_3.9",
+          "2026-02-09_GA_glc_cccp_0.97",
+          "2026-02-09_GA_glc_cccp_0",
+          "2026-02-23_WT_XL1_Blue_glc_cccp_62.5",
+          "2026-02-23_WT_XL1_Blue_glc_cccp_15.625",
+          "2026-02-23_WT_XL1_Blue_glc_cccp_3.9",
+          "2026-02-23_WT_XL1_Blue_glc_cccp_0.97",
+          "2026-02-23_WT_XL1_Blue_glc_cccp_0",
+          "2026-02-23_7mu_LSSmOrange_glc_cccp_62.5",
+          "2026-02-23_7mu_LSSmOrange_glc_cccp_15.625",
+          "2026-02-23_7mu_LSSmOrange_glc_cccp_3.9",
+          "2026-02-23_7mu_LSSmOrange_glc_cccp_0.97",
+          "2026-02-23_7mu_LSSmOrange_glc_cccp_0",
+          "2026-02-23_GO_glc_cccp_62.5",
+          "2026-02-23_GO_glc_cccp_15.625",
+          "2026-02-23_GO_glc_cccp_3.9",
+          "2026-02-23_GO_glc_cccp_0.97",
+          "2026-02-23_GO_glc_cccp_0"
+        ],
+        "parameters": [
+          {
+            "name": "Treatment 2 compound",
+            "value": "Carbonyl Cyanide m-Chlorophenyl Hydrazone",
+            "unit": "",
+            "termSource": "MESH",
+            "termAccession": "MESH:D002258"
+          },
+          {
+            "name": "CCCP volume added per well",
+            "value": "5",
+            "unit": "µL"
+          },
+          {
+            "name": "Post-CCCP measurement duration",
+            "value": "3",
+            "unit": "h"
+          },
+          {
+            "name": "Assay temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Instrument",
+            "value": "microplate reader",
+            "unit": "",
+            "termSource": "OBI",
+            "termAccession": "OBI:0001058"
+          },
+          {
+            "name": "Assay type",
+            "value": "Fluorescence Spectroscopy",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C17738"
+          }
+        ],
+        "rowDesign": {
+          "factors": [
+            {
+              "name": "CCCP concentration",
+              "values": [
+                "62.5",
+                "15.625",
+                "3.9",
+                "0.97",
+                "0"
+              ],
+              "unit": "µM",
+              "asParameter": false
+            }
+          ],
+          "outputSuffix": "cccp"
+        },
+        "factors": [
+          {
+            "name": "CCCP concentration",
+            "value": [
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0",
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0"
+            ],
+            "unit": "µM"
+          }
+        ],
+        "_designMaterialized": true
+      },
+      {
+        "name": "Fluorescence Spectrum Acquisition (Run 2025-09-23)",
+        "inputs": [
+          "2025-09-22_7mu_LSSmOrange_plated",
+          "2025-09-22_GO_plated"
+        ],
+        "outputs": [
+          "2025-09-22_7mu_LSSmOrange_spectrum",
+          "2025-09-22_GO_spectrum"
+        ],
+        "parameters": [
+          {
+            "name": "Measurement date",
+            "value": "2025-09-23",
+            "unit": ""
+          },
+          {
+            "name": "Measurement mode",
+            "value": "Fluorescence spectrum only (no Glucose or CCCP treatment)",
+            "unit": ""
+          },
+          {
+            "name": "Instrument",
+            "value": "microplate reader",
+            "unit": "",
+            "termSource": "OBI",
+            "termAccession": "OBI:0001058"
+          },
+          {
+            "name": "Assay type",
+            "value": "Fluorescence Spectroscopy",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C17738"
+          }
+        ]
+      },
+      {
+        "name": "M9 Glucose Stock and Working Solution Preparation",
+        "inputs": [
+          "D_Glucose_M9_Reagents_2025-09-25",
+          "M9_250mM_Glucose_Aliquot"
+        ],
+        "outputs": [
+          "M9_250mM_Glucose_Stock_2025-09-25",
+          "M9_6.3mM_Glucose_Working"
+        ],
+        "parameters": [
+          {
+            "name": "Preparation date",
+            "value": [
+              "2025-09-25",
+              "Fresh per run"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Compound",
+            "value": "D-glucose",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:17634"
+          },
+          {
+            "name": "Solute amount",
+            "value": [
+              "1.9817 g",
+              "100 µL (250 mM stock)"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "M9 medium volume",
+            "value": [
+              "40 mL",
+              "3900 µL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Final glucose concentration",
+            "value": [
+              "250",
+              "6.3"
+            ],
+            "unit": "mM"
+          },
+          {
+            "name": "Sterilization method",
+            "value": [
+              "Bottle Top Filter (biosafety cabinet)",
+              "n/a"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Storage condition",
+            "value": [
+              "4 °C",
+              "Prepared fresh"
+            ],
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "CCCP Serial Dilution Preparation",
+        "inputs": [
+          "CCCP_100mM_Stock_L1",
+          "CCCP_2.5625mM_Source_L2",
+          "CCCP_0.6406mM_Source_L3",
+          "CCCP_0.16015mM_Source_L4",
+          "M9_Blank_L5"
+        ],
+        "outputs": [
+          "CCCP_Working_2.5625mM",
+          "CCCP_Working_0.6406mM",
+          "CCCP_Working_0.16015mM",
+          "CCCP_Working_0.0400mM",
+          "CCCP_Working_0mM"
+        ],
+        "parameters": [
+          {
+            "name": "Compound",
+            "value": "Carbonyl Cyanide m-Chlorophenyl Hydrazone",
+            "unit": "",
+            "termSource": "MESH",
+            "termAccession": "MESH:D002258"
+          },
+          {
+            "name": "Stock storage temperature",
+            "value": "-20",
+            "unit": "°C"
+          },
+          {
+            "name": "Pre-warming temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Pre-warming duration",
+            "value": "2",
+            "unit": "min"
+          },
+          {
+            "name": "Preparation lead time",
+            "value": "60",
+            "unit": "min"
+          },
+          {
+            "name": "Stock concentration",
+            "value": "100",
+            "unit": "mM"
+          },
+          {
+            "name": "Serial dilution ratio",
+            "value": "1:4",
+            "unit": ""
+          },
+          {
+            "name": "Source solution volume",
+            "value": [
+              "5.13",
+              "50",
+              "50",
+              "50",
+              "0"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "M9 medium volume",
+            "value": [
+              "194.87",
+              "150",
+              "150",
+              "150",
+              "200"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Total well volume",
+            "value": "200",
+            "unit": "µL"
+          },
+          {
+            "name": "Working CCCP concentration",
+            "value": [
+              "2.5625",
+              "0.6406",
+              "0.16015",
+              "0.0400",
+              "0"
+            ],
+            "unit": "mM"
+          },
+          {
+            "name": "Final plate CCCP concentration",
+            "value": [
+              "62.5",
+              "15.625",
+              "3.9",
+              "0.97",
+              "0"
+            ],
+            "unit": "µM"
+          }
+        ]
+      },
+      {
+        "name": "Plasmid Sanger Sequencing Preparation (Microsynth)",
+        "inputs": [
+          "Plasmid_GA_275_2025-09-11_P3",
+          "Plasmid_GA_275_2025-09-11_P4",
+          "Plasmid_GO_276_2025-09-11_P3",
+          "Plasmid_GO_276_2025-09-11_P4",
+          "Plasmid_GA_275_2025-09-25_P10",
+          "Plasmid_GO_276_2025-09-25_P10"
+        ],
+        "outputs": [
+          "Microsynth_97613732",
+          "Microsynth_97613733",
+          "Microsynth_97613734",
+          "Microsynth_97613735",
+          "Microsynth_97717394",
+          "Microsynth_97717395"
+        ],
+        "parameters": [
+          {
+            "name": "Sequencing submission date",
+            "value": [
+              "2025-09-11",
+              "2025-09-11",
+              "2025-09-11",
+              "2025-09-11",
+              "2025-09-25",
+              "2025-09-25"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Sequencing provider",
+            "value": "Microsynth",
+            "unit": ""
+          },
+          {
+            "name": "Sequencing method",
+            "value": "Sanger sequencing",
+            "unit": ""
+          },
+          {
+            "name": "Sample barcode",
+            "value": [
+              "97 613 732",
+              "97 613 733",
+              "97 613 734",
+              "97 613 735",
+              "97 717 394",
+              "97 717 395"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Plasmid",
+            "value": [
+              "pAZ275pRETb MATP QNA GA (275)",
+              "pAZ275pRETb MATP QNA GA (275)",
+              "pAZ276pRETb MATP QNA GO (276)",
+              "pAZ276pRETb MATP QNA GO (276)",
+              "pAZ275pRETb MATP QNA GA (275)",
+              "pAZ276pRETb MATP QNA GO (276)"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C754"
+          },
+          {
+            "name": "Tube type",
+            "value": "1.5 mL SafeSeal tube",
+            "unit": ""
+          },
+          {
+            "name": "Plasmid DNA concentration",
+            "value": [
+              "1106",
+              "1106",
+              "1061",
+              "1061",
+              "1106",
+              "1061"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Plasmid DNA volume",
+            "value": "0.5",
+            "unit": "µL"
+          },
+          {
+            "name": "Plasmid DNA mass",
+            "value": [
+              "553",
+              "553",
+              "530.5",
+              "530.5",
+              "553",
+              "530.5"
+            ],
+            "unit": "ng"
+          },
+          {
+            "name": "Primer name",
+            "value": [
+              "Primer 3",
+              "Primer 4",
+              "Primer 3",
+              "Primer 4",
+              "Primer 10",
+              "Primer 10"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer concentration",
+            "value": "10",
+            "unit": "µM"
+          },
+          {
+            "name": "Primer volume",
+            "value": "6",
+            "unit": "µL"
+          },
+          {
+            "name": "MilliQ water volume",
+            "value": "8.5",
+            "unit": "µL"
+          },
+          {
+            "name": "Total reaction volume",
+            "value": "15",
+            "unit": "µL"
+          },
+          {
+            "name": "Minimum required plasmid DNA mass",
+            "value": "480",
+            "unit": "ng"
+          },
+          {
+            "name": "Maximum required plasmid DNA mass",
+            "value": "1200",
+            "unit": "ng"
+          },
+          {
+            "name": "Standard template DNA volume",
+            "value": "12",
+            "unit": "µL"
+          },
+          {
+            "name": "Alternative primer volume (20 µM)",
+            "value": "3",
+            "unit": "µL"
+          },
+          {
+            "name": "Alternative primer concentration",
+            "value": "20",
+            "unit": "µM"
+          }
+        ],
+        "factors": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,1051 @@
+{
+  "caseId": "phage",
+  "label": "#85318 Phage Seq.",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "BAS33_R1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R3",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "untreated control",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C184729",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R1",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R2",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R3",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Bacteriophage",
+            "value": "BAS33",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C14188"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "unit": "",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          },
+          {
+            "category": "Replicate",
+            "value": "R3",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000683"
+          },
+          {
+            "category": "Source",
+            "value": "institute (removed)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MS",
+            "headerTermAccession": "MS:1000458"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2025-07-17",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Quality Control of Provided DNA",
+        "description": "Quality control of extracted BAS33 DNA using Nanodrop, Qubit, and agarose gel electrophoresis. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1",
+          "BAS33_R2",
+          "BAS33_R3",
+          "BAS33_Dau5_R1",
+          "BAS33_Dau5_R2",
+          "BAS33_Dau5_R3"
+        ],
+        "parameters": [
+          {
+            "name": "Nanodrop DNA concentration",
+            "value": [
+              "734",
+              "521",
+              "569",
+              "405",
+              "414",
+              "523"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Nanodrop A260/A280",
+            "value": [
+              "1.8",
+              "1.9",
+              "1.8",
+              "1.8",
+              "1.9",
+              "1.7"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Nanodrop A260/A230",
+            "value": [
+              "2.1",
+              "2.4",
+              "2.4",
+              "2.2",
+              "2.2",
+              "2.0"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Qubit measurement 1 concentration",
+            "value": [
+              "292",
+              "97.8",
+              "117",
+              "116",
+              "127",
+              "173"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit measurement 2 concentration",
+            "value": [
+              "107",
+              "93",
+              "242",
+              "96.2",
+              "94.6",
+              "94.2"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit average concentration",
+            "value": [
+              "199.5",
+              "95.4",
+              "179.5",
+              "106.1",
+              "110.6",
+              "133.6"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit standard 1",
+            "value": "581.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit standard 2",
+            "value": "49578.98",
+            "unit": ""
+          },
+          {
+            "name": "Agarose gel concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Sample volume loaded on gel",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "Gel dye",
+            "value": "GelRed",
+            "unit": ""
+          },
+          {
+            "name": "Mixing duration",
+            "value": "overnight",
+            "unit": "",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          },
+          {
+            "name": "Tube roller speed",
+            "value": "slow rotation",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BAS33_R1_QC",
+          "BAS33_R2_QC",
+          "BAS33_R3_QC",
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R3_QC"
+        ],
+        "dataFiles": [
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png",
+          "Bacteriophages_extracted_DNA_Gel_403059.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Sample Preparation and DNA Input Quantification",
+        "description": "Preparation of a main library and a backup library for each sample, followed by Qubit quantification. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1_QC",
+          "BAS33_R1_QC",
+          "BAS33_R2_QC",
+          "BAS33_R2_QC",
+          "BAS33_R3_QC",
+          "BAS33_R3_QC",
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R1_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R2_QC",
+          "BAS33_Dau5_R3_QC",
+          "BAS33_Dau5_R3_QC"
+        ],
+        "parameters": [
+          {
+            "name": "Recommended DNA input per sample",
+            "value": "400",
+            "unit": "ng"
+          },
+          {
+            "name": "Qubit concentration used for volume calculation",
+            "value": [
+              "106.1",
+              "106.1",
+              "110.6",
+              "110.6",
+              "133.6",
+              "133.6",
+              "199.5",
+              "199.5",
+              "95.4",
+              "95.4",
+              "179.5",
+              "179.5"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Calculated DNA input volume",
+            "value": [
+              "3.77",
+              "3.77",
+              "3.61",
+              "3.61",
+              "2.99",
+              "2.99",
+              "2.01",
+              "2.01",
+              "4.19",
+              "4.19",
+              "2.2",
+              "2.2"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Qubit concentration after sample preparation",
+            "value": [
+              "48.0",
+              "49.0",
+              "41.6",
+              "49.2",
+              "44.2",
+              "43.8",
+              "45.0",
+              "46.8",
+              "45.0",
+              "50.4",
+              "43.0",
+              "59.8"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Sample volume after sample preparation",
+            "value": [
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "DNA amount after sample preparation",
+            "value": [
+              "528",
+              "539",
+              "457.6",
+              "541.2",
+              "486.2",
+              "481.8",
+              "495",
+              "514.8",
+              "495",
+              "554.4",
+              "473",
+              "657.8"
+            ],
+            "unit": "ng"
+          },
+          {
+            "name": "Qubit standard 1",
+            "value": "514.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit standard 2",
+            "value": "49774.29",
+            "unit": ""
+          },
+          {
+            "name": "Library role",
+            "value": [
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BAS33_R1_library_1",
+          "BAS33_R1_library_2",
+          "BAS33_R2_library_1",
+          "BAS33_R2_library_2",
+          "BAS33_R3_library_1",
+          "BAS33_R3_library_2",
+          "BAS33_Dau5_R1_library_1",
+          "BAS33_Dau5_R1_library_2",
+          "BAS33_Dau5_R2_library_1",
+          "BAS33_Dau5_R2_library_2",
+          "BAS33_Dau5_R3_library_1",
+          "BAS33_Dau5_R3_library_2"
+        ]
+      },
+      {
+        "name": "Native FFPE Repair and A-tailing",
+        "description": "Repair of FFPE DNA and A-tailing using Oxford Nanopore Technologies Native Barcoding Kit 24 V14. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1_library_1",
+          "BAS33_R1_library_2",
+          "BAS33_R2_library_1",
+          "BAS33_R2_library_2",
+          "BAS33_R3_library_1",
+          "BAS33_R3_library_2",
+          "BAS33_Dau5_R1_library_1",
+          "BAS33_Dau5_R1_library_2",
+          "BAS33_Dau5_R2_library_1",
+          "BAS33_Dau5_R2_library_2",
+          "BAS33_Dau5_R3_library_1",
+          "BAS33_Dau5_R3_library_2"
+        ],
+        "parameters": [
+          {
+            "name": "Oxford Nanopore Technologies Native Barcoding Kit",
+            "value": "Native Barcoding Kit 24 V14",
+            "unit": ""
+          },
+          {
+            "name": "Kit product code",
+            "value": "SQK-NBD114.24",
+            "unit": ""
+          },
+          {
+            "name": "Qubit concentration after A-tailing",
+            "value": [
+              "32.6",
+              "32.4",
+              "33.6",
+              "35.8",
+              "36.8",
+              "31.4",
+              "33.4",
+              "52.8",
+              "39.8",
+              "56.2",
+              "32.4",
+              "30.8"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit standard 1",
+            "value": "544.58",
+            "unit": ""
+          },
+          {
+            "name": "Qubit standard 2",
+            "value": "47818.55",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BAS33_R1_library_1_A-tailed",
+          "BAS33_R1_library_2_A-tailed",
+          "BAS33_R2_library_1_A-tailed",
+          "BAS33_R2_library_2_A-tailed",
+          "BAS33_R3_library_1_A-tailed",
+          "BAS33_R3_library_2_A-tailed",
+          "BAS33_Dau5_R1_library_1_A-tailed",
+          "BAS33_Dau5_R1_library_2_A-tailed",
+          "BAS33_Dau5_R2_library_1_A-tailed",
+          "BAS33_Dau5_R2_library_2_A-tailed",
+          "BAS33_Dau5_R3_library_1_A-tailed",
+          "BAS33_Dau5_R3_library_2_A-tailed"
+        ]
+      },
+      {
+        "name": "Native Barcoding",
+        "description": "Assignment of native barcodes to the A-tailed samples using Oxford Nanopore Technologies Native Barcoding Kit 24 V14. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1_library_1_A-tailed",
+          "BAS33_R1_library_2_A-tailed",
+          "BAS33_R2_library_1_A-tailed",
+          "BAS33_R2_library_2_A-tailed",
+          "BAS33_R3_library_1_A-tailed",
+          "BAS33_R3_library_2_A-tailed",
+          "BAS33_Dau5_R1_library_1_A-tailed",
+          "BAS33_Dau5_R1_library_2_A-tailed",
+          "BAS33_Dau5_R2_library_1_A-tailed",
+          "BAS33_Dau5_R2_library_2_A-tailed",
+          "BAS33_Dau5_R3_library_1_A-tailed",
+          "BAS33_Dau5_R3_library_2_A-tailed"
+        ],
+        "parameters": [
+          {
+            "name": "Native Barcoding Kit",
+            "value": "Native Barcoding Kit 24 V14",
+            "unit": ""
+          },
+          {
+            "name": "Kit product code",
+            "value": "SQK-NBD114.24",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode",
+            "value": [
+              "NB22",
+              "NB22",
+              "NB23",
+              "NB23",
+              "NB24",
+              "NB24",
+              "NB19",
+              "NB19",
+              "NB20",
+              "NB20",
+              "NB21",
+              "NB21"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Treatment",
+            "value": [
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "untreated control",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin",
+              "daunorubicin"
+            ],
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ],
+        "outputs": [
+          "BAS33_R1_library_1_barcoded",
+          "BAS33_R1_library_2_barcoded",
+          "BAS33_R2_library_1_barcoded",
+          "BAS33_R2_library_2_barcoded",
+          "BAS33_R3_library_1_barcoded",
+          "BAS33_R3_library_2_barcoded",
+          "BAS33_Dau5_R1_library_1_barcoded",
+          "BAS33_Dau5_R1_library_2_barcoded",
+          "BAS33_Dau5_R2_library_1_barcoded",
+          "BAS33_Dau5_R2_library_2_barcoded",
+          "BAS33_Dau5_R3_library_1_barcoded",
+          "BAS33_Dau5_R3_library_2_barcoded"
+        ]
+      },
+      {
+        "name": "Barcoded Library Pooling",
+        "description": "Pooling of barcoded samples belonging to each individual main or backup library and Qubit quantification of the pooled libraries. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "BAS33_R1_library_1_barcoded",
+          "BAS33_R1_library_2_barcoded",
+          "BAS33_R2_library_1_barcoded",
+          "BAS33_R2_library_2_barcoded",
+          "BAS33_R3_library_1_barcoded",
+          "BAS33_R3_library_2_barcoded",
+          "BAS33_Dau5_R1_library_1_barcoded",
+          "BAS33_Dau5_R1_library_2_barcoded",
+          "BAS33_Dau5_R2_library_1_barcoded",
+          "BAS33_Dau5_R2_library_2_barcoded",
+          "BAS33_Dau5_R3_library_1_barcoded",
+          "BAS33_Dau5_R3_library_2_barcoded"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit concentration after barcoding and pooling",
+            "value": [
+              "51.4",
+              "51.4",
+              "51.4",
+              "51.4",
+              "51.4",
+              "51.4",
+              "48.4",
+              "48.4",
+              "48.4",
+              "48.4",
+              "48.4",
+              "48.4"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Qubit standard 1",
+            "value": "531.89",
+            "unit": ""
+          },
+          {
+            "name": "Qubit standard 2",
+            "value": "43225.78",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Library",
+            "value": [
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library",
+              "main sequencing library",
+              "backup library"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "Library_1",
+          "Library_1",
+          "Library_1",
+          "Library_1",
+          "Library_1",
+          "Library_1",
+          "Library_2",
+          "Library_2",
+          "Library_2",
+          "Library_2",
+          "Library_2",
+          "Library_2"
+        ]
+      },
+      {
+        "name": "Adapter Ligation",
+        "description": "Adapter ligation to the pooled native-barcode libraries using Oxford Nanopore Technologies Native Barcoding Kit 24 V14. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "Library_1",
+          "Library_2"
+        ],
+        "parameters": [
+          {
+            "name": "Native Barcoding Kit",
+            "value": "Native Barcoding Kit 24 V14",
+            "unit": ""
+          },
+          {
+            "name": "Kit product code",
+            "value": "SQK-NBD114.24",
+            "unit": ""
+          },
+          {
+            "name": "Qubit concentration after adapter ligation",
+            "value": [
+              "48",
+              "58.6"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Volume after adapter ligation",
+            "value": [
+              "24",
+              "24"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "DNA amount after adapter ligation",
+            "value": [
+              "1152",
+              "1406.4"
+            ],
+            "unit": "ng"
+          },
+          {
+            "name": "Qubit standard 1",
+            "value": "544.97",
+            "unit": ""
+          },
+          {
+            "name": "Qubit standard 2",
+            "value": "42140.42",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Library",
+            "value": [
+              "main sequencing library",
+              "backup library"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "Library_1_adapter_ligated",
+          "Library_2_adapter_ligated"
+        ]
+      },
+      {
+        "name": "PromethION Sequencing",
+        "description": "Sequencing of the main adapter-ligated library on a PromethION flow cell. See detailed protocol in: protocols/eLabFTW_protocol_85318_EXP001_BAS33_bacteriophage_seq.elab2arc.md",
+        "inputs": [
+          "Library_1_adapter_ligated"
+        ],
+        "parameters": [
+          {
+            "name": "Sequencing platform",
+            "value": "Oxford Nanopore Technologies PromethION",
+            "unit": ""
+          },
+          {
+            "name": "Flow cell",
+            "value": "FLO-PRO114M",
+            "unit": ""
+          },
+          {
+            "name": "Flow cell product code",
+            "value": "PBE55013",
+            "unit": ""
+          },
+          {
+            "name": "Port",
+            "value": "2H",
+            "unit": ""
+          },
+          {
+            "name": "Pores",
+            "value": "6924",
+            "unit": ""
+          },
+          {
+            "name": "Run name",
+            "value": "20250721_bacteriophagesBas33_NB_DNA_prom",
+            "unit": ""
+          },
+          {
+            "name": "Estimated bases",
+            "value": "134.82",
+            "unit": "Gb"
+          },
+          {
+            "name": "Estimated N50",
+            "value": "1.49",
+            "unit": "kb"
+          },
+          {
+            "name": "Reads",
+            "value": "113.75",
+            "unit": "M"
+          },
+          {
+            "name": "Runtime",
+            "value": "68 h 44 min",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "Library_1_PromethION_sequence_reads"
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "DNA sequencing"
+      },
+      "technologyType": {
+        "name": "Oxford Nanopore Technologies PromethION native barcoding sequencing"
+      }
+    }
+  }
+}

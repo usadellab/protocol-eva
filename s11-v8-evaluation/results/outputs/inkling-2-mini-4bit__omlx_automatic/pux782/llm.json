@@ -1,0 +1,607 @@
+{
+  "caseId": "pux782",
+  "label": "#71968 pUX782-787",
+  "model": "Inkling-2-Mini-4bit",
+  "mode": "omlx_automatic",
+  "llmData": {
+    "assayMetadata": {
+      "assayTitle": "Generation of pUX782-787",
+      "assayDescription": "Assembly of expression cassettes with different fluorophores and promoters"
+    },
+    "protocols": [
+      {
+        "name": "Golden Gate",
+        "inputs": [
+          "special level T (~ 50 ng/µl)",
+          "promoter (~ 50 ng/µl)",
+          "ORF (~ 50 ng/µl)",
+          "terminator (~ 50 ng/µl)",
+          "T4 ligation buffer 10X",
+          "T4 DNA ligase",
+          "BsaI-HF",
+          "H 2 O ( ad 20 µl)"
+        ],
+        "outputs": [
+          "special level T (~ 50 ng/µl)_Golden_Gate_1",
+          "promoter (~ 50 ng/µl)_Golden_Gate_2",
+          "ORF (~ 50 ng/µl)_Golden_Gate_3",
+          "terminator (~ 50 ng/µl)_Golden_Gate_4",
+          "T4 ligation buffer 10X_Golden_Gate_5",
+          "T4 DNA ligase_Golden_Gate_6",
+          "BsaI-HF_Golden_Gate_7",
+          "H 2 O ( ad 20 µl)_Golden_Gate_8"
+        ],
+        "parameters": [
+          {
+            "name": "T4 ligation buffer 10X",
+            "value": "2",
+            "unit": "µl"
+          },
+          {
+            "name": "T4 DNA ligase",
+            "value": "0.5",
+            "unit": "µl"
+          },
+          {
+            "name": "BsaI-HF",
+            "value": "0.5",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O",
+            "value": "13",
+            "unit": "µl"
+          },
+          {
+            "name": "Total reaction volume",
+            "value": "20",
+            "unit": "µl"
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "pUX782": "output",
+            "pUX783": "output",
+            "pUX784": "output",
+            "pUX785": "output",
+            "pUX786": "output",
+            "pUX787": "output"
+          }
+        },
+        "_materializedFrom": "T1"
+      },
+      {
+        "name": "Golden Gate PCR program",
+        "inputs": [
+          "pUX782",
+          "pUX782",
+          "pUX782",
+          "pUX782",
+          "pUX782",
+          "pUX782",
+          "pUX783",
+          "pUX783",
+          "pUX783",
+          "pUX783",
+          "pUX783",
+          "pUX783",
+          "pUX784",
+          "pUX784",
+          "pUX784",
+          "pUX784",
+          "pUX784",
+          "pUX784",
+          "pUX785",
+          "pUX785",
+          "pUX785",
+          "pUX785",
+          "pUX785",
+          "pUX785",
+          "pUX786",
+          "pUX786",
+          "pUX786",
+          "pUX786",
+          "pUX786",
+          "pUX786",
+          "pUX787",
+          "pUX787",
+          "pUX787",
+          "pUX787",
+          "pUX787",
+          "pUX787"
+        ],
+        "outputs": [
+          "pUX782_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX782_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX782_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX782_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX782_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX782_Golden_Gate_PCR_program_4_C_infinite",
+          "pUX783_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX783_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX783_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX783_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX783_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX783_Golden_Gate_PCR_program_4_C_infinite",
+          "pUX784_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX784_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX784_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX784_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX784_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX784_Golden_Gate_PCR_program_4_C_infinite",
+          "pUX785_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX785_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX785_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX785_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX785_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX785_Golden_Gate_PCR_program_4_C_infinite",
+          "pUX786_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX786_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX786_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX786_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX786_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX786_Golden_Gate_PCR_program_4_C_infinite",
+          "pUX787_Golden_Gate_PCR_program_37_C_2_min_1_min",
+          "pUX787_Golden_Gate_PCR_program_16_C_5_min_2_min",
+          "pUX787_Golden_Gate_PCR_program_37_C_30_min_5_min",
+          "pUX787_Golden_Gate_PCR_program_50_C_5_min",
+          "pUX787_Golden_Gate_PCR_program_80_C_5_min",
+          "pUX787_Golden_Gate_PCR_program_4_C_infinite"
+        ],
+        "parameters": [
+          {
+            "name": "Cycles",
+            "value": "50",
+            "unit": ""
+          }
+        ],
+        "rowDesign": {
+          "factors": [
+            {
+              "name": "Temp/time",
+              "values": [
+                "37 °C 2 min / 1 min",
+                "16 °C 5 min / 2 min",
+                "37 °C 30 min / 5 min",
+                "50 °C 5 min",
+                "80 °C 5 min",
+                "4 °C infinite"
+              ],
+              "unit": "",
+              "asParameter": false
+            }
+          ],
+          "outputSuffix": ""
+        },
+        "factors": [
+          {
+            "name": "Temp/time",
+            "value": [
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite",
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite",
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite",
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite",
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite",
+              "37 °C 2 min / 1 min",
+              "16 °C 5 min / 2 min",
+              "37 °C 30 min / 5 min",
+              "50 °C 5 min",
+              "80 °C 5 min",
+              "4 °C infinite"
+            ],
+            "unit": ""
+          }
+        ],
+        "_designMaterialized": true
+      },
+      {
+        "name": "E. coli transformation",
+        "inputs": [
+          "pUX782",
+          "pUX783",
+          "pUX784",
+          "pUX785",
+          "pUX786",
+          "pUX787"
+        ],
+        "outputs": [
+          "pUX782_transformed",
+          "pUX783_transformed",
+          "pUX784_transformed",
+          "pUX785_transformed",
+          "pUX786_transformed",
+          "pUX787_transformed"
+        ],
+        "parameters": [
+          {
+            "name": "Golden Gate reaction",
+            "value": "3",
+            "unit": "µl"
+          },
+          {
+            "name": "Temperature",
+            "value": "37",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Duration",
+            "value": "overnight",
+            "unit": "",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          }
+        ]
+      },
+      {
+        "name": "Colony PCR",
+        "inputs": [
+          "pUX782_transformed",
+          "pUX783_transformed",
+          "pUX784_transformed",
+          "pUX785_transformed",
+          "pUX786_transformed",
+          "pUX787_transformed"
+        ],
+        "outputs": [
+          "pUX782_PCR",
+          "pUX783_PCR",
+          "pUX784_PCR",
+          "pUX785_PCR",
+          "pUX786_PCR",
+          "pUX787_PCR"
+        ],
+        "parameters": [
+          {
+            "name": "Primer fw (100 µM)",
+            "value": "0.2",
+            "unit": "µl"
+          },
+          {
+            "name": "Primer rv (100 µM)",
+            "value": "0.2",
+            "unit": "µl"
+          },
+          {
+            "name": "GoTaq Green Master Mix 2X",
+            "value": "10",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O",
+            "value": "8.6",
+            "unit": "µl"
+          },
+          {
+            "name": "Cell suspension",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "Total volume",
+            "value": "20",
+            "unit": "µl"
+          },
+          {
+            "name": "Annealing temperature",
+            "value": [
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64"
+            ],
+            "unit": "°C"
+          },
+          {
+            "name": "Elongation time",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "min"
+          }
+        ]
+      },
+      {
+        "name": "Inoculation of E. coli cultures",
+        "inputs": [
+          "pUX782_PCR",
+          "pUX783_PCR",
+          "pUX784_PCR",
+          "pUX785_PCR",
+          "pUX786_PCR",
+          "pUX787_PCR"
+        ],
+        "outputs": [
+          "pUX782_culture",
+          "pUX783_culture",
+          "pUX784_culture",
+          "pUX785_culture",
+          "pUX786_culture",
+          "pUX787_culture"
+        ],
+        "parameters": [
+          {
+            "name": "Medium",
+            "value": "5",
+            "unit": "ml",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "Temperature",
+            "value": "37",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Duration",
+            "value": "overnight",
+            "unit": "",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309",
+            "termSource": "NCIT",
+            "termAccession": "NCIT:C65019"
+          }
+        ]
+      },
+      {
+        "name": "MiniPrep",
+        "inputs": [
+          "pUX782_culture",
+          "pUX783_culture",
+          "pUX784_culture",
+          "pUX785_culture",
+          "pUX786_culture",
+          "pUX787_culture"
+        ],
+        "outputs": [
+          "pUX782_DNA",
+          "pUX783_DNA",
+          "pUX784_DNA",
+          "pUX785_DNA",
+          "pUX786_DNA",
+          "pUX787_DNA"
+        ],
+        "parameters": [
+          {
+            "name": "DNA concentration",
+            "value": [
+              "410",
+              "400",
+              "400",
+              "290",
+              "410",
+              "360"
+            ],
+            "unit": "ng/µl"
+          },
+          {
+            "name": "Dilution",
+            "value": "1:6",
+            "unit": "",
+            "headerTermSource": "AFO",
+            "headerTermAccession": "AFO:process#AFP_0000785"
+          },
+          {
+            "name": "Diluted concentration",
+            "value": [
+              "68",
+              "66",
+              "66",
+              "48",
+              "68",
+              "60"
+            ],
+            "unit": "ng/µl"
+          }
+        ]
+      },
+      {
+        "name": "Sequencing (2026-02-12)",
+        "inputs": [
+          "pUX782_DNA",
+          "pUX783_DNA",
+          "pUX784_DNA",
+          "pUX785_DNA",
+          "pUX786_DNA",
+          "pUX787_DNA"
+        ],
+        "outputs": [
+          "pUX782_seq",
+          "pUX783_seq",
+          "pUX784_seq",
+          "pUX785_seq",
+          "pUX786_seq",
+          "pUX787_seq"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid amount",
+            "value": "480-1200",
+            "unit": "ng"
+          },
+          {
+            "name": "Primer",
+            "value": [
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Volume",
+            "value": "15",
+            "unit": "µl"
+          }
+        ]
+      },
+      {
+        "name": "Sequencing (2026-02-16)",
+        "inputs": [
+          "pUX783_DNA",
+          "pUX784_DNA",
+          "pUX785_DNA",
+          "pUX786_DNA",
+          "pUX787_DNA"
+        ],
+        "outputs": [
+          "pUX783_seq2",
+          "pUX784_seq2",
+          "pUX785_seq2",
+          "pUX786_seq2",
+          "pUX787_seq2"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid amount",
+            "value": "480-1200",
+            "unit": "ng"
+          },
+          {
+            "name": "Primer",
+            "value": [
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Volume",
+            "value": "15",
+            "unit": "µl"
+          }
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "name": "pUX782",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX783",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX784",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX785",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX786",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "pUX787",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      }
+    ]
+  }
+}

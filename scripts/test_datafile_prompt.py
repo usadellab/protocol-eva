@@ -4,9 +4,12 @@
 import requests
 import json
 import time
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
 
 # Read protocol
-protocol_text = open('/Users/xr/git/protocolrender/microbe_protocols/protocol-eva/datasets/test_set_1/Bacterial_Cultivation/121743.txt').read()
+protocol_text = (REPO_ROOT / 'datasets' / 'test_set_1' / 'Bacterial_Cultivation' / '121743.txt').read_text()
 
 # Updated prompt with datafile rule (using string concatenation to avoid f-string issues)
 prompt = '''You are a scientific data extraction assistant. Analyze this experimental protocol and extract structured information.

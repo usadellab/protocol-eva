@@ -31,12 +31,41 @@ protocol-eva/
 ├── docs/                        # Documentation
 │   └── CLAUDE.md                # Full project documentation
 │
-└── s11-manual-annotation/   # Benchmark against manual annotations (Supplement S11), see below
+├── s11-manual-annotation/       # October 2026 Prompt v6 baseline against curator annotations
+│
+└── s11-v8-evaluation/           # December 2026 Prompt v8, Automatic/Fast/Thorough modes, local oMLX, & #70 stress test
 ```
 
 ## s11-manual-annotation
+Five eLabFTW entries converted to ISA assay tables by LLMs with Prompt v6 and scored (record precision, recall, F1) against manual annotations (snapshot 2026-10-08). See [`s11-manual-annotation/README.md`](s11-manual-annotation/README.md).
 
-Five eLabFTW entries converted to ISA assay tables by LLMs and scored (record precision, recall, F1) against manual annotations. Material of Supplement S11 of the elab2arc publication: the scores of prompt version 6 on 10 model rows, the per-run scores, the other prompt versions, evidence-quote and figure experiments, and the code. See `s11-manual-annotation/README.md`.
+## s11-v8-evaluation (Latest Prompt v8†, Modes & #70 Stress Test)
+December 2026 evaluation covering:
+- **Prompt v8† (`eab1193` / `7685766`)** across **Fast** (1-shot), **Automatic** (`hybrid_fast` 2-step default), **Thorough** (multi-turn tool loop), and private on-device **oMLX** (`Inkling-2-Mini-4bit`, `0` bytes uploaded).
+- **Five curated eLabFTW notebooks (`239` strict cells):** `Claude-Opus-5-5` Fast `v8†` `0.940` (`0.648` Col F1), `Gemini-4-Neon` Fast `v8†` `0.927`, `MiniMax-M4` Fast `v8†` `0.892`, `MiniMax-M3.1-Flash` Automatic `v8†` `0.880` (`48.5 s`, `$0.0085`/entry) vs. Fast `v8†` `0.768`, and `Inkling-2-Mini-4bit` local oMLX `0.806` (`95.1%` precision). All `v8†` runs achieve `0` ontology leaks.
+- **~6-month stress test (`#70`, `27` A4 pages across `40` distinct dates / `44` headings, `186` strict cells):** `Claude-Opus-5-5` Thorough `0.711` (`95.7%` recall), `MiniMax-M3.1-Flash` Automatic `0.705` (`77.1 s`, `$0.022`) and Fast `0.672` (`$0.019`), `Gemini-4-Neon` Thorough `0.636` (`98.9%` recall), `MiniMax-M3.1-Flash` Thorough `0.626`. (`†` denotes `n = 1` single evaluation run per model × entry; `n = 3` repeatability is reported separately in `s11-manual-annotation/`.)
+- **Offline verification (Python 3.12+):** `cd s11-v8-evaluation && python3.13 scripts/verify_tables.py && python3.13 scripts/audit_sanitization.py`.
+- See [`s11-v8-evaluation/README.md`](s11-v8-evaluation/README.md).
+
+![Figure 1: Model progression, scaling across notebook complexity, 5-level FAIR content gain, and speed–cost–accuracy Pareto frontier](s11-v8-evaluation/figures/Fig1_main_overview.png)
+*Figure 1 (`v8†` / `oMLX†` `n = 1`; `v6*` `n = 3` Record F1): End-to-end extraction scaling, FAIR content gain, and runtime–cost frontier ([PDF](s11-v8-evaluation/figures/Fig1_main_overview.pdf) · [SVG](s11-v8-evaluation/figures/Fig1_main_overview.svg) · [full captions](s11-v8-evaluation/figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+
+<details>
+<summary>Additional publication figures (Figures 2–4: per-notebook matrix &amp; #70 stress, FAIR pillar audit, reproducibility &amp; P–R shift)</summary>
+
+![Figure 2: Per-notebook strict cell F1 matrix and #70 multi-month stress decomposition](s11-v8-evaluation/figures/Fig2_extraction_matrix_stress70.png)
+*Figure 2: Per-notebook Strict `(Value, Unit)` Cell F1 and `#70` multi-month stress decomposition ([PDF](s11-v8-evaluation/figures/Fig2_extraction_matrix_stress70.pdf) · [SVG](s11-v8-evaluation/figures/Fig2_extraction_matrix_stress70.svg)).*
+
+![Figure 3: Symmetric 5-level RDA FAIR maturity across pillars and hosting layers](s11-v8-evaluation/figures/Fig3_fair_maturity_audit.png)
+*Figure 3: Symmetric 5-level RDA FAIR Data Maturity across pillars (`17` built raw/deterministic, `13` paired LLM, `20`-ARC corpus) and hosting layers ([PDF](s11-v8-evaluation/figures/Fig3_fair_maturity_audit.pdf) · [SVG](s11-v8-evaluation/figures/Fig3_fair_maturity_audit.svg)).*
+
+![Figure 4: v6 run-to-run reproducibility and precision–recall shift to #70 stress](s11-v8-evaluation/figures/Fig4_reliability_pr_frontier.png)
+*Figure 4: Prompt `v6` run-to-run repeatability (`n = 3`, median `SD = ±0.03`) and Strict Cell Precision–Recall shift from 5-ELN means to `#70` ([PDF](s11-v8-evaluation/figures/Fig4_reliability_pr_frontier.pdf) · [SVG](s11-v8-evaluation/figures/Fig4_reliability_pr_frontier.svg)).*
+
+</details>
+
+## FAIR Self-Assessment (Part A)
+The software-coupled 20-ARC (115 assays, 33 ISA-JSON packages, `isatools` + ARC 2.0 validation, 5-level RDA FAIR scoring) evaluation lives in [`nfdi4plants/elab2arc/fair_evaluation`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation), where unit tests enforce 33/33 parity with the browser evaluator.
 
 ## Quick Start
 

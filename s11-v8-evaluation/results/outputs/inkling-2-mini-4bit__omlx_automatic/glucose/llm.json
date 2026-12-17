@@ -1,0 +1,285 @@
+{
+  "caseId": "glucose",
+  "label": "#70 Glucose/CCCP",
+  "model": "Inkling-2-Mini-4bit",
+  "mode": "omlx_automatic",
+  "llmData": {
+    "protocols": [
+      {
+        "name": "Culture and OD adjustment",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue",
+          "2026-01-01_LSSmApple_7mu",
+          "2026-01-01_GA_pAZ275"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and_",
+          "2026-01-01_LSSmApple_7mu_culture_and_",
+          "2026-01-01_GA_pAZ275_culture_and_"
+        ],
+        "parameters": [
+          {
+            "name": "Temperature",
+            "value": "37",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Shaking",
+            "value": "200",
+            "unit": "rpm",
+            "headerTermSource": "AFO",
+            "headerTermAccession": "AFO:process#AFP_0003802"
+          },
+          {
+            "name": "Target OD600",
+            "value": "4",
+            "unit": ""
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Infors incubation",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and_",
+          "2026-01-01_LSSmApple_7mu_culture_and_",
+          "2026-01-01_GA_pAZ275_culture_and_"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub"
+        ],
+        "parameters": [
+          {
+            "name": "Temperature",
+            "value": "10",
+            "unit": "°C",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000146"
+          },
+          {
+            "name": "Duration",
+            "value": "15",
+            "unit": "h",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          },
+          {
+            "name": "Shaking",
+            "value": "0",
+            "unit": "rpm",
+            "headerTermSource": "AFO",
+            "headerTermAccession": "AFO:process#AFP_0003802"
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Washing",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing"
+        ],
+        "parameters": [
+          {
+            "name": "Centrifugation",
+            "value": "4000",
+            "unit": "rpm",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0302886"
+          },
+          {
+            "name": "Duration",
+            "value": "5",
+            "unit": "min",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          },
+          {
+            "name": "Resuspension volume",
+            "value": "1",
+            "unit": "mL"
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Plate setup",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing_s4",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3_s4",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing_s4"
+        ],
+        "parameters": [
+          {
+            "name": "Cell suspension per well",
+            "value": "180",
+            "unit": "µL"
+          },
+          {
+            "name": "Outer well volume",
+            "value": "200",
+            "unit": "µL"
+          },
+          {
+            "name": "Target OD600",
+            "value": "0.1",
+            "unit": ""
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "Glucose treatment",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing_s4",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3_s4",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing_s4"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing_s4_s5",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3_s4_s5",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing_s4_s5"
+        ],
+        "parameters": [
+          {
+            "name": "Final concentration",
+            "value": "0.63",
+            "unit": "mM"
+          },
+          {
+            "name": "Volume added",
+            "value": "20",
+            "unit": "µL"
+          },
+          {
+            "name": "Stock concentration",
+            "value": "250",
+            "unit": "mM"
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      },
+      {
+        "name": "CCCP treatment",
+        "inputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing_s4_s5",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3_s4_s5",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing_s4_s5"
+        ],
+        "outputs": [
+          "2026-01-01_WT_XL1-Blue_culture_and__infors_incub_washing_s4_s5_s6",
+          "2026-01-01_LSSmApple_7mu_culture_and__infors_incub_s3_s4_s5_s6",
+          "2026-01-01_GA_pAZ275_culture_and__infors_incub_washing_s4_s5_s6"
+        ],
+        "parameters": [
+          {
+            "name": "CCCP stock",
+            "value": "100",
+            "unit": "mM"
+          },
+          {
+            "name": "Final concentrations",
+            "value": "62.5; 15.625; 3.9; 0.97; 0",
+            "unit": "µM"
+          },
+          {
+            "name": "Volume added",
+            "value": "5",
+            "unit": "µL"
+          },
+          {
+            "name": "Duration",
+            "value": "3",
+            "unit": "h",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0001309"
+          }
+        ],
+        "_synthesizedInputs": true,
+        "_synthesizedOutputs": true
+      }
+    ],
+    "samples": [
+      {
+        "name": "2026-01-01_WT_XL1-Blue",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "XL1-Blue",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-01_LSSmApple_7mu",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pRSETb_MATP_QUE 7mu LSSmApple",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      },
+      {
+        "name": "2026-01-01_GA_pAZ275",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pAZ275pRETb MATP QNA GA",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ]
+      }
+    ]
+  }
+}

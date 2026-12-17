@@ -1,0 +1,601 @@
+{
+  "caseId": "phage",
+  "label": "#85318 Phage Seq.",
+  "model": "Inkling-2-Mini-4bit",
+  "mode": "omlx_automatic",
+  "llmData": {
+    "assayMetadata": {
+      "title": "Bacteriophage BAS33 sequencing",
+      "description": "Native barcoding and sequencing of bacteriophage BAS33 with E. coli host; untreated controls and daunorubicin-treated replicates."
+    },
+    "protocols": [
+      {
+        "name": "QC of provided DNA",
+        "inputs": [
+          "sample",
+          "B_R1",
+          "B_R2",
+          "B_R3",
+          "BD_R1",
+          "BD_R2",
+          "BD_R3"
+        ],
+        "outputs": [
+          "sample_QC_of_provided_DNA_1",
+          "B_R1_QC_of_provided_DNA_2",
+          "B_R2_QC_of_provided_DNA_3",
+          "B_R3_QC_of_provided_DNA_4",
+          "BD_R1_QC_of_provided_DNA_5",
+          "BD_R2_QC_of_provided_DNA_6",
+          "BD_R3_QC_of_provided_DNA_7"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "581.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "49578.98",
+            "unit": ""
+          },
+          {
+            "name": "Agarose gel concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Sample volume loaded",
+            "value": "1",
+            "unit": "µl",
+            "headerTermSource": "PRIDE",
+            "headerTermAccession": "PRIDE:0000104"
+          },
+          {
+            "name": "Gel dye",
+            "value": "GelRed",
+            "unit": ""
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "sample": "input",
+            "ng/µl": "param:Nanodrop ng/µl",
+            "A260/A280": "param:A260/A280",
+            "A260/A230": "param:A260/A230",
+            "1.) ng/µl": "param:Qubit 1 ng/µl",
+            "2.) ng/µl": "param:Qubit 2 ng/µl",
+            "average ng/µl": "param:Qubit average ng/µl"
+          }
+        },
+        "_materializedFrom": "T1",
+        "factors": []
+      },
+      {
+        "name": "Sample preparation",
+        "inputs": [
+          "BD_R1 1",
+          "BD_R1 2",
+          "BD_R2 1",
+          "BD_R2 2",
+          "BD_R3 1",
+          "BD_R3 2",
+          "B_R1 1",
+          "B_R1 2",
+          "B_R2 1",
+          "B_R2 2",
+          "B_R3 1",
+          "B_R3 2"
+        ],
+        "outputs": [
+          "BD_R1 1",
+          "BD_R1 2",
+          "BD_R2 1",
+          "BD_R2 2",
+          "BD_R3 1",
+          "BD_R3 2",
+          "B_R1 1",
+          "B_R1 2",
+          "B_R2 1",
+          "B_R2 2",
+          "B_R3 1",
+          "B_R3 2"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "514.84",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "49774.29",
+            "unit": ""
+          },
+          {
+            "name": "DNA input",
+            "value": "400",
+            "unit": "ng"
+          },
+          {
+            "name": "Concentration",
+            "value": [
+              "45.0",
+              "46.8",
+              "45.0",
+              "50.4",
+              "43.0",
+              "59.8",
+              "48.0",
+              "49.0",
+              "41.6",
+              "49.2",
+              "44.2",
+              "43.8"
+            ],
+            "unit": "ng/µl",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C41185"
+          },
+          {
+            "name": "Volume",
+            "value": [
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11",
+              "11"
+            ],
+            "unit": "µl",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000918"
+          },
+          {
+            "name": "DNA amount",
+            "value": [
+              "495",
+              "514.8",
+              "495",
+              "554.4",
+              "473",
+              "657.8",
+              "528",
+              "539",
+              "457.6",
+              "541.2",
+              "486.2",
+              "481.8"
+            ],
+            "unit": "ng"
+          }
+        ],
+        "rowSource": {
+          "table": "T2",
+          "columnMap": {
+            "sample": "output",
+            "ng/µl": "param:Concentration",
+            "volume in µl": "param:Volume",
+            "ng DNA": "param:DNA amount"
+          }
+        },
+        "_materializedFrom": "T2"
+      },
+      {
+        "name": "Native FFPE repair and A-tailing",
+        "inputs": [
+          "BD_R1 1",
+          "BD_R1 2",
+          "BD_R2 1",
+          "BD_R2 2",
+          "BD_R3 1",
+          "BD_R3 2",
+          "B_R1 1",
+          "B_R1 2",
+          "B_R2 1",
+          "B_R2 2",
+          "B_R3 1",
+          "B_R3 2"
+        ],
+        "outputs": [
+          "BD_R1 1_at",
+          "BD_R1 2_at",
+          "BD_R2 1_at",
+          "BD_R2 2_at",
+          "BD_R3 1_at",
+          "BD_R3 2_at",
+          "B_R1 1_at",
+          "B_R1 2_at",
+          "B_R2 1_at",
+          "B_R2 2_at",
+          "B_R3 1_at",
+          "B_R3 2_at"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "544.58",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "47818.55",
+            "unit": ""
+          },
+          {
+            "name": "Concentration",
+            "value": [
+              "33.4",
+              "52.8",
+              "39.8",
+              "56.2",
+              "32.4",
+              "30.8",
+              "32.6",
+              "32.4",
+              "33.6",
+              "35.8",
+              "36.8",
+              "31.4"
+            ],
+            "unit": "ng/µl",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C41185"
+          }
+        ],
+        "rowSource": {
+          "table": "T3",
+          "columnMap": {
+            "sample": "input",
+            "ng/µl": "param:Concentration"
+          }
+        },
+        "_materializedFrom": "T3"
+      },
+      {
+        "name": "Native barcoding",
+        "inputs": [
+          "Library 1",
+          "Library 2"
+        ],
+        "outputs": [
+          "Library 1",
+          "Library 2"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "531.89",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "43225.78",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode BD_R1",
+            "value": "NB19",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode BD_R2",
+            "value": "NB20",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode BD_R3",
+            "value": "NB21",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode B_R1",
+            "value": "NB22",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode B_R2",
+            "value": "NB23",
+            "unit": ""
+          },
+          {
+            "name": "Native barcode B_R3",
+            "value": "NB24",
+            "unit": ""
+          },
+          {
+            "name": "Concentration",
+            "value": [
+              "51.4",
+              "48.4"
+            ],
+            "unit": "ng/µl",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C41185"
+          }
+        ],
+        "rowSource": {
+          "table": "T4",
+          "columnMap": {
+            "sample": "output",
+            "ng/µl": "param:Concentration"
+          }
+        },
+        "_materializedFrom": "T4"
+      },
+      {
+        "name": "Adapter Ligation",
+        "inputs": [
+          "Library 1",
+          "Library 2"
+        ],
+        "outputs": [
+          "Library 1_lig",
+          "Library 2_lig"
+        ],
+        "parameters": [
+          {
+            "name": "Qubit STD1",
+            "value": "544.97",
+            "unit": ""
+          },
+          {
+            "name": "Qubit STD2",
+            "value": "42140.42",
+            "unit": ""
+          },
+          {
+            "name": "Concentration",
+            "value": [
+              "48",
+              "58.6"
+            ],
+            "unit": "ng/µl",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C41185"
+          },
+          {
+            "name": "Volume",
+            "value": [
+              "24",
+              "24"
+            ],
+            "unit": "µl",
+            "headerTermSource": "PATO",
+            "headerTermAccession": "PATO:0000918"
+          },
+          {
+            "name": "DNA amount",
+            "value": [
+              "1,152",
+              "1,406.4"
+            ],
+            "unit": "ng"
+          }
+        ],
+        "rowSource": {
+          "table": "T5",
+          "columnMap": {
+            "sample": "input",
+            "ng/µl": "param:Concentration",
+            "volume in µl": "param:Volume",
+            "ng DNA": "param:DNA amount"
+          }
+        },
+        "_materializedFrom": "T5"
+      },
+      {
+        "name": "Sequencing",
+        "inputs": [
+          "Library 1_lig"
+        ],
+        "outputs": [
+          "Sequencing_results"
+        ],
+        "parameters": [
+          {
+            "name": "Cell",
+            "value": "PBE55013",
+            "unit": ""
+          },
+          {
+            "name": "Port",
+            "value": "2H",
+            "unit": ""
+          },
+          {
+            "name": "Pores",
+            "value": "6924",
+            "unit": ""
+          },
+          {
+            "name": "Est. bases",
+            "value": "134.82",
+            "unit": "Gb"
+          },
+          {
+            "name": "Est. N50",
+            "value": "1.49",
+            "unit": "kbp"
+          },
+          {
+            "name": "Reads",
+            "value": "113.75",
+            "unit": "M"
+          },
+          {
+            "name": "Runtime",
+            "value": "68 hrs 44 mins",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "name": "BAS33_R1",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R2",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_R3",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R1",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R2",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ]
+      },
+      {
+        "name": "BAS33_Dau5_R3",
+        "organism": "E. coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "bacteriophage BAS33",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Treatment",
+            "value": "daunorubicin",
+            "termSource": "CHEBI",
+            "termAccession": "CHEBI:41977",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000727"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,647 @@
+{
+  "caseId": "sdy1",
+  "label": "#51585 SDY1 Pheno.",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "agent_dec10",
+  "llmData": {
+    "assayMetadata": {
+      "assayType": "growth inhibition spot assay",
+      "technology": "serial dilution spot assay",
+      "organism": "NCBITaxon:4932",
+      "description": "Phenotypic SSD1 spot assay of Saccharomyces cerevisiae strains AB33, UMa2700 (Pssd1-SSD1-GFP) and UMa2950 (Pcrg1-SSD1-GFP) with cell wall inhibitors (congo red, micafungin, nikkomycin Z, calcofluor white) and SDS."
+    },
+    "samples": [
+      {
+        "name": "AB33_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "AB33",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "AB33_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "AB33",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "UMa2700_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2700",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pssd1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "UMa2700_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2700",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pssd1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "UMa2950_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2950",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pcrg1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "UMa2950_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2950",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pcrg1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_AB33_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "AB33",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_AB33_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "AB33",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_UMa2700_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2700",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pssd1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_UMa2700_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2700",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pssd1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_UMa2950_CM-glucose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2950",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pcrg1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-glucose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      },
+      {
+        "name": "29.01.25_UMa2950_CM-arabinose",
+        "organism": "Saccharomyces cerevisiae",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Saccharomyces cerevisiae",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:4932",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "Strain",
+            "value": "UMa2950",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Genotype",
+            "value": "Pcrg1-SSD1-GFP",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0000513"
+          },
+          {
+            "category": "Growth medium",
+            "value": "CM-arabinose",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C85504"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Overnight culture and serial dilution",
+        "inputs": [
+          "AB33_CM-glucose",
+          "AB33_CM-arabinose",
+          "UMa2700_CM-glucose",
+          "UMa2700_CM-arabinose",
+          "UMa2950_CM-glucose",
+          "UMa2950_CM-arabinose",
+          "29.01.25_AB33_CM-glucose",
+          "29.01.25_AB33_CM-arabinose",
+          "29.01.25_UMa2700_CM-glucose",
+          "29.01.25_UMa2700_CM-arabinose",
+          "29.01.25_UMa2950_CM-glucose",
+          "29.01.25_UMa2950_CM-arabinose"
+        ],
+        "outputs": [
+          "AB33_CM-glucose_dil",
+          "AB33_CM-arabinose_dil",
+          "UMa2700_CM-glucose_dil",
+          "UMa2700_CM-arabinose_dil",
+          "UMa2950_CM-glucose_dil",
+          "UMa2950_CM-arabinose_dil",
+          "29.01.25_AB33_CM-glucose_dil",
+          "29.01.25_AB33_CM-arabinose_dil",
+          "29.01.25_UMa2700_CM-glucose_dil",
+          "29.01.25_UMa2700_CM-arabinose_dil",
+          "29.01.25_UMa2950_CM-glucose_dil",
+          "29.01.25_UMa2950_CM-arabinose_dil"
+        ],
+        "parameters": [
+          {
+            "name": "OD600 set to",
+            "value": 1,
+            "unit": {}
+          },
+          {
+            "name": "Serial dilution factor",
+            "value": "1:10",
+            "unit": {}
+          },
+          {
+            "name": "Dilution medium",
+            "value": "water",
+            "unit": {}
+          },
+          {
+            "name": "Dilution plate format",
+            "value": "96 microtiter well plate",
+            "unit": {}
+          }
+        ]
+      },
+      {
+        "name": "Inhibitor spot assay (first run)",
+        "inputs": [
+          "congo red",
+          "micafungin",
+          "micafungin",
+          "SDS",
+          "SDS",
+          "Nikkomycin Z",
+          "CFW"
+        ],
+        "outputs": [
+          "congo red_Inhibitor_spot_ass_1",
+          "micafungin_Inhibitor_spot_ass_2",
+          "micafungin_Inhibitor_spot_ass_3",
+          "SDS_Inhibitor_spot_ass_4",
+          "SDS_Inhibitor_spot_ass_5",
+          "Nikkomycin Z_Inhibitor_spot_ass_6",
+          "CFW_Inhibitor_spot_ass_7"
+        ],
+        "parameters": [
+          {
+            "name": "Spotted volume",
+            "value": 5,
+            "unit": "µL"
+          },
+          {
+            "name": "Growth time",
+            "value": 48,
+            "unit": "h",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:0000100"
+          },
+          {
+            "name": "Spotting medium",
+            "value": "CM-glucose medium",
+            "unit": {}
+          },
+          {
+            "name": "Stock concentration",
+            "value": [
+              "15 mg/mL",
+              "5 mg/mL",
+              "5 mg/mL",
+              "10%",
+              "10%",
+              "0.5 mg/mL",
+              "2 mg/mL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Final concentration",
+            "value": [
+              "150 ug",
+              "200 nM",
+              "500 nM",
+              "0.1%",
+              "0.05%",
+              "5 uM",
+              "20 uM"
+            ],
+            "unit": ""
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "inhibitor": "factor:Inhibitor",
+            "stock conc": "param:Stock concentration",
+            "final conc": "param:Final concentration",
+            "target": "factor:Target"
+          }
+        },
+        "factors": [
+          {
+            "name": "Inhibitor",
+            "value": [
+              "congo red",
+              "micafungin",
+              "micafungin",
+              "SDS",
+              "SDS",
+              "Nikkomycin Z",
+              "CFW"
+            ],
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35222"
+          },
+          {
+            "name": "Target",
+            "value": [
+              "glucan",
+              "glucan",
+              "glucan",
+              "membrane",
+              "membrane",
+              "chitin",
+              "chitin"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25702"
+          }
+        ],
+        "_materializedFrom": "T1"
+      },
+      {
+        "name": "Repeat inhibitor spot assay (29.01.25)",
+        "inputs": [
+          "congo red",
+          "micafungin",
+          "micafungin",
+          "SDS",
+          "SDS",
+          "Nikkomycin Z",
+          "CFW"
+        ],
+        "outputs": [
+          "congo red_Repeat_inhibitor_s_1",
+          "micafungin_Repeat_inhibitor_s_2",
+          "micafungin_Repeat_inhibitor_s_3",
+          "SDS_Repeat_inhibitor_s_4",
+          "SDS_Repeat_inhibitor_s_5",
+          "Nikkomycin Z_Repeat_inhibitor_s_6",
+          "CFW_Repeat_inhibitor_s_7"
+        ],
+        "parameters": [
+          {
+            "name": "Spotted volume",
+            "value": 5,
+            "unit": "µL"
+          },
+          {
+            "name": "Growth time",
+            "value": 48,
+            "unit": "h",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:0000100"
+          },
+          {
+            "name": "Spotting medium",
+            "value": "CM-glucose medium",
+            "unit": {}
+          },
+          {
+            "name": "Stock concentration",
+            "value": [
+              "15 mg/mL",
+              "5 mg/mL",
+              "5 mg/mL",
+              "10%",
+              "10%",
+              "0.5 mg/mL",
+              "2 mg/mL"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Final concentration",
+            "value": [
+              "150 ug",
+              "200 nM",
+              "500 nM",
+              "0.1%",
+              "0.05%",
+              "5 uM",
+              "20 uM"
+            ],
+            "unit": ""
+          }
+        ],
+        "rowSource": {
+          "table": "T1",
+          "columnMap": {
+            "inhibitor": "factor:Inhibitor",
+            "stock conc": "param:Stock concentration",
+            "final conc": "param:Final concentration",
+            "target": "factor:Target"
+          }
+        },
+        "factors": [
+          {
+            "name": "Inhibitor",
+            "value": [
+              "congo red",
+              "micafungin",
+              "micafungin",
+              "SDS",
+              "SDS",
+              "Nikkomycin Z",
+              "CFW"
+            ],
+            "unit": "",
+            "headerTermSource": "CHEBI",
+            "headerTermAccession": "CHEBI:35222"
+          },
+          {
+            "name": "Target",
+            "value": [
+              "glucan",
+              "glucan",
+              "glucan",
+              "membrane",
+              "membrane",
+              "chitin",
+              "chitin"
+            ],
+            "unit": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C25702"
+          }
+        ],
+        "_materializedFrom": "T1"
+      }
+    ]
+  }
+}

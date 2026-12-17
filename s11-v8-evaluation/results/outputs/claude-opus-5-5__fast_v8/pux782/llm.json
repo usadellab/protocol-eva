@@ -1,0 +1,1201 @@
+{
+  "caseId": "pux782",
+  "label": "#71968 pUX782-787",
+  "model": "Claude-Opus-5-5",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "2026-02-10_pUX782",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX715",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX537",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX358",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX783",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX361",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX444",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX358",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX784",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX361",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX312",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX358",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX785",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX361",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX333",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX358",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX786",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX361",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX312",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX669",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX787",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "special level T",
+            "value": "pUX361",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "promoter",
+            "value": "pUX312",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "category": "ORF",
+            "value": "pUX698",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "category": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Golden Gate assembly",
+        "description": "Golden Gate assembly (BsaI-HF + T4 DNA ligase) of expression cassettes with different fluorophores and promoters, performed 2026-02-10. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782",
+          "2026-02-10_pUX783",
+          "2026-02-10_pUX784",
+          "2026-02-10_pUX785",
+          "2026-02-10_pUX786",
+          "2026-02-10_pUX787"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "special level T",
+            "value": [
+              "pUX715",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "promoter",
+            "value": [
+              "pUX537",
+              "pUX444",
+              "pUX312",
+              "pUX333",
+              "pUX312",
+              "pUX312"
+            ],
+            "unit": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "name": "ORF",
+            "value": [
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX669",
+              "pUX698"
+            ],
+            "unit": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          },
+          {
+            "name": "terminator",
+            "value": "pUX313",
+            "unit": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000141"
+          },
+          {
+            "name": "Part plasmid concentration",
+            "value": "~ 50",
+            "unit": "ng/µl"
+          },
+          {
+            "name": "Volume per part plasmid",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "T4 ligation buffer 10X volume",
+            "value": "2",
+            "unit": "µl"
+          },
+          {
+            "name": "T4 DNA ligase volume",
+            "value": "0.5",
+            "unit": "µl"
+          },
+          {
+            "name": "BsaI-HF volume",
+            "value": "0.5",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O volume",
+            "value": "13",
+            "unit": "µl"
+          },
+          {
+            "name": "Total reaction volume",
+            "value": "20",
+            "unit": "µl"
+          },
+          {
+            "name": "Program total duration",
+            "value": "~6 h / ~3 h",
+            "unit": ""
+          },
+          {
+            "name": "Cycle step 1 temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Cycle step 1 duration",
+            "value": "2 min / 1 min",
+            "unit": ""
+          },
+          {
+            "name": "Cycle step 2 temperature",
+            "value": "16",
+            "unit": "°C"
+          },
+          {
+            "name": "Cycle step 2 duration",
+            "value": "5 min / 2 min",
+            "unit": ""
+          },
+          {
+            "name": "Number of cycles",
+            "value": "50",
+            "unit": ""
+          },
+          {
+            "name": "Final digestion temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Final digestion duration",
+            "value": "30 min / 5 min",
+            "unit": ""
+          },
+          {
+            "name": "50 °C step duration",
+            "value": "5",
+            "unit": "min"
+          },
+          {
+            "name": "80 °C step duration",
+            "value": "5",
+            "unit": "min"
+          },
+          {
+            "name": "Hold temperature",
+            "value": "4",
+            "unit": "°C"
+          },
+          {
+            "name": "Hold duration",
+            "value": "infinite",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "special level T",
+            "value": [
+              "pUX715",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "promoter",
+            "value": [
+              "pUX537",
+              "pUX444",
+              "pUX312",
+              "pUX333",
+              "pUX312",
+              "pUX312"
+            ],
+            "unit": "",
+            "headerTermSource": "SO",
+            "headerTermAccession": "SO:0000167"
+          },
+          {
+            "name": "ORF",
+            "value": [
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX669",
+              "pUX698"
+            ],
+            "unit": "",
+            "headerTermSource": "SNOMED",
+            "headerTermAccession": "SNOMED:74050005"
+          }
+        ],
+        "outputs": [
+          "2026-02-10_pUX782_GG",
+          "2026-02-10_pUX783_GG",
+          "2026-02-10_pUX784_GG",
+          "2026-02-10_pUX785_GG",
+          "2026-02-10_pUX786_GG",
+          "2026-02-10_pUX787_GG"
+        ]
+      },
+      {
+        "name": "E. coli transformation",
+        "description": "Transformation of E. coli with 3 µl Golden Gate reaction, plating on YT + ampicillin + X-Gal, incubation at 37 °C overnight (2026-02-10). See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_GG",
+          "2026-02-10_pUX783_GG",
+          "2026-02-10_pUX784_GG",
+          "2026-02-10_pUX785_GG",
+          "2026-02-10_pUX786_GG",
+          "2026-02-10_pUX787_GG"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Host organism",
+            "value": "E. coli",
+            "unit": ""
+          },
+          {
+            "name": "Golden Gate reaction volume",
+            "value": "3",
+            "unit": "µl"
+          },
+          {
+            "name": "Selection plate",
+            "value": "YT + ampicillin + X-Gal",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation duration",
+            "value": "overnight",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_trafo",
+          "2026-02-10_pUX783_trafo",
+          "2026-02-10_pUX784_trafo",
+          "2026-02-10_pUX785_trafo",
+          "2026-02-10_pUX786_trafo",
+          "2026-02-10_pUX787_trafo"
+        ]
+      },
+      {
+        "name": "Colony picking and resuspension",
+        "description": "Cell material of single white colonies (pink-white screening), 2 clones per plasmid, resuspended in 10 µl H2O; after removing 1 µl for colony PCR, 30 µl dYT medium added and suspension stored at 4 °C (2026-02-11). See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_trafo",
+          "2026-02-10_pUX782_trafo",
+          "2026-02-10_pUX783_trafo",
+          "2026-02-10_pUX783_trafo",
+          "2026-02-10_pUX784_trafo",
+          "2026-02-10_pUX784_trafo",
+          "2026-02-10_pUX785_trafo",
+          "2026-02-10_pUX785_trafo",
+          "2026-02-10_pUX786_trafo",
+          "2026-02-10_pUX786_trafo",
+          "2026-02-10_pUX787_trafo",
+          "2026-02-10_pUX787_trafo"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Colony phenotype",
+            "value": "white",
+            "unit": ""
+          },
+          {
+            "name": "Screening",
+            "value": "pink-white screening",
+            "unit": ""
+          },
+          {
+            "name": "Clones per plasmid",
+            "value": "2",
+            "unit": ""
+          },
+          {
+            "name": "Clone number",
+            "value": [
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Resuspension volume H2O",
+            "value": "10",
+            "unit": "µl"
+          },
+          {
+            "name": "dYT medium added",
+            "value": "30",
+            "unit": "µl"
+          },
+          {
+            "name": "Storage temperature",
+            "value": "4",
+            "unit": "°C"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1",
+          "2026-02-10_pUX782_#2",
+          "2026-02-10_pUX783_#1",
+          "2026-02-10_pUX783_#2",
+          "2026-02-10_pUX784_#1",
+          "2026-02-10_pUX784_#2",
+          "2026-02-10_pUX785_#1",
+          "2026-02-10_pUX785_#2",
+          "2026-02-10_pUX786_#1",
+          "2026-02-10_pUX786_#2",
+          "2026-02-10_pUX787_#1",
+          "2026-02-10_pUX787_#2"
+        ]
+      },
+      {
+        "name": "Colony PCR",
+        "description": "Colony PCR with GoTaq Green Master Mix on 1 µl cell suspension per clone (19 µl MM + 1 µl cell suspension), 2 clones per plasmid (2026-02-11). pUX782 elongation/annealing listed as '[2 min] 3 min' and '[66°C] 64°C'; bracketed values superseded. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_#1",
+          "2026-02-10_pUX782_#2",
+          "2026-02-10_pUX783_#1",
+          "2026-02-10_pUX783_#2",
+          "2026-02-10_pUX784_#1",
+          "2026-02-10_pUX784_#2",
+          "2026-02-10_pUX785_#1",
+          "2026-02-10_pUX785_#2",
+          "2026-02-10_pUX786_#1",
+          "2026-02-10_pUX786_#2",
+          "2026-02-10_pUX787_#1",
+          "2026-02-10_pUX787_#2"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Primer fw",
+            "value": "oXA333",
+            "unit": ""
+          },
+          {
+            "name": "Primer rv",
+            "value": [
+              "oXA039",
+              "oXA039",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Expected product size",
+            "value": [
+              "1959",
+              "1959",
+              "2478",
+              "2478",
+              "2278",
+              "2278",
+              "2178",
+              "2178",
+              "2281",
+              "2281",
+              "2287",
+              "2287"
+            ],
+            "unit": "bp"
+          },
+          {
+            "name": "Primer fw (100 µM) volume",
+            "value": "0.2",
+            "unit": "µl"
+          },
+          {
+            "name": "Primer rv (100 µM) volume",
+            "value": "0.2",
+            "unit": "µl"
+          },
+          {
+            "name": "GoTaq® Green Master Mix 2X volume",
+            "value": "10",
+            "unit": "µl"
+          },
+          {
+            "name": "H2O volume",
+            "value": "8.6",
+            "unit": "µl"
+          },
+          {
+            "name": "Cell suspension volume",
+            "value": "1",
+            "unit": "µl"
+          },
+          {
+            "name": "Total reaction volume",
+            "value": "20",
+            "unit": "µl"
+          },
+          {
+            "name": "Preheating lid temperature",
+            "value": "95",
+            "unit": "°C"
+          },
+          {
+            "name": "Initial denaturation temperature",
+            "value": "95",
+            "unit": "°C"
+          },
+          {
+            "name": "Initial denaturation duration",
+            "value": "30",
+            "unit": "sec"
+          },
+          {
+            "name": "Denaturation temperature",
+            "value": "95",
+            "unit": "°C"
+          },
+          {
+            "name": "Denaturation duration",
+            "value": "30",
+            "unit": "sec"
+          },
+          {
+            "name": "Annealing temperature",
+            "value": "64",
+            "unit": "°C"
+          },
+          {
+            "name": "Annealing duration",
+            "value": "30",
+            "unit": "sec"
+          },
+          {
+            "name": "Elongation temperature",
+            "value": "72",
+            "unit": "°C"
+          },
+          {
+            "name": "Elongation duration",
+            "value": "3",
+            "unit": "min"
+          },
+          {
+            "name": "Number of cycles",
+            "value": "34",
+            "unit": ""
+          },
+          {
+            "name": "Final elongation temperature",
+            "value": "72",
+            "unit": "°C"
+          },
+          {
+            "name": "Final elongation duration",
+            "value": "8",
+            "unit": "min"
+          },
+          {
+            "name": "Hold temperature",
+            "value": "4",
+            "unit": "°C"
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1_cPCR",
+          "2026-02-10_pUX782_#2_cPCR",
+          "2026-02-10_pUX783_#1_cPCR",
+          "2026-02-10_pUX783_#2_cPCR",
+          "2026-02-10_pUX784_#1_cPCR",
+          "2026-02-10_pUX784_#2_cPCR",
+          "2026-02-10_pUX785_#1_cPCR",
+          "2026-02-10_pUX785_#2_cPCR",
+          "2026-02-10_pUX786_#1_cPCR",
+          "2026-02-10_pUX786_#2_cPCR",
+          "2026-02-10_pUX787_#1_cPCR",
+          "2026-02-10_pUX787_#2_cPCR"
+        ]
+      },
+      {
+        "name": "Agarose gel electrophoresis",
+        "description": "0.8% agarose gel in 1X TAE + Midori Green, 10 µl PCR loaded, 5 µl 1 kb ladder; all clones show the expected PCR product (2026-02-11). See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_#1_cPCR",
+          "2026-02-10_pUX782_#2_cPCR",
+          "2026-02-10_pUX783_#1_cPCR",
+          "2026-02-10_pUX783_#2_cPCR",
+          "2026-02-10_pUX784_#1_cPCR",
+          "2026-02-10_pUX784_#2_cPCR",
+          "2026-02-10_pUX785_#1_cPCR",
+          "2026-02-10_pUX785_#2_cPCR",
+          "2026-02-10_pUX786_#1_cPCR",
+          "2026-02-10_pUX786_#2_cPCR",
+          "2026-02-10_pUX787_#1_cPCR",
+          "2026-02-10_pUX787_#2_cPCR"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Agarose concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Buffer",
+            "value": "1X TAE",
+            "unit": ""
+          },
+          {
+            "name": "Stain",
+            "value": "Midori Green",
+            "unit": ""
+          },
+          {
+            "name": "PCR volume loaded",
+            "value": "10",
+            "unit": "µl"
+          },
+          {
+            "name": "Ladder",
+            "value": "1 kb ladder",
+            "unit": ""
+          },
+          {
+            "name": "Ladder volume",
+            "value": "5",
+            "unit": "µl"
+          },
+          {
+            "name": "Result",
+            "value": "expected PCR product",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1_gel",
+          "2026-02-10_pUX782_#2_gel",
+          "2026-02-10_pUX783_#1_gel",
+          "2026-02-10_pUX783_#2_gel",
+          "2026-02-10_pUX784_#1_gel",
+          "2026-02-10_pUX784_#2_gel",
+          "2026-02-10_pUX785_#1_gel",
+          "2026-02-10_pUX785_#2_gel",
+          "2026-02-10_pUX786_#1_gel",
+          "2026-02-10_pUX786_#2_gel",
+          "2026-02-10_pUX787_#1_gel",
+          "2026-02-10_pUX787_#2_gel"
+        ],
+        "dataFiles": [
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Inoculation of E. coli cultures",
+        "description": "Cell suspension of one correct clone per plasmid added to 5 ml dYT + Amp medium, incubated on a rotating wheel at 37 °C overnight (2026-02-11). See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_#1",
+          "2026-02-10_pUX783_#1",
+          "2026-02-10_pUX784_#1",
+          "2026-02-10_pUX785_#1",
+          "2026-02-10_pUX786_#1",
+          "2026-02-10_pUX787_#1"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Medium",
+            "value": "dYT + Amp medium",
+            "unit": ""
+          },
+          {
+            "name": "Culture volume",
+            "value": "5",
+            "unit": "ml"
+          },
+          {
+            "name": "Clones per plasmid",
+            "value": "1",
+            "unit": ""
+          },
+          {
+            "name": "Incubation",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation duration",
+            "value": "overnight",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1_culture",
+          "2026-02-10_pUX783_#1_culture",
+          "2026-02-10_pUX784_#1_culture",
+          "2026-02-10_pUX785_#1_culture",
+          "2026-02-10_pUX786_#1_culture",
+          "2026-02-10_pUX787_#1_culture"
+        ]
+      },
+      {
+        "name": "MiniPrep",
+        "description": "Plasmid MiniPrep of overnight cultures, DNA concentration measured, 1:6 dilution prepared as holy stock (2026-02-12). See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_#1_culture",
+          "2026-02-10_pUX783_#1_culture",
+          "2026-02-10_pUX784_#1_culture",
+          "2026-02-10_pUX785_#1_culture",
+          "2026-02-10_pUX786_#1_culture",
+          "2026-02-10_pUX787_#1_culture"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "DNA concentration",
+            "value": [
+              "410",
+              "400",
+              "400",
+              "290",
+              "410",
+              "360"
+            ],
+            "unit": "ng/µl"
+          },
+          {
+            "name": "Dilution",
+            "value": "1:6",
+            "unit": ""
+          },
+          {
+            "name": "DNA concentration after dilution",
+            "value": [
+              "68",
+              "66",
+              "66",
+              "48",
+              "68",
+              "60"
+            ],
+            "unit": "ng/µl"
+          },
+          {
+            "name": "Stock type",
+            "value": "holy stock",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1_plasmid",
+          "2026-02-10_pUX783_#1_plasmid",
+          "2026-02-10_pUX784_#1_plasmid",
+          "2026-02-10_pUX785_#1_plasmid",
+          "2026-02-10_pUX786_#1_plasmid",
+          "2026-02-10_pUX787_#1_plasmid"
+        ]
+      },
+      {
+        "name": "Sequencing (Microsynth)",
+        "description": "Plasmid sequencing at Microsynth: 480-1200 ng plasmid + primer, ad 15 µl H2O. Run 2026-02-12 (all plasmids, two primers) and repeat 2026-02-16 (pUX783-787 with oXA335 after failed reads). pUX782 confirmed 2026-02-12; pUX783-787 confirmed 2026-02-16. Results in plasmid sheets. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_#1_plasmid",
+          "2026-02-10_pUX782_#1_plasmid",
+          "2026-02-10_pUX783_#1_plasmid",
+          "2026-02-10_pUX783_#1_plasmid",
+          "2026-02-10_pUX784_#1_plasmid",
+          "2026-02-10_pUX784_#1_plasmid",
+          "2026-02-10_pUX785_#1_plasmid",
+          "2026-02-10_pUX785_#1_plasmid",
+          "2026-02-10_pUX786_#1_plasmid",
+          "2026-02-10_pUX786_#1_plasmid",
+          "2026-02-10_pUX787_#1_plasmid",
+          "2026-02-10_pUX787_#1_plasmid",
+          "2026-02-10_pUX783_#1_plasmid",
+          "2026-02-10_pUX784_#1_plasmid",
+          "2026-02-10_pUX785_#1_plasmid",
+          "2026-02-10_pUX786_#1_plasmid",
+          "2026-02-10_pUX787_#1_plasmid"
+        ],
+        "parameters": [
+          {
+            "name": "Date",
+            "value": [
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-12",
+              "2026-02-16",
+              "2026-02-16",
+              "2026-02-16",
+              "2026-02-16",
+              "2026-02-16"
+            ],
+            "unit": "",
+            "headerTermSource": "DPBO",
+            "headerTermAccession": "DPBO:1000153"
+          },
+          {
+            "name": "Sequencing provider",
+            "value": "Microsynth",
+            "unit": ""
+          },
+          {
+            "name": "Plasmid amount",
+            "value": "480-1200",
+            "unit": "ng"
+          },
+          {
+            "name": "Primer",
+            "value": [
+              "oXA333",
+              "oXA039",
+              "oXA333",
+              "oXA335",
+              "oXA333",
+              "oXA335",
+              "oXA333",
+              "oXA335",
+              "oXA333",
+              "oXA335",
+              "oXA333",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer addition",
+            "value": "3 µl 20 µM primer (1:5 dilution) or 6 µl 10 µM primer (1:10 dilution) or 12 µl 5 µM primer (1:20 dilution)",
+            "unit": ""
+          },
+          {
+            "name": "Final volume (ad H2O)",
+            "value": "15",
+            "unit": "µl"
+          },
+          {
+            "name": "Result",
+            "value": [
+              "confirmed",
+              "confirmed",
+              "",
+              "failed",
+              "",
+              "failed",
+              "",
+              "failed",
+              "",
+              "failed",
+              "",
+              "failed",
+              "confirmed",
+              "confirmed",
+              "confirmed",
+              "confirmed",
+              "confirmed"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX782_#1_seq_oXA039_2026-02-12",
+          "2026-02-10_pUX783_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX783_#1_seq_oXA335_2026-02-12",
+          "2026-02-10_pUX784_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX784_#1_seq_oXA335_2026-02-12",
+          "2026-02-10_pUX785_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX785_#1_seq_oXA335_2026-02-12",
+          "2026-02-10_pUX786_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX786_#1_seq_oXA335_2026-02-12",
+          "2026-02-10_pUX787_#1_seq_oXA333_2026-02-12",
+          "2026-02-10_pUX787_#1_seq_oXA335_2026-02-12",
+          "2026-02-10_pUX783_#1_seq_oXA335_2026-02-16",
+          "2026-02-10_pUX784_#1_seq_oXA335_2026-02-16",
+          "2026-02-10_pUX785_#1_seq_oXA335_2026-02-16",
+          "2026-02-10_pUX786_#1_seq_oXA335_2026-02-16",
+          "2026-02-10_pUX787_#1_seq_oXA335_2026-02-16"
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "DNA sequencing"
+      },
+      "technologyType": {
+        "name": "Golden Gate cloning"
+      }
+    }
+  }
+}

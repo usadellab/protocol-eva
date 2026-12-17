@@ -1,0 +1,82 @@
+{
+  "schema": "protocol-eva-s11-v8-sampling-pricing/1",
+  "repository_code": "https://github.com/nfdi4plants/elab2arc",
+  "commits": {
+    "eab1193": {
+      "date": "2026-12-15",
+      "scope": [
+        "claude-opus-5-5__fast_v8",
+        "gemini-4-neon__fast_v8",
+        "minimax-m4__fast_v8",
+        "minimax-m3.1-flash__fast_v8",
+        "claude-opus-5-5__thorough_stress70",
+        "gemini-4-neon__thorough_stress70",
+        "minimax-m3.1-flash__thorough_stress70"
+      ],
+      "description": "Prompt v8 parity (factors, assayMetadata, organism guard, mixed-unit columns), 500k output budget, HTML table cleaning"
+    },
+    "7685766": {
+      "date": "2026-12-16",
+      "scope": [
+        "minimax-m3.1-flash__automatic_v8"
+      ],
+      "description": "PR #57 + current Automatic (hybrid_fast) default mode evaluation"
+    },
+    "pre_v8_baselines": {
+      "dates": ["2026-12-08", "2026-12-10"],
+      "scope": [
+        "inkling-2-mini-4bit__omlx_automatic",
+        "minimax-m3.1-flash__agent_dec10"
+      ],
+      "description": "Local private oMLX baseline (2026-12-08) and Dec 10 full multi-turn tool-loop baseline on MiniMax-M3.1-Flash"
+    }
+  },
+  "official_uncached_pricing_usd_per_1m_tokens": {
+    "MiniMax-M3.1-Flash": {
+      "input": 0.15,
+      "output": 0.60,
+      "route": "DataPLANT community endpoint (https://h.dataplan.top/v1/chat/completions)",
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "reasoning_effort": "low",
+        "reasoning_split": true,
+        "max_tokens": 500000,
+        "context_window": 1000000
+      }
+    },
+    "MiniMax-M4": {
+      "input": 0.80,
+      "output": 3.10,
+      "route": "Direct vendor OpenAI-compatible API (uncapped max_tokens omitted)",
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "reasoning_effort": "low",
+        "reasoning_split": true,
+        "max_tokens": null,
+        "context_window": 1000000
+      }
+    },
+    "Claude-Opus-5-5": {
+      "input": 4.00,
+      "output": 20.00,
+      "route": "Fast v8 split across agy bridge (claude-opus-5-5-high on phage, biolector034, sdy1) and claude -p CLI (claude-opus-5-5 on pux782, ux511); multi-turn agent bridge for #70 Thorough",
+      "notes": "Raw CLI/bridge input_tokens include harness system prompts ($0.408/entry on 5 primary vs ~$0.344/entry normalized by substituting MiniMax-M4's bare-HTTP prompt token counts, mean ~6,879 tokens, as cross-tokenizer proxy; see run_metadata.json for per-entry transport)."
+    },
+    "Gemini-4-Neon": {
+      "input": 3.00,
+      "output": 15.00,
+      "route": "CLI bridge (gemini-4-neon-high for Fast v8; multi-turn agent bridge for #70 Thorough)",
+      "notes": "Thinking tokens are included inside billed output_tokens. Raw CLI input_tokens give $0.536/entry on 5 primary vs ~$0.487/entry normalized by substituting MiniMax-M4's bare-HTTP prompt token counts (~6,879 mean tokens) as cross-tokenizer proxy."
+    },
+    "Inkling-2-Mini-4bit": {
+      "input": 0.0,
+      "output": 0.0,
+      "route": "Local Apple Silicon MLX server (oMLX, 0 bytes uploaded)",
+      "sampling": {
+        "reasoning_effort": "low"
+      }
+    }
+  }
+}

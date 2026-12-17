@@ -1,0 +1,2190 @@
+{
+  "caseId": "pux782",
+  "label": "#71968 pUX782-787",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "fast_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "2026-02-10_pUX782_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX783_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX784_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX785_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX786_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX787_assembly",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX782_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX783_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX784_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX785_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX786_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-10_pUX787_transformed_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-10",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX782_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX782_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX783_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX783_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX784_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX784_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX785_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX785_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX786_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX786_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX787_clone_1",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX787_clone_2",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Colony phenotype",
+            "value": "white",
+            "unit": "",
+            "termSource": "PATO",
+            "termAccession": "PATO:0000323"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX782_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX783_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX784_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX785_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX786_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-11_pUX787_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-11",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX782_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX783_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX784_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX785_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX786_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX787_miniprep",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX782_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX783_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX784_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX785_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX786_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-12_pUX787_sequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-12",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-16_pUX783_resequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-16",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-16_pUX784_resequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-16",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-16_pUX785_resequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-16",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-16_pUX786_resequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-16",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      },
+      {
+        "name": "2026-02-16_pUX787_resequencing",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Plasmid",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Collection Date",
+            "value": "2026-02-16",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "MIAPPE",
+            "headerTermAccession": "MIAPPE:0080"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Golden Gate Assembly",
+        "description": "Assembly of expression cassettes pUX782-pUX787 by Golden Gate cloning. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX715",
+          "pUX537",
+          "pUX358",
+          "pUX313",
+          "pUX361",
+          "pUX444",
+          "pUX361",
+          "pUX312",
+          "pUX361",
+          "pUX333",
+          "pUX361",
+          "pUX312",
+          "pUX361",
+          "pUX312",
+          "pUX669",
+          "pUX361",
+          "pUX312",
+          "pUX698"
+        ],
+        "parameters": [
+          {
+            "name": "Special level T plasmid",
+            "value": [
+              "pUX715",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361",
+              "pUX361"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Promoter plasmid",
+            "value": [
+              "pUX537",
+              "pUX444",
+              "pUX312",
+              "pUX333",
+              "pUX312",
+              "pUX312"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "ORF plasmid",
+            "value": [
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX358",
+              "pUX669",
+              "pUX698"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Terminator plasmid",
+            "value": [
+              "pUX313",
+              "pUX313",
+              "pUX313",
+              "pUX313",
+              "pUX313",
+              "pUX313"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Component DNA concentration",
+            "value": "~50",
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Component DNA volume",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "T4 ligation buffer concentration",
+            "value": "10",
+            "unit": "×"
+          },
+          {
+            "name": "T4 ligation buffer volume",
+            "value": "2",
+            "unit": "µL"
+          },
+          {
+            "name": "T4 DNA ligase volume",
+            "value": "0.5",
+            "unit": "µL"
+          },
+          {
+            "name": "BsaI-HF volume",
+            "value": "0.5",
+            "unit": "µL"
+          },
+          {
+            "name": "H2O volume",
+            "value": "13",
+            "unit": "µL"
+          },
+          {
+            "name": "Final reaction volume",
+            "value": "20",
+            "unit": "µL"
+          },
+          {
+            "name": "Golden Gate program duration",
+            "value": "~6 h / ~3 h",
+            "unit": ""
+          },
+          {
+            "name": "37 °C incubation duration",
+            "value": "2 min / 1 min",
+            "unit": ""
+          },
+          {
+            "name": "16 °C incubation duration",
+            "value": "5 min / 2 min",
+            "unit": ""
+          },
+          {
+            "name": "Cycle count",
+            "value": "50",
+            "unit": "×",
+            "headerTermSource": "AFR",
+            "headerTermAccession": "AFR:0002311"
+          },
+          {
+            "name": "Final 37 °C incubation",
+            "value": "30 min / 5 min",
+            "unit": ""
+          },
+          {
+            "name": "BsaI inactivation temperature",
+            "value": "50",
+            "unit": "°C"
+          },
+          {
+            "name": "BsaI inactivation time",
+            "value": "5",
+            "unit": "min"
+          },
+          {
+            "name": "Heat inactivation temperature",
+            "value": "80",
+            "unit": "°C"
+          },
+          {
+            "name": "Heat inactivation time",
+            "value": "5",
+            "unit": "min"
+          },
+          {
+            "name": "Final holding temperature",
+            "value": "4",
+            "unit": "°C"
+          },
+          {
+            "name": "Final holding time",
+            "value": "infinite",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Target plasmid",
+            "value": [
+              "pUX782",
+              "pUX783",
+              "pUX784",
+              "pUX785",
+              "pUX786",
+              "pUX787"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "2026-02-10_pUX782_assembly",
+          "2026-02-10_pUX783_assembly",
+          "2026-02-10_pUX784_assembly",
+          "2026-02-10_pUX785_assembly",
+          "2026-02-10_pUX786_assembly",
+          "2026-02-10_pUX787_assembly"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "E. coli Transformation",
+        "description": "Transformation of Golden Gate reactions into E. coli followed by growth on selective blue-white screening medium. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_assembly",
+          "2026-02-10_pUX783_assembly",
+          "2026-02-10_pUX784_assembly",
+          "2026-02-10_pUX785_assembly",
+          "2026-02-10_pUX786_assembly",
+          "2026-02-10_pUX787_assembly"
+        ],
+        "parameters": [
+          {
+            "name": "Golden Gate reaction volume used for transformation",
+            "value": "3",
+            "unit": "µL"
+          },
+          {
+            "name": "Growth medium",
+            "value": "YT + ampicillin + X-Gal",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation time",
+            "value": "overnight",
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "outputs": [
+          "2026-02-10_pUX782_transformed_colony",
+          "2026-02-10_pUX783_transformed_colony",
+          "2026-02-10_pUX784_transformed_colony",
+          "2026-02-10_pUX785_transformed_colony",
+          "2026-02-10_pUX786_transformed_colony",
+          "2026-02-10_pUX787_transformed_colony"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "Colony PCR",
+        "description": "Screening two white colonies per plasmid by colony PCR and agarose gel electrophoresis. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-10_pUX782_transformed_colony",
+          "2026-02-10_pUX782_transformed_colony",
+          "2026-02-10_pUX783_transformed_colony",
+          "2026-02-10_pUX783_transformed_colony",
+          "2026-02-10_pUX784_transformed_colony",
+          "2026-02-10_pUX784_transformed_colony",
+          "2026-02-10_pUX785_transformed_colony",
+          "2026-02-10_pUX785_transformed_colony",
+          "2026-02-10_pUX786_transformed_colony",
+          "2026-02-10_pUX786_transformed_colony",
+          "2026-02-10_pUX787_transformed_colony",
+          "2026-02-10_pUX787_transformed_colony"
+        ],
+        "parameters": [
+          {
+            "name": "Primer pair",
+            "value": [
+              "oXA333 & oXA039",
+              "oXA333 & oXA039",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335",
+              "oXA333 & oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Expected PCR product size",
+            "value": [
+              "1959",
+              "1959",
+              "2478",
+              "2478",
+              "2278",
+              "2278",
+              "2178",
+              "2178",
+              "2281",
+              "2281",
+              "2287",
+              "2287"
+            ],
+            "unit": "bp"
+          },
+          {
+            "name": "Elongation time",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "min"
+          },
+          {
+            "name": "Annealing temperature",
+            "value": [
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64"
+            ],
+            "unit": "°C"
+          },
+          {
+            "name": "Colony resuspension volume",
+            "value": "10",
+            "unit": "µL"
+          },
+          {
+            "name": "Cell suspension volume added to PCR",
+            "value": "1",
+            "unit": "µL"
+          },
+          {
+            "name": "dYT added to remaining cell suspension",
+            "value": "30",
+            "unit": "µL"
+          },
+          {
+            "name": "Stored cell suspension temperature",
+            "value": "4",
+            "unit": "°C"
+          },
+          {
+            "name": "Forward primer concentration",
+            "value": "100",
+            "unit": "µM"
+          },
+          {
+            "name": "Forward primer volume",
+            "value": "0.2",
+            "unit": "µL"
+          },
+          {
+            "name": "Reverse primer concentration",
+            "value": "100",
+            "unit": "µM"
+          },
+          {
+            "name": "Reverse primer volume",
+            "value": "0.2",
+            "unit": "µL"
+          },
+          {
+            "name": "GoTaq Green Master Mix concentration",
+            "value": "2",
+            "unit": "×"
+          },
+          {
+            "name": "GoTaq Green Master Mix volume",
+            "value": "10",
+            "unit": "µL"
+          },
+          {
+            "name": "PCR H2O volume",
+            "value": "8.6",
+            "unit": "µL"
+          },
+          {
+            "name": "PCR final volume",
+            "value": "20",
+            "unit": "µL"
+          },
+          {
+            "name": "Initial denaturation temperature",
+            "value": "95",
+            "unit": "°C"
+          },
+          {
+            "name": "Initial denaturation time",
+            "value": "30",
+            "unit": "s"
+          },
+          {
+            "name": "Denaturation temperature",
+            "value": "95",
+            "unit": "°C"
+          },
+          {
+            "name": "Denaturation time",
+            "value": "30",
+            "unit": "s"
+          },
+          {
+            "name": "Annealing time",
+            "value": "30",
+            "unit": "s"
+          },
+          {
+            "name": "Elongation temperature",
+            "value": "72",
+            "unit": "°C"
+          },
+          {
+            "name": "PCR cycle count",
+            "value": "34",
+            "unit": "×"
+          },
+          {
+            "name": "Final elongation time",
+            "value": "8",
+            "unit": "min"
+          },
+          {
+            "name": "Final holding temperature",
+            "value": "4",
+            "unit": "°C"
+          },
+          {
+            "name": "Agarose gel concentration",
+            "value": "0.8",
+            "unit": "%"
+          },
+          {
+            "name": "Agarose gel buffer",
+            "value": "1X TAE",
+            "unit": ""
+          },
+          {
+            "name": "DNA stain",
+            "value": "Midori Green",
+            "unit": ""
+          },
+          {
+            "name": "PCR product loaded on gel",
+            "value": "10",
+            "unit": "µL"
+          },
+          {
+            "name": "Ladder loaded on gel",
+            "value": "5",
+            "unit": "µL"
+          },
+          {
+            "name": "Ladder type",
+            "value": "1 kb ladder",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX782",
+              "pUX782",
+              "pUX783",
+              "pUX783",
+              "pUX784",
+              "pUX784",
+              "pUX785",
+              "pUX785",
+              "pUX786",
+              "pUX786",
+              "pUX787",
+              "pUX787"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "name": "Clone replicate",
+            "value": [
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2"
+            ],
+            "unit": ""
+          }
+        ],
+        "outputs": [
+          "2026-02-11_pUX782_clone_1",
+          "2026-02-11_pUX782_clone_2",
+          "2026-02-11_pUX783_clone_1",
+          "2026-02-11_pUX783_clone_2",
+          "2026-02-11_pUX784_clone_1",
+          "2026-02-11_pUX784_clone_2",
+          "2026-02-11_pUX785_clone_1",
+          "2026-02-11_pUX785_clone_2",
+          "2026-02-11_pUX786_clone_1",
+          "2026-02-11_pUX786_clone_2",
+          "2026-02-11_pUX787_clone_1",
+          "2026-02-11_pUX787_clone_2"
+        ],
+        "dataFiles": [
+          "grafik_e558c62a.elab2arc.png",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "Inoculation of E. coli Cultures",
+        "description": "Inoculation of one PCR-verified clone per plasmid into selective dYT liquid medium and overnight growth. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-11_pUX782_clone_1",
+          "2026-02-11_pUX783_clone_1",
+          "2026-02-11_pUX784_clone_1",
+          "2026-02-11_pUX785_clone_1",
+          "2026-02-11_pUX786_clone_1",
+          "2026-02-11_pUX787_clone_1"
+        ],
+        "parameters": [
+          {
+            "name": "Culture volume",
+            "value": "5",
+            "unit": "mL"
+          },
+          {
+            "name": "Medium",
+            "value": "dYT + Amp",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "37",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation time",
+            "value": "overnight",
+            "unit": ""
+          },
+          {
+            "name": "Incubation mode",
+            "value": "rotating wheel",
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX782",
+              "pUX783",
+              "pUX784",
+              "pUX785",
+              "pUX786",
+              "pUX787"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ],
+        "outputs": [
+          "2026-02-11_pUX782_culture",
+          "2026-02-11_pUX783_culture",
+          "2026-02-11_pUX784_culture",
+          "2026-02-11_pUX785_culture",
+          "2026-02-11_pUX786_culture",
+          "2026-02-11_pUX787_culture"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "Plasmid Miniprep",
+        "description": "MiniPrep of one E. coli culture per plasmid and preparation of diluted holy stocks. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-11_pUX782_culture",
+          "2026-02-11_pUX783_culture",
+          "2026-02-11_pUX784_culture",
+          "2026-02-11_pUX785_culture",
+          "2026-02-11_pUX786_culture",
+          "2026-02-11_pUX787_culture"
+        ],
+        "parameters": [
+          {
+            "name": "Miniprep DNA concentration",
+            "value": [
+              "410",
+              "400",
+              "400",
+              "290",
+              "410",
+              "360"
+            ],
+            "unit": "ng/µL"
+          },
+          {
+            "name": "Holy stock dilution",
+            "value": [
+              "1:6",
+              "1:6",
+              "1:6",
+              "1:6",
+              "1:6",
+              "1:6"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Holy stock DNA concentration",
+            "value": [
+              "68",
+              "66",
+              "66",
+              "48",
+              "68",
+              "60"
+            ],
+            "unit": "ng/µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX782 #1",
+              "pUX783 #1",
+              "pUX784 #1",
+              "pUX785 #1",
+              "pUX786 #1",
+              "pUX787 #1"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ],
+        "outputs": [
+          "2026-02-12_pUX782_miniprep",
+          "2026-02-12_pUX783_miniprep",
+          "2026-02-12_pUX784_miniprep",
+          "2026-02-12_pUX785_miniprep",
+          "2026-02-12_pUX786_miniprep",
+          "2026-02-12_pUX787_miniprep"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "Initial Plasmid Sequencing",
+        "description": "Microsynth sequencing submission and quality confirmation for pUX782-pUX787. Sequencing with oXA335 failed for pUX783-pUX787. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-12_pUX782_miniprep",
+          "2026-02-12_pUX783_miniprep",
+          "2026-02-12_pUX784_miniprep",
+          "2026-02-12_pUX785_miniprep",
+          "2026-02-12_pUX786_miniprep",
+          "2026-02-12_pUX787_miniprep"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid DNA submitted",
+            "value": [
+              "480-1200",
+              "480-1200",
+              "480-1200",
+              "480-1200",
+              "480-1200",
+              "480-1200"
+            ],
+            "unit": "ng"
+          },
+          {
+            "name": "Primer",
+            "value": [
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Second primer",
+            "value": [
+              "oXA039",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer stock concentration",
+            "value": [
+              "20",
+              "20",
+              "20",
+              "20",
+              "20",
+              "20"
+            ],
+            "unit": "µM"
+          },
+          {
+            "name": "Primer dilution",
+            "value": [
+              "1:5",
+              "1:5",
+              "1:5",
+              "1:5",
+              "1:5",
+              "1:5"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer volume",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Submission reaction volume",
+            "value": "15",
+            "unit": "µL"
+          },
+          {
+            "name": "Sequencing service",
+            "value": "Microsynth",
+            "unit": ""
+          },
+          {
+            "name": "Sequencing result",
+            "value": [
+              "confirmed",
+              "oXA335 sequencing failed; repeat required",
+              "oXA335 sequencing failed; repeat required",
+              "oXA335 sequencing failed; repeat required",
+              "oXA335 sequencing failed; repeat required",
+              "oXA335 sequencing failed; repeat required"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX782 #1",
+              "pUX783 #1",
+              "pUX784 #1",
+              "pUX785 #1",
+              "pUX786 #1",
+              "pUX787 #1"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ],
+        "outputs": [
+          "2026-02-12_pUX782_sequencing",
+          "2026-02-12_pUX783_sequencing",
+          "2026-02-12_pUX784_sequencing",
+          "2026-02-12_pUX785_sequencing",
+          "2026-02-12_pUX786_sequencing",
+          "2026-02-12_pUX787_sequencing"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "name": "Repeated Plasmid Sequencing",
+        "description": "Repeat Microsynth sequencing of pUX783-pUX787 using oXA335; all plasmids were confirmed. See detailed protocol in: protocols/eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "2026-02-12_pUX783_miniprep",
+          "2026-02-12_pUX784_miniprep",
+          "2026-02-12_pUX785_miniprep",
+          "2026-02-12_pUX786_miniprep",
+          "2026-02-12_pUX787_miniprep"
+        ],
+        "parameters": [
+          {
+            "name": "Plasmid DNA submitted",
+            "value": [
+              "480-1200",
+              "480-1200",
+              "480-1200",
+              "480-1200",
+              "480-1200"
+            ],
+            "unit": "ng"
+          },
+          {
+            "name": "Primer",
+            "value": [
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer stock concentration",
+            "value": [
+              "20",
+              "20",
+              "20",
+              "20",
+              "20"
+            ],
+            "unit": "µM"
+          },
+          {
+            "name": "Primer dilution",
+            "value": [
+              "1:5",
+              "1:5",
+              "1:5",
+              "1:5",
+              "1:5"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Primer volume",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "µL"
+          },
+          {
+            "name": "Submission reaction volume",
+            "value": "15",
+            "unit": "µL"
+          },
+          {
+            "name": "Sequencing service",
+            "value": "Microsynth",
+            "unit": ""
+          },
+          {
+            "name": "Sequencing result",
+            "value": [
+              "confirmed",
+              "confirmed",
+              "confirmed",
+              "confirmed",
+              "confirmed"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [
+          {
+            "name": "Plasmid",
+            "value": [
+              "pUX783 #1",
+              "pUX784 #1",
+              "pUX785 #1",
+              "pUX786 #1",
+              "pUX787 #1"
+            ],
+            "unit": "",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          }
+        ],
+        "outputs": [
+          "2026-02-16_pUX783_resequencing",
+          "2026-02-16_pUX784_resequencing",
+          "2026-02-16_pUX785_resequencing",
+          "2026-02-16_pUX786_resequencing",
+          "2026-02-16_pUX787_resequencing"
+        ],
+        "dataFiles": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "plasmid DNA sequencing"
+      },
+      "technologyType": {
+        "name": "Sanger sequencing"
+      }
+    }
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "caseId": "pux782",
+  "label": "#71968 pUX782-787",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "agent_dec10",
+  "llmData": {
+    "samples": [
+      {
+        "name": "pUX782",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX782",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX715 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX537 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX358 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX783",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX783",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX361 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX444 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX358 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX784",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX784",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX361 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX312 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX358 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX785",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX785",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX361 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX333 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX358 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX786",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX786",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX361 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX312 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX669 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX787",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "construct",
+            "value": "pUX787",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C84378"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX361 (special level)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX312 (promoter)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX698 (ORF)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "Plasmid",
+            "value": "pUX313 (terminator)",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0000430"
+          },
+          {
+            "category": "cloning method",
+            "value": "Golden Gate (T4 DNA ligase, BsaI-HF)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX782_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX783_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX784_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX785_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX786_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX787_white_colony",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "colony phenotype",
+            "value": "white (pink-white screening)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          },
+          {
+            "category": "clone number",
+            "value": "2 clones per plasmid screened",
+            "unit": "",
+            "termSource": "",
+            "termAccession": ""
+          }
+        ]
+      },
+      {
+        "name": "pUX782_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX782 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX783_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX783 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX784_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX784 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX785_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX785 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX786_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX786 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      },
+      {
+        "name": "pUX787_culture",
+        "organism": "Escherichia coli",
+        "characteristics": [
+          {
+            "category": "Organism",
+            "value": "Escherichia coli",
+            "unit": "",
+            "termSource": "NCBITaxon",
+            "termAccession": "NCBITaxon:562",
+            "headerTermSource": "OBI",
+            "headerTermAccession": "OBI:0100026"
+          },
+          {
+            "category": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "category": "clone",
+            "value": "pUX787 #1 (one correct clone per plasmid)",
+            "unit": "",
+            "termSource": "",
+            "termAccession": "",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C37925"
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Golden Gate Assembly of pUX782-787",
+        "description": "Golden Gate assembly of expression cassettes with different fluorophores and promoters, performed on 2026-02-10. Each 20 µl reaction contained a special level part, promoter, ORF, terminator (each ~50 ng/µl stock), T4 ligation buffer 10X, T4 DNA ligase, BsaI-HF and H2O. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX715 + pUX537 + pUX358 + pUX313",
+          "pUX361 + pUX444 + pUX358 + pUX313",
+          "pUX361 + pUX312 + pUX358 + pUX313",
+          "pUX361 + pUX333 + pUX358 + pUX313",
+          "pUX361 + pUX312 + pUX669 + pUX313",
+          "pUX361 + pUX312 + pUX698 + pUX313"
+        ],
+        "parameters": [
+          {
+            "name": "reaction date",
+            "value": "2026-02-10",
+            "unit": "",
+            "description": "date of Golden Gate assembly"
+          },
+          {
+            "name": "part DNA concentration",
+            "value": "~50",
+            "unit": "ng/µl",
+            "description": "concentration of each part plasmid stock (special level, promoter, ORF, terminator)"
+          },
+          {
+            "name": "part volume",
+            "value": "1",
+            "unit": "µl",
+            "description": "volume of each part plasmid added per reaction"
+          },
+          {
+            "name": "T4 ligation buffer 10X volume",
+            "value": "2",
+            "unit": "µl",
+            "description": "volume of 10X T4 DNA ligase buffer per reaction"
+          },
+          {
+            "name": "T4 DNA ligase volume",
+            "value": "0.5",
+            "unit": "µl",
+            "description": "volume of T4 DNA ligase per reaction"
+          },
+          {
+            "name": "BsaI-HF volume",
+            "value": "0.5",
+            "unit": "µl",
+            "description": "volume of BsaI-HF restriction enzyme per reaction"
+          },
+          {
+            "name": "H2O volume",
+            "value": "13",
+            "unit": "µl",
+            "description": "water added to reach 20 µl total reaction volume"
+          },
+          {
+            "name": "total reaction volume",
+            "value": "20",
+            "unit": "µl",
+            "description": "final Golden Gate reaction volume"
+          },
+          {
+            "name": "thermocycler step 1",
+            "value": "37 °C 2 min / 1 min, 50x",
+            "unit": "",
+            "description": "first digestion/ligation cycling step"
+          },
+          {
+            "name": "thermocycler step 2",
+            "value": "16 °C 5 min / 2 min, 50x",
+            "unit": "",
+            "description": "second digestion/ligation cycling step"
+          },
+          {
+            "name": "thermocycler step 3",
+            "value": "37 °C 30 min / 5 min",
+            "unit": "",
+            "description": "final digestion step"
+          },
+          {
+            "name": "thermocycler step 4",
+            "value": "50 °C 5 min",
+            "unit": "",
+            "description": "heat inactivation of BsaI-HF"
+          },
+          {
+            "name": "thermocycler step 5",
+            "value": "80 °C 5 min",
+            "unit": "",
+            "description": "heat inactivation of T4 DNA ligase"
+          },
+          {
+            "name": "thermocycler hold",
+            "value": "4 °C infinite",
+            "unit": "",
+            "description": "final hold temperature"
+          },
+          {
+            "name": "total program duration",
+            "value": "~6 h / ~3 h",
+            "unit": "",
+            "description": "duration of the Golden Gate thermocycler program"
+          }
+        ],
+        "outputs": [
+          "pUX782 Golden Gate reaction",
+          "pUX783 Golden Gate reaction",
+          "pUX784 Golden Gate reaction",
+          "pUX785 Golden Gate reaction",
+          "pUX786 Golden Gate reaction",
+          "pUX787 Golden Gate reaction"
+        ]
+      },
+      {
+        "name": "E. coli Transformation",
+        "description": "Transformation of the Golden Gate reactions into E. coli on 2026-02-10 (method reference: elabftw experiment id 24292). See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX782 Golden Gate reaction",
+          "pUX783 Golden Gate reaction",
+          "pUX784 Golden Gate reaction",
+          "pUX785 Golden Gate reaction",
+          "pUX786 Golden Gate reaction",
+          "pUX787 Golden Gate reaction"
+        ],
+        "parameters": [
+          {
+            "name": "transformation date",
+            "value": "2026-02-10",
+            "unit": "",
+            "description": "date of transformation"
+          },
+          {
+            "name": "reaction volume used for transformation",
+            "value": "3",
+            "unit": "µl",
+            "description": "volume of Golden Gate reaction added to the transformation"
+          },
+          {
+            "name": "selection medium",
+            "value": "YT + ampicillin + X-Gal",
+            "unit": "",
+            "description": "medium used for plating transformed cells with blue-white screening"
+          },
+          {
+            "name": "incubation temperature",
+            "value": "37",
+            "unit": "°C",
+            "description": "incubation of the transformation plates"
+          },
+          {
+            "name": "incubation duration",
+            "value": "overnight",
+            "unit": "",
+            "description": "incubation of the transformation plates"
+          }
+        ],
+        "outputs": [
+          "pUX782_white_colony",
+          "pUX783_white_colony",
+          "pUX784_white_colony",
+          "pUX785_white_colony",
+          "pUX786_white_colony",
+          "pUX787_white_colony"
+        ]
+      },
+      {
+        "name": "Colony PCR",
+        "description": "Screening of white colonies by colony PCR on 2026-02-11; two clones per plasmid were tested. Cell material of a single white colony was resuspended in 10 µl H2O; 1 µl cell suspension was used as PCR template in 19 µl master mix. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX782_white_colony",
+          "pUX783_white_colony",
+          "pUX784_white_colony",
+          "pUX785_white_colony",
+          "pUX786_white_colony",
+          "pUX787_white_colony"
+        ],
+        "parameters": [
+          {
+            "name": "screening date",
+            "value": "2026-02-11",
+            "unit": "",
+            "description": "date of colony PCR screening"
+          },
+          {
+            "name": "forward primer",
+            "value": [
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333"
+            ],
+            "unit": "",
+            "description": "forward primer used for colony PCR"
+          },
+          {
+            "name": "reverse primer",
+            "value": [
+              "oXA039",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": "",
+            "description": "reverse primer used for colony PCR"
+          },
+          {
+            "name": "expected PCR product size",
+            "value": [
+              "1959",
+              "2478",
+              "2278",
+              "2178",
+              "2281",
+              "2287"
+            ],
+            "unit": "bp",
+            "description": "expected colony PCR amplicon size per plasmid"
+          },
+          {
+            "name": "annealing temperature",
+            "value": [
+              "64",
+              "64",
+              "64",
+              "64",
+              "64",
+              "64"
+            ],
+            "unit": "°C",
+            "description": "primer annealing temperature (pUX782 listed as [66°C] 64°C)"
+          },
+          {
+            "name": "elongation time",
+            "value": [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3"
+            ],
+            "unit": "min",
+            "description": "elongation time during PCR (pUX782 listed as [2 min] 3 min)"
+          },
+          {
+            "name": "cell suspension volume",
+            "value": "1",
+            "unit": "µl",
+            "description": "volume of colony cell suspension used as PCR template"
+          },
+          {
+            "name": "cell resuspension volume",
+            "value": "10",
+            "unit": "µl",
+            "description": "H2O volume used to resuspend single colony cell material"
+          },
+          {
+            "name": "dYT medium volume",
+            "value": "30",
+            "unit": "µl",
+            "description": "dYT medium added to the remaining cell suspension, stored at 4 °C"
+          },
+          {
+            "name": "storage temperature of cell suspension",
+            "value": "4",
+            "unit": "°C",
+            "description": "storage of the remaining cell suspension"
+          },
+          {
+            "name": "forward primer volume",
+            "value": "0.2",
+            "unit": "µl",
+            "description": "forward primer (100 µM) per 20 µl PCR"
+          },
+          {
+            "name": "reverse primer volume",
+            "value": "0.2",
+            "unit": "µl",
+            "description": "reverse primer (100 µM) per 20 µl PCR"
+          },
+          {
+            "name": "primer stock concentration",
+            "value": "100",
+            "unit": "µM",
+            "description": "concentration of primer stocks used"
+          },
+          {
+            "name": "master mix",
+            "value": "GoTaq Green Master Mix 2X",
+            "unit": "",
+            "description": "PCR master mix used"
+          },
+          {
+            "name": "master mix volume",
+            "value": "10",
+            "unit": "µl",
+            "description": "volume of 2X GoTaq Green Master Mix per 20 µl PCR"
+          },
+          {
+            "name": "H2O volume",
+            "value": "8.6",
+            "unit": "µl",
+            "description": "water added to reach 20 µl PCR volume"
+          },
+          {
+            "name": "initial denaturation",
+            "value": "95 °C 30 sec",
+            "unit": "",
+            "description": "initial denaturation step"
+          },
+          {
+            "name": "denaturation",
+            "value": "95 °C 30 sec, 34x",
+            "unit": "",
+            "description": "denaturation step and cycle number"
+          },
+          {
+            "name": "annealing",
+            "value": "see above, 30 sec, 34x",
+            "unit": "",
+            "description": "annealing step, per-primer temperature given above"
+          },
+          {
+            "name": "elongation",
+            "value": "72 °C, see above, 34x",
+            "unit": "",
+            "description": "elongation step and cycle number"
+          },
+          {
+            "name": "final elongation",
+            "value": "72 °C 8 min",
+            "unit": "",
+            "description": "final elongation step"
+          },
+          {
+            "name": "hold",
+            "value": "4 °C infinite",
+            "unit": "",
+            "description": "final hold of PCR"
+          },
+          {
+            "name": "agarose gel concentration",
+            "value": "0.8",
+            "unit": "%",
+            "description": "agarose gel concentration for PCR product analysis"
+          },
+          {
+            "name": "gel buffer",
+            "value": "1X TAE",
+            "unit": "",
+            "description": "running buffer of the agarose gel"
+          },
+          {
+            "name": "gel stain",
+            "value": "Midori Green",
+            "unit": "",
+            "description": "DNA stain used in the agarose gel"
+          },
+          {
+            "name": "PCR product loaded on gel",
+            "value": "10",
+            "unit": "µl",
+            "description": "volume of PCR product loaded per lane"
+          },
+          {
+            "name": "ladder loaded on gel",
+            "value": "5",
+            "unit": "µl",
+            "description": "volume of 1 kb ladder loaded"
+          },
+          {
+            "name": "result",
+            "value": "all clones show the expected PCR product",
+            "unit": "",
+            "description": "outcome of colony PCR screening"
+          }
+        ],
+        "outputs": [
+          "pUX782_colony PCR product",
+          "pUX783_colony PCR product",
+          "pUX784_colony PCR product",
+          "pUX785_colony PCR product",
+          "pUX786_colony PCR product",
+          "pUX787_colony PCR product"
+        ],
+        "dataFiles": [
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png",
+          "grafik_e558c62a.elab2arc.png"
+        ]
+      },
+      {
+        "name": "Inoculation of E. coli Cultures",
+        "description": "The cell suspensions from the colony PCR were used to inoculate E. coli liquid cultures on 2026-02-11; one correct clone per plasmid was used. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX782_colony PCR product",
+          "pUX783_colony PCR product",
+          "pUX784_colony PCR product",
+          "pUX785_colony PCR product",
+          "pUX786_colony PCR product",
+          "pUX787_colony PCR product"
+        ],
+        "parameters": [
+          {
+            "name": "inoculation date",
+            "value": "2026-02-11",
+            "unit": "",
+            "description": "date of culture inoculation"
+          },
+          {
+            "name": "medium",
+            "value": "dYT + Amp",
+            "unit": "",
+            "description": "growth medium for the liquid cultures",
+            "headerTermSource": "NCIT",
+            "headerTermAccession": "NCIT:C48164"
+          },
+          {
+            "name": "medium volume",
+            "value": "5",
+            "unit": "µl",
+            "description": "volume of medium per culture (as written: 5 ml dYT + Amp medium)"
+          },
+          {
+            "name": "incubation temperature",
+            "value": "37",
+            "unit": "°C",
+            "description": "incubation temperature of the cultures"
+          },
+          {
+            "name": "incubation duration",
+            "value": "overnight",
+            "unit": "",
+            "description": "incubation time of the cultures"
+          },
+          {
+            "name": "shaking condition",
+            "value": "rotating wheel",
+            "unit": "",
+            "description": "agitation during incubation"
+          }
+        ],
+        "outputs": [
+          "pUX782_culture",
+          "pUX783_culture",
+          "pUX784_culture",
+          "pUX785_culture",
+          "pUX786_culture",
+          "pUX787_culture"
+        ]
+      },
+      {
+        "name": "Miniprep of Plasmid DNA",
+        "description": "Plasmid isolation from the E. coli cultures on 2026-02-12 (method reference: elabftw experiment id 24292), followed by 1:6 dilution of each DNA preparation to obtain the holy stock. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX782_culture",
+          "pUX783_culture",
+          "pUX784_culture",
+          "pUX785_culture",
+          "pUX786_culture",
+          "pUX787_culture"
+        ],
+        "parameters": [
+          {
+            "name": "miniprep date",
+            "value": "2026-02-12",
+            "unit": "",
+            "description": "date of plasmid isolation"
+          },
+          {
+            "name": "DNA concentration after miniprep",
+            "value": [
+              "410",
+              "400",
+              "400",
+              "290",
+              "410",
+              "360"
+            ],
+            "unit": "ng/µl",
+            "description": "measured DNA concentration of each miniprep"
+          },
+          {
+            "name": "dilution",
+            "value": "1:6",
+            "unit": "",
+            "description": "dilution applied to each DNA preparation to make the holy stock"
+          },
+          {
+            "name": "DNA concentration of holy stock",
+            "value": [
+              "68",
+              "66",
+              "66",
+              "48",
+              "68",
+              "60"
+            ],
+            "unit": "ng/µl",
+            "description": "DNA concentration after 1:6 dilution"
+          }
+        ],
+        "outputs": [
+          "pUX782 plasmid DNA (holy stock)",
+          "pUX783 plasmid DNA (holy stock)",
+          "pUX784 plasmid DNA (holy stock)",
+          "pUX785 plasmid DNA (holy stock)",
+          "pUX786 plasmid DNA (holy stock)",
+          "pUX787 plasmid DNA (holy stock)"
+        ]
+      },
+      {
+        "name": "Sequencing (Microsynth) - First Attempt",
+        "description": "Plasmid sequencing submitted to Microsynth on 2026-02-12; pUX782 was confirmed by sequencing, while sequencing of pUX783-787 with primer oXA335 failed and had to be repeated. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX782 plasmid DNA (holy stock)",
+          "pUX783 plasmid DNA (holy stock)",
+          "pUX784 plasmid DNA (holy stock)",
+          "pUX785 plasmid DNA (holy stock)",
+          "pUX786 plasmid DNA (holy stock)",
+          "pUX787 plasmid DNA (holy stock)"
+        ],
+        "parameters": [
+          {
+            "name": "sequencing date",
+            "value": "2026-02-12",
+            "unit": "",
+            "description": "date of first sequencing submission"
+          },
+          {
+            "name": "sequencing service",
+            "value": "Microsynth",
+            "unit": "",
+            "description": "external sequencing provider"
+          },
+          {
+            "name": "DNA amount submitted",
+            "value": "480-1200",
+            "unit": "ng",
+            "description": "plasmid DNA amount per sequencing reaction"
+          },
+          {
+            "name": "primer volume option 1",
+            "value": "3",
+            "unit": "µl",
+            "description": "20 µM primer added (1:5 dilution)"
+          },
+          {
+            "name": "primer volume option 2",
+            "value": "6",
+            "unit": "µl",
+            "description": "10 µM primer added (1:10 dilution)"
+          },
+          {
+            "name": "primer volume option 3",
+            "value": "12",
+            "unit": "µl",
+            "description": "5 µM primer added (1:20 dilution)"
+          },
+          {
+            "name": "final reaction volume",
+            "value": "15",
+            "unit": "µl",
+            "description": "total sequencing reaction volume adjusted with H2O"
+          },
+          {
+            "name": "primer 1",
+            "value": [
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333",
+              "oXA333"
+            ],
+            "unit": "",
+            "description": "first sequencing primer"
+          },
+          {
+            "name": "primer 2",
+            "value": [
+              "oXA039",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": "",
+            "description": "second sequencing primer"
+          },
+          {
+            "name": "result",
+            "value": [
+              "confirmed by sequencing",
+              "sequencing with oXA335 failed, needs to be repeated",
+              "sequencing with oXA335 failed, needs to be repeated",
+              "sequencing with oXA335 failed, needs to be repeated",
+              "sequencing with oXA335 failed, needs to be repeated",
+              "sequencing with oXA335 failed, needs to be repeated"
+            ],
+            "unit": "",
+            "description": "sequencing outcome per plasmid"
+          }
+        ],
+        "outputs": [
+          "pUX782 sequencing result",
+          "pUX783 sequencing result (failed)",
+          "pUX784 sequencing result (failed)",
+          "pUX785 sequencing result (failed)",
+          "pUX786 sequencing result (failed)",
+          "pUX787 sequencing result (failed)"
+        ]
+      },
+      {
+        "name": "Sequencing (Microsynth) - Repeat of pUX783-787",
+        "description": "Repeat sequencing of pUX783-787 with primer oXA335 at Microsynth on 2026-02-16; all five constructs were confirmed by sequencing. See detailed protocol in: eLabFTW_protocol_71968_Generation_of_pUX782-787.elab2arc.md",
+        "inputs": [
+          "pUX783 plasmid DNA (holy stock)",
+          "pUX784 plasmid DNA (holy stock)",
+          "pUX785 plasmid DNA (holy stock)",
+          "pUX786 plasmid DNA (holy stock)",
+          "pUX787 plasmid DNA (holy stock)"
+        ],
+        "parameters": [
+          {
+            "name": "sequencing date",
+            "value": "2026-02-16",
+            "unit": "",
+            "description": "date of repeat sequencing submission"
+          },
+          {
+            "name": "sequencing service",
+            "value": "Microsynth",
+            "unit": "",
+            "description": "external sequencing provider"
+          },
+          {
+            "name": "DNA amount submitted",
+            "value": "480-1200",
+            "unit": "ng",
+            "description": "plasmid DNA amount per sequencing reaction"
+          },
+          {
+            "name": "primer volume option 1",
+            "value": "3",
+            "unit": "µl",
+            "description": "20 µM primer added (1:5 dilution)"
+          },
+          {
+            "name": "primer volume option 2",
+            "value": "6",
+            "unit": "µl",
+            "description": "10 µM primer added (1:10 dilution)"
+          },
+          {
+            "name": "primer volume option 3",
+            "value": "12",
+            "unit": "µl",
+            "description": "5 µM primer added (1:20 dilution)"
+          },
+          {
+            "name": "final reaction volume",
+            "value": "15",
+            "unit": "µl",
+            "description": "total sequencing reaction volume adjusted with H2O"
+          },
+          {
+            "name": "primer",
+            "value": [
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335",
+              "oXA335"
+            ],
+            "unit": "",
+            "description": "sequencing primer used for the repeat sequencing"
+          },
+          {
+            "name": "result",
+            "value": [
+              "confirmed by sequencing",
+              "confirmed by sequencing",
+              "confirmed by sequencing",
+              "confirmed by sequencing",
+              "confirmed by sequencing"
+            ],
+            "unit": "",
+            "description": "sequencing outcome per plasmid"
+          }
+        ],
+        "outputs": [
+          "pUX783 confirmed sequencing result",
+          "pUX784 confirmed sequencing result",
+          "pUX785 confirmed sequencing result",
+          "pUX786 confirmed sequencing result",
+          "pUX787 confirmed sequencing result"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1168 @@
+{
+  "caseId": "biolector034",
+  "label": "#73918 BioLector-034",
+  "model": "MiniMax-M3.1-Flash",
+  "mode": "automatic_v8",
+  "llmData": {
+    "samples": [
+      {
+        "name": "UMa133",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX264",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX266",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX268",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX271",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX275",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX318",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX350",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX351",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX352",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX373",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "UX446",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UMa133",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX264",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX266",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX268",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX271",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX275",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX318",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX350",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX351",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX352",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX373",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-09_UX446",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-09",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UMa133",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UMa133",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX264",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX264",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX266",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX266",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX268",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX268",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX271",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX271",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX275",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX275",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX318",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX318",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX350",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX350",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX351",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX351",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX352",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX352",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX373",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX373",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "2026-03-10_UX446",
+        "organism": "",
+        "characteristics": [
+          {
+            "category": "Strain",
+            "value": "UX446",
+            "unit": "",
+            "headerTermSource": "EFO",
+            "headerTermAccession": "EFO:0005135"
+          },
+          {
+            "category": "Run date",
+            "value": "2026-03-10",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "protocols": [
+      {
+        "name": "Verduyn medium with N-limitation preparation",
+        "inputs": [
+          "Verduyn medium components"
+        ],
+        "outputs": [
+          "N-limited Verduyn medium"
+        ],
+        "parameters": [
+          {
+            "name": "Glucose volume",
+            "value": "20",
+            "unit": "mL"
+          },
+          {
+            "name": "Glucose stock concentration",
+            "value": "50",
+            "unit": "%"
+          },
+          {
+            "name": "Glucose final concentration",
+            "value": "5",
+            "unit": "%"
+          },
+          {
+            "name": "MES buffer pH",
+            "value": "7",
+            "unit": ""
+          },
+          {
+            "name": "MES buffer volume",
+            "value": "40",
+            "unit": "mL"
+          },
+          {
+            "name": "MES buffer stock concentration",
+            "value": "1",
+            "unit": "M"
+          },
+          {
+            "name": "MES buffer final concentration",
+            "value": "0.2",
+            "unit": "M"
+          },
+          {
+            "name": "KH2PO4 volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "KH2PO4 stock concentration",
+            "value": "50",
+            "unit": "g/L"
+          },
+          {
+            "name": "KH2PO4 final concentration",
+            "value": "0.5",
+            "unit": "g/L"
+          },
+          {
+            "name": "(NH4)2SO4 volume",
+            "value": "1",
+            "unit": "mL"
+          },
+          {
+            "name": "(NH4)2SO4 stock concentration",
+            "value": "100",
+            "unit": "g/L"
+          },
+          {
+            "name": "(NH4)2SO4 final concentration",
+            "value": "0.5",
+            "unit": "g/L"
+          },
+          {
+            "name": "MgSO4 x 7 H2O volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "MgSO4 x 7 H2O stock concentration",
+            "value": "20",
+            "unit": "g/L"
+          },
+          {
+            "name": "MgSO4 x 7 H2O final concentration",
+            "value": "0.2",
+            "unit": "g/L"
+          },
+          {
+            "name": "FeCl3 x 6 H2O volume",
+            "value": "2",
+            "unit": "mL"
+          },
+          {
+            "name": "FeCl3 x 6 H2O stock concentration",
+            "value": "1",
+            "unit": "g/L"
+          },
+          {
+            "name": "FeCl3 x 6 H2O final concentration",
+            "value": "0.01",
+            "unit": "g/L"
+          },
+          {
+            "name": "Trace element solution volume",
+            "value": "0.2",
+            "unit": "mL"
+          },
+          {
+            "name": "Trace element solution stock concentration",
+            "value": "1000",
+            "unit": "×"
+          },
+          {
+            "name": "Trace element solution final concentration",
+            "value": "1",
+            "unit": "×"
+          },
+          {
+            "name": "MilliQ H2O volume",
+            "value": "132.8",
+            "unit": "mL"
+          },
+          {
+            "name": "Total medium volume",
+            "value": "200",
+            "unit": "mL"
+          },
+          {
+            "name": "Sterilization",
+            "value": "sterile-filtered",
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "Preculture preparation",
+        "inputs": [
+          "UMa133",
+          "UX264",
+          "UX266",
+          "UX268",
+          "UX271",
+          "UX275",
+          "UX318",
+          "UX350",
+          "UX351",
+          "UX352",
+          "UX373",
+          "UX446"
+        ],
+        "outputs": [
+          "2026-03-09_UMa133",
+          "2026-03-09_UX264",
+          "2026-03-09_UX266",
+          "2026-03-09_UX268",
+          "2026-03-09_UX271",
+          "2026-03-09_UX275",
+          "2026-03-09_UX318",
+          "2026-03-09_UX350",
+          "2026-03-09_UX351",
+          "2026-03-09_UX352",
+          "2026-03-09_UX373",
+          "2026-03-09_UX446"
+        ],
+        "parameters": [
+          {
+            "name": "Preculture volume",
+            "value": "3",
+            "unit": "mL"
+          },
+          {
+            "name": "Preculture medium",
+            "value": "CM+Glc",
+            "unit": ""
+          },
+          {
+            "name": "Preculture temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Preculture duration",
+            "value": "overnight",
+            "unit": ""
+          },
+          {
+            "name": "Incubation condition",
+            "value": "rotating wheel",
+            "unit": ""
+          }
+        ],
+        "factors": []
+      },
+      {
+        "name": "Main culture inoculation and incubation",
+        "inputs": [
+          "2026-03-09_UMa133",
+          "2026-03-09_UX264",
+          "2026-03-09_UX266",
+          "2026-03-09_UX268",
+          "2026-03-09_UX271",
+          "2026-03-09_UX275",
+          "2026-03-09_UX318",
+          "2026-03-09_UX350",
+          "2026-03-09_UX351",
+          "2026-03-09_UX352",
+          "2026-03-09_UX373",
+          "2026-03-09_UX446"
+        ],
+        "outputs": [
+          "UMa133",
+          "UX264",
+          "UX266",
+          "UX268",
+          "UX271",
+          "UX275",
+          "UX318",
+          "UX350",
+          "UX351",
+          "UX352",
+          "UX373",
+          "UX446"
+        ],
+        "parameters": [
+          {
+            "name": "Main culture volume",
+            "value": "4",
+            "unit": "mL"
+          },
+          {
+            "name": "Start OD600",
+            "value": "0.2",
+            "unit": ""
+          },
+          {
+            "name": "PBS volume for OD600 measurement",
+            "value": "160",
+            "unit": "µL"
+          },
+          {
+            "name": "Culture volume for OD600 measurement",
+            "value": "40",
+            "unit": "µL"
+          },
+          {
+            "name": "OD600 measurement dilution",
+            "value": "1:5",
+            "unit": ""
+          },
+          {
+            "name": "Incubation temperature",
+            "value": "28",
+            "unit": "°C"
+          },
+          {
+            "name": "Incubation duration",
+            "value": "8",
+            "unit": "h"
+          },
+          {
+            "name": "Incubation condition",
+            "value": "rotating wheel",
+            "unit": ""
+          },
+          {
+            "name": "OD600 of precultures",
+            "value": [
+              "10.53",
+              "10.40",
+              "12.00",
+              "11.69",
+              "11.60",
+              "11.47",
+              "11.79",
+              "10.58",
+              "11.58",
+              "11.27",
+              "10.02",
+              "10.78"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Inoculation volume",
+            "value": [
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl",
+              "80 µl"
+            ],
+            "unit": ""
+          }
+        ],
+        "factors": [],
+        "rowSource": {
+          "table": "T2",
+          "columnMap": {
+            "": "output",
+            "OD600 of the precultures ([Tecan measurement](experiments.php?mode=view&id=56629))": "param:OD600 of precultures",
+            "Inoculation volume": "param:Inoculation volume"
+          }
+        },
+        "_materializedFrom": "T2"
+      },
+      {
+        "name": "BioLector growth experiment setup",
+        "inputs": [
+          "2026-03-10_UMa133",
+          "2026-03-10_UX264",
+          "2026-03-10_UX266",
+          "2026-03-10_UX268",
+          "2026-03-10_UX271",
+          "2026-03-10_UX275",
+          "2026-03-10_UX318",
+          "2026-03-10_UX350",
+          "2026-03-10_UX351",
+          "2026-03-10_UX352",
+          "2026-03-10_UX373",
+          "2026-03-10_UX446"
+        ],
+        "outputs": [
+          "UMa133",
+          "UX264",
+          "UX266",
+          "UX268",
+          "UX271",
+          "UX275",
+          "UX318",
+          "UX350",
+          "UX351",
+          "UX352",
+          "UX373",
+          "UX446"
+        ],
+        "parameters": [
+          {
+            "name": "BioLector plate format",
+            "value": "48 round well",
+            "unit": ""
+          },
+          {
+            "name": "Medium volume per well",
+            "value": "1.2",
+            "unit": "mL"
+          },
+          {
+            "name": "OD600 measurement volume",
+            "value": "200",
+            "unit": "µL"
+          },
+          {
+            "name": "Target OD600",
+            "value": "0.1",
+            "unit": ""
+          },
+          {
+            "name": "OD600 of main cultures",
+            "value": [
+              "0.75",
+              "0.70",
+              "0.74",
+              "0.75",
+              "0.83",
+              "0.69",
+              "0.72",
+              "0.73",
+              "0.73",
+              "0.74",
+              "0.69",
+              "0.76"
+            ],
+            "unit": ""
+          },
+          {
+            "name": "Volume for 1.5 mL with OD600 = 0.1",
+            "value": [
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl",
+              "250 µl"
+            ],
+            "unit": "µl"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Carbon source",
+            "value": "Verduyn with N-limitation, Verduyn + 1% Glucose, Verduyn + 1% Arabinose, Verduyn + 1% Maltose",
+            "unit": ""
+          },
+          {
+            "name": "Well position correction",
+            "value": "B01 and B02 contained UX271; C01 and C02 contained UX351",
+            "unit": ""
+          }
+        ],
+        "rowSource": {
+          "table": "T3",
+          "columnMap": {
+            "": "output",
+            "OD600 of the main cultures ([Tecan measurement](experiments.php?mode=view&id=56629))": "param:OD600 of main cultures",
+            "Volume for 1.5 ml with OD600 = 0.1 [µl]": "param:Volume for 1.5 mL with OD600 = 0.1"
+          }
+        },
+        "_materializedFrom": "T3"
+      },
+      {
+        "name": "Addition of glucose, maltose or arabinose",
+        "inputs": [
+          "BioLector_growth_UMa133",
+          "BioLector_growth_UX264",
+          "BioLector_growth_UX266",
+          "BioLector_growth_UX268",
+          "BioLector_growth_UX271",
+          "BioLector_growth_UX275",
+          "BioLector_growth_UX318",
+          "BioLector_growth_UX350",
+          "BioLector_growth_UX351",
+          "BioLector_growth_UX352",
+          "BioLector_growth_UX373",
+          "BioLector_growth_UX446"
+        ],
+        "outputs": [
+          "BioLector_growth_UMa133_sugar_added",
+          "BioLector_growth_UX264_sugar_added",
+          "BioLector_growth_UX266_sugar_added",
+          "BioLector_growth_UX268_sugar_added",
+          "BioLector_growth_UX271_sugar_added",
+          "BioLector_growth_UX275_sugar_added",
+          "BioLector_growth_UX318_sugar_added",
+          "BioLector_growth_UX350_sugar_added",
+          "BioLector_growth_UX351_sugar_added",
+          "BioLector_growth_UX352_sugar_added",
+          "BioLector_growth_UX373_sugar_added",
+          "BioLector_growth_UX446_sugar_added"
+        ],
+        "parameters": [
+          {
+            "name": "Time before sugar addition",
+            "value": "24",
+            "unit": "h"
+          },
+          {
+            "name": "Sugar solution volume per well",
+            "value": "60",
+            "unit": "µL"
+          },
+          {
+            "name": "Sugar solution concentration",
+            "value": "25",
+            "unit": "%"
+          },
+          {
+            "name": "Final sugar concentration",
+            "value": "1",
+            "unit": "%"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Added sugar",
+            "value": "Glucose, Maltose, Arabinose",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "name": "Addition of nitrogen",
+        "inputs": [
+          "BioLector_growth_UMa133_sugar_added",
+          "BioLector_growth_UX264_sugar_added",
+          "BioLector_growth_UX266_sugar_added",
+          "BioLector_growth_UX268_sugar_added",
+          "BioLector_growth_UX271_sugar_added",
+          "BioLector_growth_UX275_sugar_added",
+          "BioLector_growth_UX318_sugar_added",
+          "BioLector_growth_UX350_sugar_added",
+          "BioLector_growth_UX351_sugar_added",
+          "BioLector_growth_UX352_sugar_added",
+          "BioLector_growth_UX373_sugar_added",
+          "BioLector_growth_UX446_sugar_added"
+        ],
+        "outputs": [
+          "BioLector_growth_UMa133_nitrogen_added",
+          "BioLector_growth_UX264_nitrogen_added",
+          "BioLector_growth_UX266_nitrogen_added",
+          "BioLector_growth_UX268_nitrogen_added",
+          "BioLector_growth_UX271_nitrogen_added",
+          "BioLector_growth_UX275_nitrogen_added",
+          "BioLector_growth_UX318_nitrogen_added",
+          "BioLector_growth_UX350_nitrogen_added",
+          "BioLector_growth_UX351_nitrogen_added",
+          "BioLector_growth_UX352_nitrogen_added",
+          "BioLector_growth_UX373_nitrogen_added",
+          "BioLector_growth_UX446_nitrogen_added"
+        ],
+        "parameters": [
+          {
+            "name": "Time before nitrogen addition",
+            "value": "45",
+            "unit": "h"
+          },
+          {
+            "name": "(NH4)2SO4 solution volume per well",
+            "value": "60",
+            "unit": "µL"
+          },
+          {
+            "name": "(NH4)2SO4 addition concentration",
+            "value": "25",
+            "unit": "g/L"
+          },
+          {
+            "name": "Final (NH4)2SO4 concentration",
+            "value": "1",
+            "unit": "g/L"
+          },
+          {
+            "name": "Stock dilution",
+            "value": "1:4",
+            "unit": ""
+          },
+          {
+            "name": "Stock concentration",
+            "value": "100",
+            "unit": "g/L"
+          },
+          {
+            "name": "Sterile H2O control volume per well",
+            "value": "60",
+            "unit": "µL"
+          }
+        ],
+        "factors": [
+          {
+            "name": "Nitrogen addition",
+            "value": "(NH4)2SO4 versus sterile H2O control",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "assayMetadata": {
+      "measurementType": {
+        "name": "OD600 growth measurement"
+      },
+      "technologyType": {
+        "name": "BioLector"
+      }
+    }
+  }
+}
