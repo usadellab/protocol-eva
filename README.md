@@ -33,7 +33,9 @@ protocol-eva/
 │
 ├── s11-manual-annotation/       # October 2026 Prompt v6 baseline against curator annotations
 │
-└── s11-v8-evaluation/           # December 2026 Prompt v8, Automatic/Fast/Thorough modes, local oMLX, & #70 stress test
+├── s11-v8-evaluation/           # December 2026 Prompt v8, Automatic/Fast/Thorough modes, local oMLX, & #70 stress test
+│
+└── fair-evaluation/             # Part A FAIR evaluation hub (links to nfdi4plants/elab2arc/fair_evaluation)
 ```
 
 ## s11-manual-annotation
@@ -65,7 +67,13 @@ December 2026 evaluation covering:
 </details>
 
 ## FAIR Self-Assessment (Part A)
-The software-coupled 20-ARC (115 assays, 33 ISA-JSON packages, `isatools` + ARC 2.0 validation, 5-level RDA FAIR scoring) evaluation lives in [`nfdi4plants/elab2arc/fair_evaluation`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation), where unit tests enforce 33/33 parity with the browser evaluator.
+See [`fair-evaluation/README.md`](fair-evaluation/README.md) for the local hub, summary tables, and links to all `33` validated ISA-JSON packages hosted in [`nfdi4plants/elab2arc/fair_evaluation`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation) (verified by `6/6` JS↔Python parity tests in [`tests/unit/fair-evaluator.test.js`](https://github.com/nfdi4plants/elab2arc/blob/main/tests/unit/fair-evaluator.test.js)):
+
+| Evaluation Layer | Corpus Scope & Result | Primary Artifact |
+|---|---|---|
+| **Layer 1: ISA-API Structural & Semantic** | **`0/33`** ISA-JSON validation errors (`isatools`, `115` assays, `1,059` processes, `5,663` parameters, `3,160` units, `757` terms) | [`FAIR_EVALUATION_REPORT.md`](https://github.com/nfdi4plants/elab2arc/blob/main/fair_evaluation/FAIR_EVALUATION_REPORT.md) |
+| **Layer 2: ARC 2.0 / `invenio@3.2.0` Packaging** | **`17/17`** built ARCs satisfy canonical ARC layout & Invenio validation metadata (`0/17` auto-LICENSE, preserving explicit author choice) | [`generated/`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation/generated) |
+| **Layer 3: Symmetric 5-Level RDA FAIR Maturity** | Curated 5 ELNs: **`36.1% → 47.2% → 82.8%`** intrinsic (**`83.0%`** live DataHUB); Full 20-ARC corpus **`76.3%`** live (`81.4%` across `13` paired LLM builds) | [`fair_evaluation_results.json`](https://github.com/nfdi4plants/elab2arc/blob/main/fair_evaluation/fair_evaluation_results.json) & [`evaluate_fair.py`](https://github.com/nfdi4plants/elab2arc/blob/main/fair_evaluation/evaluate_fair.py) |
 
 ## Quick Start
 

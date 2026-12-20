@@ -163,6 +163,7 @@ def main():
     for extra in (
         REPO_ROOT / ".gitignore",
         REPO_ROOT / "README.md",
+        REPO_ROOT / "fair-evaluation" / "README.md",
         REPO_ROOT / "scripts" / "test_datafile_prompt.py",
         REPO_ROOT / "scripts" / "test_target_protocol.py",
     ):

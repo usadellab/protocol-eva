@@ -450,47 +450,51 @@ def make_fig3():
 
     style_axes(axB, grid_axis="x")
     rows_b = [
-        ("Curated 5 ELNs (Raw)",     None, 36.1, 50.0),
-        ("Curated 5 ELNs (Det.)",    35.0, 47.2, 61.7),
-        ("4 Multi-ELN (Det.)",       37.1, 50.7, 63.7),
-        ("protocols.io 70 (LLM)",    None, 77.8, 80.0),
-        ("Stress #70 (LLM)",         None, 83.3, 83.3),
-        ("Curated 5 ELNs (LLM)",     54.7, 82.8, 83.0),
+        ("Raw eLabFTW (5 + #70)",    None, 36.1, 50.0, True),
+        ("Curated 5 + #70 (Det.)",   35.0, 47.2, 61.7, False),
+        ("4 Multi-ELN (Det.)",       37.1, 50.7, 63.7, False),
+        ("protocols.io 70 (LLM)",    51.7, 77.8, 80.0, False),
+        ("Stress #70 (LLM)",         55.0, 83.3, 83.3, False),
+        ("Curated 5 ELNs (LLM)",     54.7, 82.8, 83.0, False),
     ]
     yb = np.arange(len(rows_b))
-    for i, (_, loc15, intr9, live15) in enumerate(rows_b):
-        vals_row = [v for v in (loc15, intr9, live15) if v is not None]
+    for i, (_, loc15, intr9, host15, is_raw_host) in enumerate(rows_b):
+        vals_row = [v for v in (loc15, intr9, host15) if v is not None]
         axB.plot([min(vals_row), max(vals_row)], [i, i], color="#999999", linewidth=1.1, zorder=2)
         if loc15 is not None:
             axB.scatter([loc15], [i], s=32, facecolors="white", edgecolors=C_GRAY, linewidths=1.0, marker="o", zorder=4)
             axB.text(loc15 - 2.3, i, f"{loc15:.1f}", ha="right", va="center", fontsize=5.8, color=C_MUTED)
-        if abs(live15 - intr9) < 0.6:
+        if is_raw_host:
             axB.scatter([intr9], [i], s=34, c=C_M4, edgecolors="#005E44", linewidths=0.6, marker="D", zorder=4)
-            axB.scatter([live15 + 0.4], [i], s=32, c=C_GEMINI, edgecolors="#004670", linewidths=0.6, marker="s", zorder=5)
-            axB.text(live15 + 2.4, i, f"{intr9:.1f} / {live15:.1f}", ha="left", va="center", fontsize=5.8, fontweight="bold", color=C_GEMINI)
+            axB.scatter([host15], [i], s=36, c=C_OPUS, edgecolors="#7D3600", linewidths=0.6, marker="^", zorder=5)
+            axB.text(intr9 - 2.3, i, f"{intr9:.1f}", ha="right", va="center", fontsize=5.8, color="#005E44")
+            axB.text(host15 + 2.3, i, f"{host15:.1f}", ha="left", va="center", fontsize=5.9, fontweight="bold", color=C_OPUS)
+        elif abs(host15 - intr9) < 0.6:
+            axB.scatter([intr9], [i], s=34, c=C_M4, edgecolors="#005E44", linewidths=0.6, marker="D", zorder=4)
+            axB.scatter([host15 + 0.4], [i], s=32, c=C_GEMINI, edgecolors="#004670", linewidths=0.6, marker="s", zorder=5)
+            axB.text(host15 + 2.4, i, f"{intr9:.1f} / {host15:.1f}", ha="left", va="center", fontsize=5.8, fontweight="bold", color=C_GEMINI)
         else:
             axB.scatter([intr9], [i], s=34, c=C_M4, edgecolors="#005E44", linewidths=0.6, marker="D", zorder=4)
-            axB.scatter([live15], [i], s=34, c=C_GEMINI, edgecolors="#004670", linewidths=0.6, marker="s", zorder=5)
-            if loc15 is None and (live15 - intr9) >= 5.0:
-                axB.text(intr9 - 3.0, i, f"{intr9:.1f}", ha="right", va="center", fontsize=5.8, color="#005E44")
-            else:
-                axB.text(intr9, i + 0.25, f"{intr9:.1f}", ha="center", va="bottom", fontsize=5.8, color="#005E44")
-            axB.text(live15 + 2.3, i, f"{live15:.1f}", ha="left", va="center", fontsize=5.9, fontweight="bold", color=C_GEMINI)
+            axB.scatter([host15], [i], s=34, c=C_GEMINI, edgecolors="#004670", linewidths=0.6, marker="s", zorder=5)
+            x_intr_lbl = intr9 - 1.0 if abs(host15 - intr9) < 3.0 else intr9
+            axB.text(x_intr_lbl, i + 0.25, f"{intr9:.1f}", ha="center", va="bottom", fontsize=5.8, color="#005E44")
+            axB.text(host15 + 2.3, i, f"{host15:.1f}", ha="left", va="center", fontsize=5.9, fontweight="bold", color=C_GEMINI)
 
     axB.set_yticks(yb)
-    axB.set_yticklabels([r[0] for r in rows_b], fontsize=6.3)
-    axB.set_xlim(22, 107)
+    axB.set_yticklabels([r[0] for r in rows_b], fontsize=6.1)
+    axB.set_xlim(20, 108)
     axB.set_ylim(-0.6, 5.65)
     axB.set_xticks([30, 50, 70, 90])
     axB.set_xlabel("RDA FAIR score (%)")
-    axB.set_title("Local vs. Intrinsic vs. Live Host", loc="left", pad=8)
+    axB.set_title("Local vs. Intrinsic vs. Hosted", loc="left", pad=8)
 
     handles_b = [
         Line2D([0], [0], marker="o", color="w", markerfacecolor="white", markeredgecolor=C_GRAY, markeredgewidth=1.0, markersize=5.2, label="Local Git (15)"),
         Line2D([0], [0], marker="D", color="w", markerfacecolor=C_M4, markeredgecolor="#005E44", markersize=5.2, label="Intrinsic (9)"),
         Line2D([0], [0], marker="s", color="w", markerfacecolor=C_GEMINI, markeredgecolor="#004670", markersize=5.2, label="Live DataHUB (15)"),
+        Line2D([0], [0], marker="^", color="w", markerfacecolor=C_OPUS, markeredgecolor="#7D3600", markersize=5.2, label="eLabFTW host (15)"),
     ]
-    axB.legend(handles=handles_b, loc="upper center", bbox_to_anchor=(0.45, -0.18), ncol=3, fontsize=5.6, columnspacing=0.6, handletextpad=0.3)
+    axB.legend(handles=handles_b, loc="upper center", bbox_to_anchor=(0.48, -0.18), ncol=2, fontsize=5.5, columnspacing=0.9, handletextpad=0.35)
     add_panel_label(axB, "B", x=-0.42, y=1.06)
 
     save_pub_figure(fig, "Fig3_fair_maturity_audit")

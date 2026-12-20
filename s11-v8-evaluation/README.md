@@ -6,7 +6,7 @@ This folder complements [`../s11-manual-annotation/`](../s11-manual-annotation/)
 - **Three conversion modes** (**Fast** 1-shot, **Automatic** 2-step `hybrid_fast` default, and **Thorough** multi-turn tool loop) plus **on-device Apple Silicon `oMLX`** (`Inkling-2-Mini-4bit`, `0` bytes uploaded)
 
 > **Looking for the 20-ARC FAIR self-assessment (Part A)?**
-> The 3-layer FAIR evaluation pipeline (`115` assays, `33` ISA-JSON packages, `isatools` + ARC 2.0 validation, and 5-level RDA FAIR scoring) lives in the software repository at [`nfdi4plants/elab2arc/fair_evaluation`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation), where unit tests enforce exact 33/33 parity with the browser evaluator.
+> See [`../fair-evaluation/README.md`](../fair-evaluation/README.md) for the summary hub or open the canonical suite in [`nfdi4plants/elab2arc/fair_evaluation`](https://github.com/nfdi4plants/elab2arc/tree/main/fair_evaluation) ([`FAIR_EVALUATION_REPORT.md`](https://github.com/nfdi4plants/elab2arc/blob/main/fair_evaluation/FAIR_EVALUATION_REPORT.md) · [`fair_evaluation_results.json`](https://github.com/nfdi4plants/elab2arc/blob/main/fair_evaluation/fair_evaluation_results.json)), where unit tests enforce `33/33` exact parity with the browser evaluator.
 
 ---
 
