@@ -12,8 +12,8 @@ This folder complements [`../s11-manual-annotation/`](../s11-manual-annotation/)
 
 ## Visual Overview
 
-![Figure 1: Model progression, scaling across notebook complexity, 5-level FAIR content gain, and speed–cost–accuracy Pareto frontier](figures/Fig1_main_overview.png)
-*Figure 1 (`v8†` / `oMLX†` `n = 1`; `v6*` `n = 3` Record F1): End-to-end extraction scaling across complexity tiers, 5-level intrinsic FAIR content gain (9 indicators), and runtime–cost–accuracy frontier ([PDF](figures/Fig1_main_overview.pdf) · [SVG](figures/Fig1_main_overview.svg) · [generator](figures/generate_bioinformatics_figures.py) · [full captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Benchmark Figure B1: Extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score, runtime and cost](figures/Fig1_main_overview.png)
+*Benchmark Figure B1 (prompt v8, one run per entry, n = 1; F1 = Strict Cell F1 over (value, unit) pairs): extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score and runtime and cost. The prompt-v6 benchmark uses Record F1 and is not comparable ([PDF](figures/Fig1_main_overview.pdf) · [SVG](figures/Fig1_main_overview.svg) · [full caption](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
 ---
 
@@ -49,7 +49,7 @@ All values below are recomputed offline by [`scripts/verify_tables.py`](scripts/
 | **MiniMax-M3.1-Flash** | Agent (`pre-v8`, `2026-12-10`)* | 0.918 | 0.711 | 0.933 | 0.853 | 0.843 | 85.7% | 87.5% | 0.852 | 0.464 | 0.301 | 234.2 s | $0.0292 |
 | **MiniMax-M3.1-Flash** | Fast (`v8†`, `eab1193`) | 0.927 | 0.930 | 0.333 | 0.841 | 0.811 | 80.8% | 85.0% | 0.768 | 0.453 | 0.408 | **42.5 s** | $0.0088 |
 
-*\† Replicate & provenance notes:* Each `v8†` and `oMLX†` configuration was evaluated once per notebook (**`n = 1`**, no run-to-run variance estimated; the `n = 3` repeatability benchmark in Figure 4A applies to the October 2026 Prompt `v6` baseline in `../s11-manual-annotation/`). In `Claude-Opus-5-5` Fast `v8†`, `#85318`, `#73918`, and `#51585` ran via the `agy` bridge (`claude-opus-5-5-high`) while `#71968` and `#72729` ran via `claude -p` (`claude-opus-5-5`; per-entry transport is recorded in [`results/run_metadata.json`](results/run_metadata.json)). In `MiniMax-M3.1-Flash` Automatic `v8†`, `#72729` (`ux511`) had `validationOk = false` (`repairAccepted = true`, `0.795` F1, recorded in `validation_ok` in `results/runs_5primary_v8.csv`); both pre-v8 runs (`agent_dec10`, `omlx_automatic`) have `assay_metadata_count = 0`. In the 2026-12-10 `pre-v8` multi-turn Agent run on `#71968`, a transient upstream stream error triggered automatic `oneshot_fallback` cleanly; see [`results/run_metadata.json`](results/run_metadata.json).
+*\† Replicate & provenance notes:* Each `v8†` and `oMLX†` configuration was evaluated once per notebook (**`n = 1`**, no run-to-run variance estimated; the `n = 3` repeatability benchmark in Benchmark Figure B4A applies to the October 2026 Prompt `v6` baseline in `../s11-manual-annotation/`). In `Claude-Opus-5-5` Fast `v8†`, `#85318`, `#73918`, and `#51585` ran via the `agy` bridge (`claude-opus-5-5-high`) while `#71968` and `#72729` ran via `claude -p` (`claude-opus-5-5`; per-entry transport is recorded in [`results/run_metadata.json`](results/run_metadata.json)). In `MiniMax-M3.1-Flash` Automatic `v8†`, `#72729` (`ux511`) had `validationOk = false` (`repairAccepted = true`, `0.795` F1, recorded in `validation_ok` in `results/runs_5primary_v8.csv`); both pre-v8 runs (`agent_dec10`, `omlx_automatic`) have `assay_metadata_count = 0`. In the 2026-12-10 `pre-v8` multi-turn Agent run on `#71968`, a transient upstream stream error triggered automatic `oneshot_fallback` cleanly; see [`results/run_metadata.json`](results/run_metadata.json).
 
 ---
 
@@ -69,16 +69,16 @@ Source files in [`datasets/protocol_inputs/glucose.md`](datasets/protocol_inputs
 
 ---
 
-## Publication Figures (Figures 2–4)
+## Further Benchmark Figures (B2-B4)
 
-![Figure 2: Per-notebook strict cell F1 matrix and #70 multi-month stress decomposition](figures/Fig2_extraction_matrix_stress70.png)
-*Figure 2 (`†` `n = 1`): Per-notebook Strict `(Value, Unit)` Cell F1 (framed cells indicate column leaders at displayed 2-decimal precision) and metric decomposition on `#70` across 5 of 7 evaluated configurations ([PDF](figures/Fig2_extraction_matrix_stress70.pdf) · [SVG](figures/Fig2_extraction_matrix_stress70.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Benchmark Figure B2: Per-notebook strict cell F1 matrix and #70 multi-month stress decomposition](figures/Fig2_extraction_matrix_stress70.png)
+*Benchmark Figure B2 (`†` `n = 1`): Per-notebook Strict `(Value, Unit)` Cell F1 (framed cells indicate column leaders at displayed 2-decimal precision) and metric decomposition on `#70` across 5 of 7 evaluated configurations ([PDF](figures/Fig2_extraction_matrix_stress70.pdf) · [SVG](figures/Fig2_extraction_matrix_stress70.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
-![Figure 3: Symmetric 5-level RDA FAIR maturity across pillars and hosting layers](figures/Fig3_fair_maturity_audit.png)
-*Figure 3: Symmetric 5-level RDA FAIR Data Maturity across pillars (`17` built raw/deterministic ARCs, `13` paired LLM ARCs, and full `20`-ARC corpus mean, `0/33` ISA-API errors) and local Git vs. intrinsic vs. live DataHUB scores ([PDF](figures/Fig3_fair_maturity_audit.pdf) · [SVG](figures/Fig3_fair_maturity_audit.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Benchmark Figure B3: Symmetric 5-level RDA FAIR maturity across pillars and hosting layers](figures/Fig3_fair_maturity_audit.png)
+*Benchmark Figure B3: Symmetric 5-level RDA FAIR Data Maturity across pillars (`17` built raw/deterministic ARCs, `13` paired LLM ARCs, and full `20`-ARC corpus mean, `0/33` ISA-API errors) and local Git vs. intrinsic vs. live DataHUB scores ([PDF](figures/Fig3_fair_maturity_audit.pdf) · [SVG](figures/Fig3_fair_maturity_audit.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
-![Figure 4: v6 run-to-run reproducibility and precision–recall shift to #70 stress](figures/Fig4_reliability_pr_frontier.png)
-*Figure 4: Prompt `v6` run-to-run repeatability (`n = 3` replicates from [`../s11-manual-annotation/`](../s11-manual-annotation/), median `SD = ±0.03`) and Strict Cell Precision–Recall shift from 5-ELN means to `#70` Thorough extractions ([PDF](figures/Fig4_reliability_pr_frontier.pdf) · [SVG](figures/Fig4_reliability_pr_frontier.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Benchmark Figure B4: v6 run-to-run reproducibility and precision–recall shift to #70 stress](figures/Fig4_reliability_pr_frontier.png)
+*Benchmark Figure B4: Prompt `v6` run-to-run repeatability (`n = 3` replicates from [`../s11-manual-annotation/`](../s11-manual-annotation/), median `SD = ±0.03`) and Strict Cell Precision–Recall shift from 5-ELN means to `#70` Thorough extractions ([PDF](figures/Fig4_reliability_pr_frontier.pdf) · [SVG](figures/Fig4_reliability_pr_frontier.svg) · [captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
 ---
 
@@ -90,4 +90,4 @@ Source files in [`datasets/protocol_inputs/glucose.md`](datasets/protocol_inputs
 | `docs/` | [`METHODS.md`](docs/METHODS.md), [`REPRODUCE.md`](docs/REPRODUCE.md), and extracted Prompt `v8` system/one-shot templates in [`docs/prompts/`](docs/prompts/) |
 | `results/` | Recomputed CSV tables, [`sampling_and_pricing.json`](results/sampling_and_pricing.json), [`run_metadata.json`](results/run_metadata.json), and 42 sanitized `outputs/<model_mode>/<case>/{llm.json,isa.assay.xlsx}` pairs |
 | `scripts/` | [`score_v8_benchmark.py`](scripts/score_v8_benchmark.py), [`verify_tables.py`](scripts/verify_tables.py), [`audit_sanitization.py`](scripts/audit_sanitization.py), and portable [`run_v8_benchmark.mjs`](scripts/run_v8_benchmark.mjs) |
-| `figures/` | Oxford *Bioinformatics* publication-ready Figures 1–4 (`.pdf`, `.svg`, `.png`), [`generate_bioinformatics_figures.py`](figures/generate_bioinformatics_figures.py), and [`FIGURE_CAPTIONS_BIOINFORMATICS.md`](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md) |
+| `figures/` | Benchmark Figures B1-B4 (`.pdf`, `.svg`, `.png`), [`generate_bioinformatics_figures.py`](figures/generate_bioinformatics_figures.py), and [`FIGURE_CAPTIONS_BIOINFORMATICS.md`](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md) |
