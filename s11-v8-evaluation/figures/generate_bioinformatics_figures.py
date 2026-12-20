@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Oxford Bioinformatics publication-ready figure collection (Figs 1-4).
+"""Generate the benchmark figures of this repository (Benchmark Figures B1-B4).
 
 All extraction metrics match ../results/summary_table1b.csv, ../results/runs_5primary_v8.csv,
 and ../results/runs_stress70.csv (plus FAIR metrics from nfdi4plants/elab2arc/fair_evaluation).
@@ -107,7 +107,7 @@ def save_pub_figure(fig, stem):
 
 
 def make_fig1():
-    """Figure 1: extraction F1 of the prompt-v8 runs, scaling with entry length, FAIR content score, runtime and cost.
+    """Benchmark Figure B1: extraction F1 of the prompt-v8 runs, scaling with entry length, FAIR content score, runtime and cost.
 
     All F1 values are Strict Cell F1: unique (value, unit) pairs compared with the manual annotation
     (a pair counts as correct if value and unit match). The prompt-v6 benchmark (Supplementary File S2)
