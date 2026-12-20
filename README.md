@@ -47,8 +47,8 @@ December 2026 evaluation covering:
 - **Offline verification (Python 3.12+):** `cd s11-v8-evaluation && python3.13 scripts/verify_tables.py && python3.13 scripts/audit_sanitization.py`.
 - See [`s11-v8-evaluation/README.md`](s11-v8-evaluation/README.md).
 
-![Figure 1: Model progression, scaling across notebook complexity, 5-level FAIR content gain, and speed–cost–accuracy Pareto frontier](s11-v8-evaluation/figures/Fig1_main_overview.png)
-*Figure 1 (`v8†` / `oMLX†` `n = 1`; `v6*` `n = 3` Record F1): End-to-end extraction scaling, FAIR content gain, and runtime–cost frontier ([PDF](s11-v8-evaluation/figures/Fig1_main_overview.pdf) · [SVG](s11-v8-evaluation/figures/Fig1_main_overview.svg) · [full captions](s11-v8-evaluation/figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Figure 1: Extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score, runtime and cost](s11-v8-evaluation/figures/Fig1_main_overview.png)
+*Figure 1 (prompt v8, one run per entry, n = 1; F1 = Strict Cell F1 over (value, unit) pairs): extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score and runtime and cost. The prompt-v6 benchmark uses Record F1 and is not comparable ([PDF](s11-v8-evaluation/figures/Fig1_main_overview.pdf) · [SVG](s11-v8-evaluation/figures/Fig1_main_overview.svg) · [full caption](s11-v8-evaluation/figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
 <details>
 <summary>Additional publication figures (Figures 2–4: per-notebook matrix &amp; #70 stress, FAIR pillar audit, reproducibility &amp; P–R shift)</summary>

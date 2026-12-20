@@ -12,8 +12,8 @@ This folder complements [`../s11-manual-annotation/`](../s11-manual-annotation/)
 
 ## Visual Overview
 
-![Figure 1: Model progression, scaling across notebook complexity, 5-level FAIR content gain, and speed–cost–accuracy Pareto frontier](figures/Fig1_main_overview.png)
-*Figure 1 (`v8†` / `oMLX†` `n = 1`; `v6*` `n = 3` Record F1): End-to-end extraction scaling across complexity tiers, 5-level intrinsic FAIR content gain (9 indicators), and runtime–cost–accuracy frontier ([PDF](figures/Fig1_main_overview.pdf) · [SVG](figures/Fig1_main_overview.svg) · [generator](figures/generate_bioinformatics_figures.py) · [full captions](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
+![Figure 1: Extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score, runtime and cost](figures/Fig1_main_overview.png)
+*Figure 1 (prompt v8, one run per entry, n = 1; F1 = Strict Cell F1 over (value, unit) pairs): extraction accuracy per model and mode, accuracy by length of the entry, FAIR content score and runtime and cost. The prompt-v6 benchmark uses Record F1 and is not comparable ([PDF](figures/Fig1_main_overview.pdf) · [SVG](figures/Fig1_main_overview.svg) · [full caption](figures/FIGURE_CAPTIONS_BIOINFORMATICS.md)).*
 
 ---
 

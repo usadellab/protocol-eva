@@ -107,187 +107,143 @@ def save_pub_figure(fig, stem):
 
 
 def make_fig1():
+    """Figure 1: extraction F1 of the prompt-v8 runs, scaling with entry length, FAIR content score, runtime and cost.
+
+    All F1 values are Strict Cell F1: unique (value, unit) pairs compared with the manual annotation
+    (a pair counts as correct if value and unit match). The prompt-v6 benchmark (Supplementary File S2)
+    scores whole records (Record F1) and is therefore not shown here; the two measures are not comparable.
+    """
     fig, axes = plt.subplots(
         2, 2,
-        figsize=(W_2COL, 145.0 * MM),
+        figsize=(W_2COL, 150.0 * MM),
         facecolor="white",
-        gridspec_kw={"hspace": 0.44, "wspace": 0.34, "height_ratios": [1.0, 1.0]},
+        gridspec_kw={"hspace": 0.52, "wspace": 0.38, "height_ratios": [1.0, 1.0]},
     )
     axA, axB = axes[0, 0], axes[0, 1]
     axC, axD = axes[1, 0], axes[1, 1]
 
-    # Panel A: Model & Mode Progression (5 Curated ELNs)
+    # Panel A: mean F1 over the five benchmark entries
     style_axes(axA, grid_axis="x")
     labels_a = [
-        "Opus (v6 legacy)*",
-        "MiniMax-M3.1 (Fast v8†)",
-        "Inkling-2-Mini (oMLX†)",
-        "MiniMax-M3.1 (Auto v8†)",
-        "MiniMax-M4 (v8†)",
-        "Gemini-4-Neon (v8†)",
-        "Claude-Opus-5-5 (v8†)",
+        "MiniMax-M3.1-Flash, Fast",
+        "Inkling-2-Mini, Automatic, local*",
+        "MiniMax-M3.1-Flash, Automatic",
+        "MiniMax-M4, Fast",
+        "Gemini-4-Neon, Fast",
+        "Claude Opus 5.5, Fast",
     ]
-    vals_a = [0.591, 0.768, 0.806, 0.880, 0.892, 0.927, 0.940]
-    notes_a = [
-        "Rec F1",
-        "~$0.009 · 42s",
-        "$0 · 72s",
-        "~$0.009 · 49s",
-        "~$0.14 · 319s",
-        "~$0.49 · 187s",
-        "~$0.34 · 128s",
-    ]
-    cols_a = [C_LIGHT_GRAY, "#A6CEE3", C_INKLING, C_M31, C_M4, C_GEMINI, C_OPUS]
-    edges_a = [C_GRAY, C_M31_DARK, "#5C2A49", C_M31_DARK, "#005E44", "#004670", "#7D3600"]
-    hatches_a = ["///", "\\\\", "..", "", "", "", ""]
+    vals_a = [0.768, 0.806, 0.880, 0.892, 0.927, 0.940]
+    notes_a = ["$0.009, 42 s", "$0, 72 s", "$0.009, 49 s", "$0.14, 319 s", "$0.49, 187 s", "$0.34, 128 s"]
+    cols_a = ["#A6CEE3", C_INKLING, C_M31, C_M4, C_GEMINI, C_OPUS]
+    edges_a = [C_M31_DARK, "#5C2A49", C_M31_DARK, "#005E44", "#004670", "#7D3600"]
+    hatches_a = ["\\\\", "..", "", "", "", ""]
 
     yp = np.arange(len(labels_a))
     bars = axA.barh(yp, vals_a, height=0.56, color=cols_a, edgecolor=edges_a, linewidth=0.55, zorder=3)
     for b, ht in zip(bars, hatches_a):
         if ht:
             b.set_hatch(ht)
-
     for i, (v, nt) in enumerate(zip(vals_a, notes_a)):
-        axA.text(
-            v + 0.018, i, f"{v:.3f}",
-            va="center", ha="left", fontsize=6.4, fontweight="bold" if i == 6 else "normal",
-            color=C_OPUS if i == 6 else C_INK, zorder=4,
-        )
-        axA.text(
-            v + 0.175, i, nt,
-            va="center", ha="left", fontsize=5.7, color=C_MUTED, zorder=4,
-        )
-
-    axA.plot([0.591, 0.591], [0.34, 6.42], linestyle=":", linewidth=0.7, color=C_GRAY, zorder=2)
-    axA.annotate(
-        "", xy=(0.940, 6.42), xytext=(0.591, 6.42),
-        arrowprops=dict(arrowstyle="<->", color=C_TEXT, lw=0.7, shrinkA=0, shrinkB=0),
-    )
-    axA.text(0.765, 6.50, "+0.349 F1 (v6 → v8)", ha="center", va="bottom", fontsize=6.1, fontweight="bold", color=C_INK)
-
+        axA.text(v + 0.018, i, f"{v:.3f}", va="center", ha="left", fontsize=6.4, color=C_INK, zorder=4)
+        axA.text(1.115, i, nt, va="center", ha="left", fontsize=5.7, color=C_MUTED, zorder=4)
     axA.text(
-        1.48, -0.35, "*v6: Record F1 (n=3)\n†v8/oMLX: single run (n=1)",
-        ha="right", va="bottom", fontsize=5.0, color=C_MUTED,
+        1.50, -2.05,
+        "Cost and runtime: mean per entry. One run per entry (n = 1).\n"
+        "*Earlier elab2ARC version (8 December 2026), run locally with oMLX.",
+        ha="right", va="top", fontsize=5.0, color=C_MUTED,
     )
     axA.set_yticks(yp)
     axA.set_yticklabels(labels_a, fontsize=6.4)
     axA.set_xlim(0.0, 1.50)
-    axA.set_ylim(-0.55, 6.90)
+    axA.set_ylim(-0.55, 5.55)
     axA.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axA.set_xlabel("Mean F1 (v8†/oMLX†: Strict Cell; v6*: Record)")
-    axA.set_title("Model & Pipeline Progression", loc="left", pad=8)
-    add_panel_label(axA, "A", x=-0.42, y=1.05)
+    axA.set_xlabel("Mean F1, five entries (value, unit pairs)")
+    axA.set_title("Extraction accuracy per model and mode", loc="left", pad=8)
+    add_panel_label(axA, "A", x=-0.52, y=1.05)
 
-    # Panel B: Protocol Complexity & Multi-Month Stress Scaling
+    # Panel B: F1 versus length of the entry
     style_axes(axB, grid_axis="y")
     xs_b = np.array([0, 1, 2])
     series_b = [
-        ("Claude-Opus-5-5 (v8† / Tho†)", [0.956, 0.878, 0.711], C_OPUS, "-", "o", 4.5),
-        ("Gemini-4-Neon (v8† / Tho†)", [0.943, 0.866, 0.636], C_GEMINI, "--", "s", 4.2),
-        ("MiniMax-M3.1 (Auto† / Tho†)", [0.901, 0.795, 0.626], C_M4, "-.", "^", 4.6),
-        ("Opus (v6 legacy Rec F1)", [0.615, 0.490, 0.514], C_GRAY, ":", "x", 4.6),
+        ("Claude Opus 5.5 (Fast; #70: Thorough)", [0.956, 0.878, 0.711], C_OPUS, "-", "o", 4.5),
+        ("Gemini-4-Neon (Fast; #70: Thorough)", [0.943, 0.866, 0.636], C_GEMINI, "--", "s", 4.2),
+        ("MiniMax-M3.1-Flash (Automatic; #70: Thorough)", [0.901, 0.795, 0.626], C_M4, "-.", "^", 4.6),
     ]
     for lbl, ys, col, ls, mk, ms in series_b:
         axB.plot(xs_b, ys, color=col, linestyle=ls, marker=mk, markersize=ms, linewidth=1.25,
-                 markeredgewidth=0.8, markeredgecolor=col if mk == "x" else "white", label=lbl, zorder=3)
-
-    axB.text(-0.05, 0.985, "0.956", ha="right", va="center", fontsize=6.2, fontweight="bold", color=C_OPUS)
-    axB.text(-0.05, 0.935, "0.943", ha="right", va="center", fontsize=6.1, color=C_GEMINI)
-    axB.text(-0.05, 0.888, "0.901", ha="right", va="center", fontsize=6.1, color=C_M4)
-    axB.text(-0.05, 0.615, "0.615", ha="right", va="center", fontsize=6.1, color=C_GRAY)
-
-    axB.text(0.96, 0.902, "0.878", ha="right", va="bottom", fontsize=6.2, fontweight="bold", color=C_OPUS)
-    axB.annotate(
-        "0.866", xy=(1.0, 0.866), xytext=(1.22, 0.874),
-        ha="left", va="center", fontsize=6.1, color=C_GEMINI,
-        arrowprops=dict(arrowstyle="-", color=C_GEMINI, lw=0.45, shrinkA=1, shrinkB=2),
-    )
+                 markeredgewidth=0.8, markeredgecolor="white", label=lbl, zorder=3)
+    axB.text(-0.05, 0.968, "0.956", ha="right", va="center", fontsize=6.2, color=C_OPUS)
+    axB.text(-0.05, 0.937, "0.943", ha="right", va="center", fontsize=6.1, color=C_GEMINI)
+    axB.text(-0.05, 0.898, "0.901", ha="right", va="center", fontsize=6.1, color=C_M4)
+    axB.text(0.96, 0.902, "0.878", ha="right", va="bottom", fontsize=6.2, color=C_OPUS)
+    axB.annotate("0.866", xy=(1.0, 0.866), xytext=(1.22, 0.874), ha="left", va="center", fontsize=6.1,
+                 color=C_GEMINI, arrowprops=dict(arrowstyle="-", color=C_GEMINI, lw=0.45, shrinkA=1, shrinkB=2))
     axB.text(1.00, 0.770, "0.795", ha="center", va="top", fontsize=6.1, color=C_M4)
-    axB.text(1.00, 0.464, "0.490", ha="center", va="top", fontsize=6.1, color=C_GRAY)
-
-    axB.text(2.06, 0.715, "0.711 (96% R)", ha="left", va="center", fontsize=6.2, fontweight="bold", color=C_OPUS)
-    axB.text(2.06, 0.648, "0.636 (99% R)", ha="left", va="bottom", fontsize=6.0, color=C_GEMINI)
-    axB.text(2.06, 0.612, "0.626 (89% R)", ha="left", va="top", fontsize=6.0, color=C_M4)
-    axB.text(2.06, 0.514, "0.514 Rec", ha="left", va="center", fontsize=6.0, color=C_GRAY)
-
+    axB.text(2.06, 0.715, "0.711\n(recall 96%)", ha="left", va="center", fontsize=5.8, color=C_OPUS)
+    axB.text(2.06, 0.648, "0.636 (recall 99%)", ha="left", va="bottom", fontsize=5.8, color=C_GEMINI)
+    axB.text(2.06, 0.612, "0.626 (recall 89%)", ha="left", va="top", fontsize=5.8, color=C_M4)
     axB.set_xticks(xs_b)
-    axB.set_xticklabels(["4 Standard\n(3–7 pp)", "Long (~4 mo)\n(#72729, 14 pp)", "Stress (~6 mo)\n(#70, 27 pp)"],
-                        fontsize=6.5)
-    axB.set_xlim(-0.36, 2.74)
-    axB.set_ylim(0.41, 1.07)
-    axB.set_yticks([0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0])
-    axB.set_ylabel("Extraction F1 (Strict Cell; v6 Rec)")
-    axB.set_title("Scaling Across Notebook Complexity", loc="left", pad=8)
-    axB.legend(loc="upper right", bbox_to_anchor=(1.01, 1.02), fontsize=5.5, handlelength=1.8, labelspacing=0.25)
+    axB.set_xticklabels(["4 entries\n(3-7 pages)", "#72729\n(14 pages,\n~4 months)",
+                         "#70, stress test\n(27 pages,\n~6 months)"], fontsize=6.3)
+    axB.set_xlim(-0.36, 2.95)
+    axB.set_ylim(0.55, 1.12)
+    axB.set_yticks([0.6, 0.7, 0.8, 0.9, 1.0])
+    axB.set_ylabel("F1 (value, unit pairs)")
+    axB.set_title("Accuracy and length of the entry", loc="left", pad=8)
+    axB.legend(loc="upper right", bbox_to_anchor=(1.01, 1.03), fontsize=5.4, handlelength=1.8, labelspacing=0.25)
     add_panel_label(axB, "B", x=-0.19, y=1.05)
 
-    # Panel C: Symmetric 5-Level Intrinsic FAIR Maturity (9 Indicators)
+    # Panel C: FAIR content score (9 principles), mean per corpus
     style_axes(axC, grid_axis="y")
-    corpora = ["Curated 5\nELNs", "Stress (~6 mo)\n(#70)", "protocols.io\n(70 prot.)", "4 Multi-ELN\nFormats"]
+    corpora = ["5 benchmark\nentries", "Stress test\n(#70)", "protocols.io\n(70 protocols)", "4 ELN\nformats"]
     raw_c = [36.1, 36.1, 11.1, 40.3]
     det_c = [47.2, 47.2, 47.2, 50.7]
     llm_c = [82.8, 83.3, 77.8, 0.0]
-
     xc = np.arange(len(corpora))
-    bw = 0.225
-    bstep = 0.250
-    b_raw = axC.bar(xc - bstep, raw_c, bw, color=C_LIGHT_GRAY, edgecolor=C_GRAY, linewidth=0.55, hatch="///", label="Raw input", zorder=3)
-    b_det = axC.bar(xc, det_c, bw, color=C_DET_BAR, edgecolor=C_M31_DARK, linewidth=0.55, hatch="..", label="Det. ARC", zorder=3)
-    b_llm = axC.bar(xc[:3] + bstep, llm_c[:3], bw, color=C_GEMINI, edgecolor="#004670", linewidth=0.55, label="LLM ARC", zorder=3)
-
+    bw, bstep = 0.225, 0.250
+    b_raw = axC.bar(xc - bstep, raw_c, bw, color=C_LIGHT_GRAY, edgecolor=C_GRAY, linewidth=0.55, hatch="///", label="Original entry", zorder=3)
+    b_det = axC.bar(xc, det_c, bw, color=C_DET_BAR, edgecolor=C_M31_DARK, linewidth=0.55, hatch="..", label="ARC without LLM", zorder=3)
+    b_llm = axC.bar(xc[:3] + bstep, llm_c[:3], bw, color=C_GEMINI, edgecolor="#004670", linewidth=0.55, label="ARC with LLM", zorder=3)
     for r in b_raw:
-        h = r.get_height()
-        axC.text(r.get_x() + r.get_width() / 2, h + 1.5, f"{h:.1f}", ha="center", va="bottom", fontsize=5.0, color=C_MUTED)
+        axC.text(r.get_x() + r.get_width() / 2, r.get_height() + 1.5, f"{r.get_height():.1f}", ha="center", va="bottom", fontsize=5.0, color=C_MUTED)
     for r in b_det:
-        h = r.get_height()
-        axC.text(r.get_x() + r.get_width() / 2, h + 1.5, f"{h:.1f}", ha="center", va="bottom", fontsize=5.0, color=C_TEXT)
+        axC.text(r.get_x() + r.get_width() / 2, r.get_height() + 1.5, f"{r.get_height():.1f}", ha="center", va="bottom", fontsize=5.0, color=C_TEXT)
     for r in b_llm:
-        h = r.get_height()
-        axC.text(r.get_x() + r.get_width() / 2, h + 1.5, f"{h:.1f}", ha="center", va="bottom", fontsize=5.4, fontweight="bold", color=C_GEMINI)
-
-    axC.text(3 + bstep, 3.5, "Det.\nonly", ha="center", va="bottom", fontsize=5.6, color=C_MUTED)
-    axC.annotate(
-        "Curated 5 Live: 83.0%\n(0/33 ISA-API err)",
-        xy=(bstep, 89.0), xytext=(0.45, 97.5),
-        ha="center", va="center", fontsize=5.5, color=C_GEMINI, fontweight="bold",
-        arrowprops=dict(arrowstyle="->", color=C_GEMINI, lw=0.6, shrinkA=1, shrinkB=1),
-    )
-    axC.text(3.04, 62.5, "Live Full-15:\n63.7%", ha="center", va="center", fontsize=5.5, color=C_MUTED)
-
+        axC.text(r.get_x() + r.get_width() / 2, r.get_height() + 1.5, f"{r.get_height():.1f}", ha="center", va="bottom", fontsize=5.4, fontweight="bold", color=C_GEMINI)
+    axC.text(3 + bstep + 0.09, 3.5, "no LLM\nrun", ha="center", va="bottom", fontsize=5.0, color=C_MUTED)
     axC.set_xticks(xc)
-    axC.set_xticklabels(corpora, fontsize=6.5)
-    axC.set_xlim(-0.54, 3.58)
-    axC.set_ylim(0, 118)
+    axC.set_xticklabels(corpora, fontsize=6.4)
+    axC.set_xlim(-0.54, 3.74)
+    axC.set_ylim(0, 112)
     axC.set_yticks([0, 20, 40, 60, 80, 100])
-    axC.set_ylabel("Intrinsic FAIR maturity (%)")
-    axC.set_title("5-Level FAIR Content Gain (9 Ind.)", loc="left", pad=8)
-    axC.legend(loc="upper center", bbox_to_anchor=(0.50, 1.01), ncol=3, fontsize=6.0, columnspacing=1.0, handlelength=1.4)
+    axC.set_ylabel("FAIR score, content (%)")
+    axC.set_title("FAIR score, content (9 principles)", loc="left", pad=8)
+    axC.legend(loc="upper center", bbox_to_anchor=(0.50, 1.01), ncol=3, fontsize=5.9, columnspacing=1.0, handlelength=1.4)
+    axC.text(
+        3.74, -27,
+        "Mean per corpus. Manuscript Table 1A: mean of 12 ARCs from 75 entries (22%, 47%, 77%).",
+        ha="right", va="top", fontsize=5.0, color=C_MUTED,
+    )
     add_panel_label(axC, "C", x=-0.19, y=1.05)
 
-    # Panel D: Speed-Accuracy-Cost Pareto Frontier (5-Curated Mean)
+    # Panel D: runtime, cost and accuracy
     style_axes(axD, grid_axis="both")
     pts_d = [
-        ("M3.1 Fast v8†\n(~$0.009)", 42.5, 0.768, "#A6CEE3", C_M31_DARK, "<", 36, 8, -14, "left"),
-        ("M3.1 Auto v8†\n(~$0.009/run)", 48.5, 0.880, C_M31, C_M31_DARK, "^", 46, -4, 22, "left"),
-        ("Inkling-2-Mini\n($0 local)", 72.0, 0.806, C_INKLING, "#5C2A49", "v", 38, 8, 13, "left"),
-        ("Claude-Opus-5-5 v8†\n(~$0.34/run)", 128.4, 0.940, C_OPUS, "#7D3600", "o", 46, 6, 12, "center"),
-        ("Gemini-4-Neon v8†\n(~$0.49/run)", 187.0, 0.927, C_GEMINI, "#004670", "s", 40, 12, -8, "left"),
-        ("M3.1 Agent (d10)\n(~$0.03/run)", 234.2, 0.852, C_GRAY, C_TEXT, "^", 34, 8, -10, "left"),
-        ("MiniMax-M4 v8†\n(~$0.14/run)", 319.3, 0.892, C_M4, "#005E44", "D", 38, 0, -18, "center"),
+        ("M3.1-Flash, Fast\n($0.009)", 42.5, 0.768, "#A6CEE3", C_M31_DARK, "<", 36, 12, -3, "left"),
+        ("M3.1-Flash, Automatic\n($0.009)", 48.5, 0.880, C_M31, C_M31_DARK, "^", 46, -4, 22, "left"),
+        ("Inkling-2-Mini, local*\n($0)", 72.0, 0.806, C_INKLING, "#5C2A49", "v", 38, 8, 13, "left"),
+        ("Claude Opus 5.5, Fast\n($0.34)", 128.4, 0.940, C_OPUS, "#7D3600", "o", 46, 6, 12, "center"),
+        ("Gemini-4-Neon, Fast\n($0.49)", 187.0, 0.927, C_GEMINI, "#004670", "s", 40, 10, -10, "left"),
+        ("M3.1-Flash, agent,\nearlier version** ($0.03)", 234.2, 0.852, C_GRAY, C_TEXT, "^", 34, -6, -16, "center"),
+        ("MiniMax-M4, Fast\n($0.14)", 319.3, 0.892, C_M4, "#005E44", "D", 38, 0, -18, "center"),
     ]
-    # Runtime-accuracy Pareto curve
-    axD.plot([42.5, 48.5, 128.4], [0.768, 0.880, 0.940], linestyle="--", linewidth=0.9, color=C_MUTED, zorder=2, label="Speed–accuracy frontier")
-
+    axD.plot([42.5, 48.5, 128.4], [0.768, 0.880, 0.940], linestyle="--", linewidth=0.9, color=C_MUTED, zorder=2,
+             label="Best accuracy for a given runtime")
     for lbl, xv, yv, col, edge, mk, ms, xo, yo, ha in pts_d:
         axD.scatter([xv], [yv], s=ms, c=col, marker=mk, edgecolors=edge, linewidths=0.7, zorder=4)
-        axD.annotate(
-            lbl, xy=(xv, yv), xytext=(xo, yo), textcoords="offset points",
-            ha=ha, va="center", fontsize=5.6, fontweight="bold" if "Opus" in lbl else "normal",
-            color=C_OPUS if "Opus" in lbl else C_INK,
-            arrowprops=dict(arrowstyle="-", color="#999999", lw=0.5, shrinkA=1, shrinkB=2),
-            zorder=5,
-        )
-
+        axD.annotate(lbl, xy=(xv, yv), xytext=(xo, yo), textcoords="offset points", ha=ha, va="center",
+                     fontsize=5.4, color=C_INK,
+                     arrowprops=dict(arrowstyle="-", color="#999999", lw=0.5, shrinkA=1, shrinkB=2), zorder=5)
     axD.set_xscale("log")
     axD.set_xlim(35, 440)
     axD.set_ylim(0.728, 0.980)
@@ -295,12 +251,13 @@ def make_fig1():
     axD.set_xticks(xticks_d)
     axD.get_xaxis().set_major_formatter(ticker.ScalarFormatter())
     axD.xaxis.set_minor_formatter(ticker.NullFormatter())
-    axD.set_xticklabels([f"{t}s" for t in xticks_d], fontsize=6.5)
+    axD.set_xticklabels([f"{t} s" for t in xticks_d], fontsize=6.5)
     axD.set_yticks([0.75, 0.80, 0.85, 0.90, 0.95])
-    axD.set_xlabel("Mean runtime per notebook (s, log scale)")
-    axD.set_ylabel("5-ELN mean Strict Cell F1")
-    axD.set_title("Speed–Cost–Accuracy Frontier", loc="left", pad=8)
-    axD.legend(loc="lower right", fontsize=5.8, handlelength=2.0)
+    axD.set_xlabel("Mean runtime per entry (log scale)")
+    axD.set_ylabel("Mean F1, five entries")
+    axD.set_title("Runtime, cost per entry and accuracy", loc="left", pad=8)
+    axD.legend(loc="lower right", bbox_to_anchor=(1.0, 0.0), fontsize=5.4, handlelength=2.0)
+    axD.text(440, 0.680, "**Multi-turn agent run of 10 December 2026.", ha="right", va="top", fontsize=5.0, color=C_MUTED)
     add_panel_label(axD, "D", x=-0.19, y=1.05)
 
     save_pub_figure(fig, "Fig1_main_overview")
